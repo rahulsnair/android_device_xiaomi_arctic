@@ -52,10 +52,10 @@ BOARD_BOOT_HEADER_VERSION := 4
 BOARD_KERNEL_PAGESIZE := 4096
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 
-# vendor_boot: stock (prebuilt) for now. It carries the first-stage modules, fstab, DTB and the
-# stock recovery; Lineage recovery needs the vendor-ramdisk merge from the OrangeFox work first
-# (Workdir tools/repack-vendor-boot.sh). Until then OrangeFox vb14 stays on vendor_boot_b.
-BOARD_PREBUILT_VENDOR_BOOTIMAGE := $(PREBUILT_PATH)/vendor_boot.img
+# vendor_boot: not built (PRODUCT_BUILD_VENDOR_BOOT_IMAGE := false in device.mk). The phone keeps
+# its vendor_boot (stock copy in arctic-prebuilts/images/vendor_boot.img): first-stage modules,
+# fstab, DTB, recovery. Lineage recovery needs the vendor-ramdisk merge from the OrangeFox work
+# first (Workdir tools/repack-vendor-boot.sh); until then OrangeFox vb14 stays on vendor_boot_b.
 TARGET_NO_RECOVERY := true
 
 # init_boot: built (generic ramdisk, Lineage first-stage init); stock init_boot is header v4

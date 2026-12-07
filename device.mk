@@ -12,6 +12,13 @@ DEVICE_PATH := device/xiaomi/arctic
 # (ro.board.first_api_level / ro.board.api_level, see BoardConfig.mk).
 PRODUCT_SHIPPING_API_LEVEL := 36
 
+# HIDL runtime for the A13 vendor (HIDL audio 7.1 etc.). AOSP adds these only when the shipping
+# level is <= 34 (PRODUCT_PACKAGES_SHIPPING_API_LEVEL_34); stock system_ext ships them too.
+PRODUCT_PACKAGES += \
+    android.hidl.allocator@1.0-service \
+    android.hidl.memory@1.0-impl \
+    hwservicemanager
+
 # Virtual A/B with compression (stock: userspace snapshots, xor, io_uring, batch writes)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.mk)
 # COW version left at the default: first-stage snapuserd comes from the stock vendor_boot ramdisk.

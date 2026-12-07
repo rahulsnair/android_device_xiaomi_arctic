@@ -28,11 +28,14 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.mk)
 PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := lz4
 
-# Generic ramdisk (init_boot): first-stage init + snapuserd_ramdisk (+ snapuserd.rc) +
-# system/etc/ramdisk/build.prop, as in the stock init_boot. First-stage init prefers this
+# Generic ramdisk (init_boot) = stock init_boot content: first-stage init + snapuserd_ramdisk
+# (+ snapuserd symlink, snapuserd.rc) + system/etc/ramdisk/build.prop. First-stage init prefers this
 # snapuserd over the vendor_boot copy; needed to boot into a VABC snapshot after an OTA.
-# Also adds toolbox_ramdisk (stock init_boot doesn't ship it; unused by first-stage init).
-$(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
+# Not generic_ramdisk.mk: it also adds toolbox_ramdisk, whose system/bin/{modprobe,getprop,setprop,
+# getevent} links would override the vendor_boot ramdisk's toolbox links (stock doesn't do that).
+PRODUCT_PACKAGES += \
+    snapuserd_ramdisk \
+    ramdisk-build.prop
 
 # Emulated storage, FBE (fstab and encryption options come from the stock vendor ramdisk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)

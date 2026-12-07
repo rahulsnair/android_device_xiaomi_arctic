@@ -151,6 +151,13 @@ BOARD_AVB_INIT_BOOT_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_INIT_BOOT_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_INIT_BOOT_ROLLBACK_INDEX := 0
 BOARD_AVB_INIT_BOOT_ROLLBACK_INDEX_LOCATION := 8
+# Version fields as in the stock init_boot (and stock boot): AVB props carry the A13 vendor values,
+# mkbootimg header os_version/os_patch_level are 0. We don't know which of these the Unisoc lk hands
+# to KeyMint, so never present a newer OS/SPL than stock: an SPL bump that the TEE stores would make
+# a later return to the stock init_boot a downgrade (keystore/FBE keys unusable).
+INIT_BOOT_OS_VERSION := 13
+INIT_BOOT_SECURITY_PATCH := 2026-03-05
+BOARD_MKBOOTIMG_INIT_ARGS += --os_version 0 --os_patch_level 0
 
 # Security patch levels: platform comes from Lineage; vendor/boot are the stock prebuilts
 VENDOR_SECURITY_PATCH := 2026-03-05

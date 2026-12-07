@@ -58,7 +58,8 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_PREBUILT_VENDOR_BOOTIMAGE := $(PREBUILT_PATH)/vendor_boot.img
 TARGET_NO_RECOVERY := true
 
-# init_boot: built (generic ramdisk, Lineage first-stage init)
+# init_boot: built (generic ramdisk, Lineage first-stage init); stock init_boot is header v4
+BOARD_INIT_BOOT_HEADER_VERSION := 4
 BOARD_RAMDISK_USE_LZ4 := true
 
 # Partitions (stock sizes, bytes)

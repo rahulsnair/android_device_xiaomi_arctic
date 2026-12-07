@@ -89,9 +89,9 @@ BOARD_GROUP_UNISOC_PARTITION_LIST := \
     vendor \
     vendor_dlkm
 
-# Prebuilt vendor side (D5=A): stock images, byte-identical (AOSP copies them verbatim)
-BOARD_PREBUILT_VENDORIMAGE := $(PREBUILT_PATH)/vendor.img
-BOARD_PREBUILT_ODMIMAGE := $(PREBUILT_PATH)/odm.img
+# vendor + odm are built (D5=B, Workdir PLAN.md D26) from the stock files in vendor/xiaomi/arctic.
+# The D5=A stock images stay in arctic-prebuilts as the fallback.
+# Kernel modules stay prebuilt (stock images, byte-identical) until Phase 6.
 BOARD_PREBUILT_VENDOR_DLKMIMAGE := $(PREBUILT_PATH)/vendor_dlkm.img
 BOARD_PREBUILT_SYSTEM_DLKMIMAGE := $(PREBUILT_PATH)/system_dlkm.img
 
@@ -146,6 +146,22 @@ BOARD_AVB_VBMETA_PRODUCT_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_VBMETA_PRODUCT_ROLLBACK_INDEX := 0
 BOARD_AVB_VBMETA_PRODUCT_ROLLBACK_INDEX_LOCATION := 5
 
+# vbmeta_vendor: vendor (stock: location 4; native build support), vbmeta_odm: odm (custom, stock: location 7)
+BOARD_AVB_VBMETA_CUSTOM_PARTITIONS += odm
+BOARD_AVB_VBMETA_VENDOR := vendor
+BOARD_AVB_VBMETA_VENDOR_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_VBMETA_VENDOR_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_VBMETA_VENDOR_ROLLBACK_INDEX := 0
+BOARD_AVB_VBMETA_VENDOR_ROLLBACK_INDEX_LOCATION := 4
+BOARD_AVB_VBMETA_ODM := odm
+BOARD_AVB_VBMETA_ODM_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_VBMETA_ODM_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_VBMETA_ODM_ROLLBACK_INDEX := 0
+BOARD_AVB_VBMETA_ODM_ROLLBACK_INDEX_LOCATION := 7
+# AVB props as stock (vendor/odm stay A13 blobs; see the init_boot note below on version fields)
+VENDOR_OS_VERSION := 13
+ODM_OS_VERSION := 13
+
 # init_boot: chained (stock: location 8)
 BOARD_AVB_INIT_BOOT_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_INIT_BOOT_ALGORITHM := SHA256_RSA4096
@@ -159,7 +175,7 @@ INIT_BOOT_OS_VERSION := 13
 INIT_BOOT_SECURITY_PATCH := 2026-03-05
 BOARD_MKBOOTIMG_INIT_ARGS += --os_version 0 --os_patch_level 0
 
-# Security patch levels: platform comes from Lineage; vendor/boot are the stock prebuilts
+# Security patch levels: platform comes from Lineage; vendor = stock blobs, boot = stock prebuilt
 VENDOR_SECURITY_PATCH := 2026-03-05
 BOOT_SECURITY_PATCH := 2026-09-01
 

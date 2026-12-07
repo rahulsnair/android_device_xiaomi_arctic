@@ -72,6 +72,14 @@ PRODUCT_SOONG_NAMESPACES += \
 # Characteristics (stock ro.build.characteristics)
 PRODUCT_CHARACTERISTICS := nosdcard
 
-# TODO (Phase 5, docs/IMS-PLAN.md): Unisoc IMS stack from the stock system/system_ext/product
-# (unisoc_ims_common.jar, radio_interactor_common.jar, ims.apk, radio_interactor_service.apk,
-# ims_bridged) via vendor/xiaomi/arctic once proprietary-files.txt exists.
+# IMS (VoLTE/VoWiFi): stock Unisoc IMS stack as prebuilts (vendor/xiaomi/arctic, Workdir
+# docs/IMS-PLAN.md) + shim classes Lineage's boot classpath lacks. The vendor half (IMS radio
+# AIDL HAL, overlays setting config_ims_mmtel_package=com.spreadtrum.ims) is the stock vendor.
+# Needs the build/soong boot-jar allowlist patch (Workdir D18).
+PRODUCT_PACKAGES += \
+    arctic-ims-shim
+
+PRODUCT_BOOT_JARS += \
+    system_ext:arctic-ims-shim
+
+$(call inherit-product, vendor/xiaomi/arctic/arctic-vendor.mk)

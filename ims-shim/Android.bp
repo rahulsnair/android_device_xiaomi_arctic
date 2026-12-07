@@ -1,0 +1,14 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+// Stand-ins for the Unisoc/AOSP-15 classes the stock IMS stack (vendor/xiaomi/arctic:
+// unisoc_ims_common, radio_interactor_common, ims.apk, radio_interactor_service) calls but
+// Lineage 23.2's boot classpath lacks. Found with Workdir tools/dexcheck.py
+// (docs/IMS-PLAN.md). Boot jar: the IMS jars are on BOOTCLASSPATH and resolve these there.
+
+java_library {
+    name: "arctic-ims-shim",
+    srcs: ["src/**/*.java"],
+    installable: true,
+    system_ext_specific: true,
+}

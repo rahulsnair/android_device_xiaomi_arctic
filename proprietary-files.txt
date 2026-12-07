@@ -1,0 +1,18 @@
+# Unisoc IMS stack (VoLTE / VoWiFi), from stock OS3.0.5.0.WBVINXM (Workdir docs/IMS-PLAN.md).
+# The vendor side (IMS radio AIDL HAL, vowifi, overlays) is in the stock vendor image (D5=A).
+# Extract with: ./extract-files.py <dir holding system/ system_ext/ product/ trees>
+
+# IMS boot jars (stock: /system/framework, on BOOTCLASSPATH). Installed to system_ext here.
+system/framework/radio_interactor_common.jar:system_ext/framework/radio_interactor_common.jar;BOOT_JAR
+system/framework/unisoc_ims_common.jar:system_ext/framework/unisoc_ims_common.jar;BOOT_JAR
+
+# ImsService (com.spreadtrum.ims, uid phone) + radio interactor service; re-signed with the platform key
+product/priv-app/ims/ims.apk
+product/priv-app/radio_interactor_service/radio_interactor_service.apk
+product/etc/permissions/com.spreadtrum.ims.xml
+product/lib64/libn3am_jni.so;SYMLINK=product/priv-app/ims/lib/arm64/libn3am_jni.so
+
+# IMS bridge daemon
+system_ext/bin/ims_bridged
+system_ext/etc/init/ims_bridged.rc
+system_ext/lib64/libimsbrd.so

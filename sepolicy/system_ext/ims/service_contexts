@@ -1,0 +1,8 @@
+# Unisoc IMS / radio interactor binder services (stock: Unisoc plat_service_contexts).
+# Added by com.spreadtrum.ims and radio_interactor_service, both running as radio.
+ims_ex                                    u:object_r:radio_service:s0
+ims_ut_ex                                 u:object_r:radio_service:s0
+irit                                      u:object_r:radio_service:s0
+ions_ex                                   u:object_r:radio_service:s0
+uni_phone                                 u:object_r:radio_service:s0
+unisoc_telephony                          u:object_r:radio_service:s0

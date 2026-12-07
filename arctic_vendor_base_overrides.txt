@@ -1,0 +1,1 @@
+Placeholder source of the arctic_vendor_base_overrides module (never installed).

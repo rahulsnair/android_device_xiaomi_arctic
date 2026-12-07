@@ -51,8 +51,8 @@ AB_OTA_POSTINSTALL_CONFIG += \
     FILESYSTEM_TYPE_system=erofs \
     POSTINSTALL_OPTIONAL_system=true
 
+# (no checkpoint_gc: the stock vendor has none; it would be the only A16 binary in /vendor)
 PRODUCT_PACKAGES += \
-    checkpoint_gc \
     otapreopt_script \
     update_engine \
     update_verifier
@@ -91,3 +91,14 @@ PRODUCT_BOOT_JARS += \
     system_ext:arctic-ims-shim
 
 $(call inherit-product, vendor/xiaomi/arctic/arctic-vendor.mk)
+
+# D5=B (Workdir PLAN.md D26): vendor + odm = every stock file (vendor/xiaomi/arctic). The repo's
+# extra-*/ adds the stock symlinks and the files installed by prebuilt_any (apk, jar, vintf, odex).
+$(call inherit-product, vendor/xiaomi/arctic/extra-vendor/extra.mk)
+$(call inherit-product, vendor/xiaomi/arctic/extra-odm/extra.mk)
+
+# Keep the AOSP/Lineage default vendor modules out of /vendor: they would add A16 builds of
+# libutils/libbase/libc++/libhidlbase... to /vendor/lib*, shadowing the VNDK v33 libs the stock
+# blobs use, plus default HALs/rild next to the stock ones (see Android.bp).
+PRODUCT_PACKAGES += \
+    arctic_vendor_base_overrides

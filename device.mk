@@ -12,6 +12,11 @@ DEVICE_PATH := device/xiaomi/arctic
 # (ro.board.first_api_level / ro.board.api_level, see BoardConfig.mk).
 PRODUCT_SHIPPING_API_LEVEL := 36
 
+# VNDK v33 apex for the A13 vendor (stock vendor ro.vndk.version=33). Without it no vendor HAL can
+# load its VNDK libs: lineage-1 hung at the boot control HAL (vold waiting forever, no adb).
+# Stock system ships com.android.vndk.v30-v34; AOSP's gsi_release.mk does the same (31-34).
+PRODUCT_EXTRA_VNDK_VERSIONS := 33
+
 # HIDL runtime for the A13 vendor (HIDL audio 7.1 etc.). AOSP adds these only when the shipping
 # level is <= 34 (PRODUCT_PACKAGES_SHIPPING_API_LEVEL_34); stock system_ext ships them too.
 PRODUCT_PACKAGES += \

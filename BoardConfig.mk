@@ -118,7 +118,9 @@ TARGET_SCREEN_DENSITY := 320
 #   bootloader accepts the chain key mismatch (verified with a testkey vbmeta_system in Phase 4).
 # - rollback index locations match the stock chain descriptors.
 BOARD_AVB_ENABLE := true
-ARCTIC_AVB_KEY := $(HOME)/.android-certs/arctic/avb/avb_arctic_rsa4096.pem
+# Soong only accepts in-tree key paths: keys is a git-ignored symlink to ~/.android-certs/arctic
+# (create it with: ln -s ~/.android-certs/arctic device/xiaomi/arctic-prebuilts/keys).
+ARCTIC_AVB_KEY := device/xiaomi/arctic-prebuilts/keys/avb/avb_arctic_rsa4096.pem
 BOARD_AVB_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_ROLLBACK_INDEX := 0

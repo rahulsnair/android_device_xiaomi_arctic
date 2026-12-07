@@ -11,4 +11,7 @@ java_library {
     srcs: ["src/**/*.java"],
     installable: true,
     system_ext_specific: true,
+    // Reached from platform-bootclasspath, so the generic system image check requires it
+    // (extract_utils sets the same on the stock IMS boot jars). Uses no device config.
+    use_generic_config: true,
 }

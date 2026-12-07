@@ -57,12 +57,10 @@ type qemu_cmdline, property_type, system_property_type, system_public_property_t
 type qemu_prop, property_type, system_property_type, system_public_property_type;
 type radio_dataonly_prop, property_type, system_property_type, system_public_property_type;
 type radio_noril_prop, property_type, system_property_type, system_public_property_type;
-type recovery_usb_config_prop, property_type, system_property_type, system_public_property_type;
 type remotedisplay, coredomain, domain, hal_codec2_client, hal_graphics_allocator_client, hal_omx_client, halclientdomain;
 type remotedisplay_exec, exec_type, file_type, system_file_type;
 type remotedisplay_service, service_manager_type;
 type security_service, app_api_service, ephemeral_app_api_service, service_manager_type, system_server_service;
-type servicemanager_prop, property_type, system_property_type, system_restricted_property_type;
 type sf_hwc_prop, property_type, system_property_type, system_public_property_type;
 type sfpd, coredomain, domain;
 type sfpd_exec, exec_type, file_type, system_file_type;

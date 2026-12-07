@@ -1,0 +1,161 @@
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+# Redmi A7 Pro / POCO C81 (Pro): arctic, Unisoc T7250 (ums9230 / qogirl6).
+# "stock:" values are verified from OS3.0.5.0.WBVINXM (Workdir docs/DEVICE.md).
+
+DEVICE_PATH := device/xiaomi/arctic
+PREBUILT_PATH := device/xiaomi/arctic-prebuilts/images
+
+# Architecture (stock: 2x Cortex-A75 + 6x Cortex-A55, zygote64_32)
+TARGET_ARCH := arm64
+TARGET_ARCH_VARIANT := armv8-2a-dotprod
+TARGET_CPU_ABI := arm64-v8a
+TARGET_CPU_ABI2 :=
+TARGET_CPU_VARIANT := generic
+TARGET_CPU_VARIANT_RUNTIME := cortex-a75
+
+TARGET_2ND_ARCH := arm
+TARGET_2ND_ARCH_VARIANT := armv8-2a
+TARGET_2ND_CPU_ABI := armeabi-v7a
+TARGET_2ND_CPU_ABI2 := armeabi
+TARGET_2ND_CPU_VARIANT := generic
+TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a55
+
+# Platform
+TARGET_BOARD_PLATFORM := ums9230
+TARGET_BOOTLOADER_BOARD_NAME := arctic
+TARGET_NO_BOOTLOADER := true
+
+# API levels: frozen A13 vendor (stock ro.board.first_api_level=33). BOARD_API_LEVEL is set by the build.
+BOARD_SHIPPING_API_LEVEL := 33
+
+# A/B
+AB_OTA_UPDATER := true
+AB_OTA_PARTITIONS += \
+    init_boot \
+    product \
+    system \
+    system_ext \
+    vbmeta_product \
+    vbmeta_system
+
+# Kernel (D6=A): stock Google GKI boot.img (5.15.194-android13-8), never rebuilt here.
+# Note: with AVB on, the build re-adds a hash footer to out/boot.img. Slot b already holds the
+# stock boot, so out/boot.img is not flashed.
+TARGET_NO_KERNEL := true
+BOARD_PREBUILT_BOOTIMAGE := $(PREBUILT_PATH)/boot.img
+BOARD_PREBUILT_DTBOIMAGE := $(PREBUILT_PATH)/dtbo.img
+
+# Boot image layout (stock: header v4, pagesize 4096)
+BOARD_BOOT_HEADER_VERSION := 4
+BOARD_KERNEL_PAGESIZE := 4096
+BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
+
+# vendor_boot: stock (prebuilt) for now. It carries the first-stage modules, fstab, DTB and the
+# stock recovery; Lineage recovery needs the vendor-ramdisk merge from the OrangeFox work first
+# (Workdir tools/repack-vendor-boot.sh). Until then OrangeFox vb14 stays on vendor_boot_b.
+BOARD_PREBUILT_VENDOR_BOOTIMAGE := $(PREBUILT_PATH)/vendor_boot.img
+TARGET_NO_RECOVERY := true
+
+# init_boot: built (generic ramdisk, Lineage first-stage init)
+BOARD_RAMDISK_USE_LZ4 := true
+
+# Partitions (stock sizes, bytes)
+BOARD_FLASH_BLOCK_SIZE := 262144
+BOARD_BOOTIMAGE_PARTITION_SIZE := 104857600
+BOARD_VENDOR_BOOTIMAGE_PARTITION_SIZE := 104857600
+BOARD_INIT_BOOT_IMAGE_PARTITION_SIZE := 8388608
+BOARD_DTBOIMG_PARTITION_SIZE := 8388608
+
+# Dynamic partitions (stock super 10200547328, group group_unisoc max 10190061568).
+# mi_ext is not listed: it is deleted at install (stock vendor fstab would overlay Xiaomi apps
+# from it onto /system and /product).
+BOARD_SUPER_PARTITION_SIZE := 10200547328
+BOARD_SUPER_PARTITION_GROUPS := group_unisoc
+BOARD_GROUP_UNISOC_SIZE := 10190061568
+BOARD_GROUP_UNISOC_PARTITION_LIST := \
+    odm \
+    product \
+    system \
+    system_dlkm \
+    system_ext \
+    vendor \
+    vendor_dlkm
+
+# Prebuilt vendor side (D5=A): stock images, byte-identical (AOSP copies them verbatim)
+BOARD_PREBUILT_VENDORIMAGE := $(PREBUILT_PATH)/vendor.img
+BOARD_PREBUILT_ODMIMAGE := $(PREBUILT_PATH)/odm.img
+BOARD_PREBUILT_VENDOR_DLKMIMAGE := $(PREBUILT_PATH)/vendor_dlkm.img
+BOARD_PREBUILT_SYSTEM_DLKMIMAGE := $(PREBUILT_PATH)/system_dlkm.img
+
+# Filesystems (stock: logical partitions erofs, data f2fs)
+BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_ODMIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_VENDOR_DLKMIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_SYSTEM_DLKMIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_USERDATAIMAGE_FILE_SYSTEM_TYPE := f2fs
+BOARD_USES_METADATA_PARTITION := true
+TARGET_USERIMAGES_USE_F2FS := true
+TARGET_USERIMAGES_USE_EXT4 := true
+
+TARGET_COPY_OUT_VENDOR := vendor
+TARGET_COPY_OUT_ODM := odm
+TARGET_COPY_OUT_PRODUCT := product
+TARGET_COPY_OUT_SYSTEM_EXT := system_ext
+TARGET_COPY_OUT_VENDOR_DLKM := vendor_dlkm
+TARGET_COPY_OUT_SYSTEM_DLKM := system_dlkm
+
+# Display
+TARGET_SCREEN_DENSITY := 320
+
+# AVB (Workdir docs/DEVICE.md "AVB / custom system rules"):
+# - never ship vbmeta flags (disable-verity/verification loops this bootloader);
+# - stock vbmeta_b stays (Xiaomi key). Our chained images use our own key (D16): the unlocked
+#   bootloader accepts the chain key mismatch (verified with a testkey vbmeta_system in Phase 4).
+# - rollback index locations match the stock chain descriptors.
+BOARD_AVB_ENABLE := true
+ARCTIC_AVB_KEY := $(HOME)/.android-certs/arctic/avb/avb_arctic_rsa4096.pem
+BOARD_AVB_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_ROLLBACK_INDEX := 0
+
+# vbmeta_system: system + system_ext (stock: location 2)
+BOARD_AVB_VBMETA_SYSTEM := system system_ext
+BOARD_AVB_VBMETA_SYSTEM_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_VBMETA_SYSTEM_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 0
+BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX_LOCATION := 2
+
+# vbmeta_product: product (stock: location 5)
+BOARD_AVB_VBMETA_CUSTOM_PARTITIONS := product
+BOARD_AVB_VBMETA_PRODUCT := product
+BOARD_AVB_VBMETA_PRODUCT_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_VBMETA_PRODUCT_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_VBMETA_PRODUCT_ROLLBACK_INDEX := 0
+BOARD_AVB_VBMETA_PRODUCT_ROLLBACK_INDEX_LOCATION := 5
+
+# init_boot: chained (stock: location 8)
+BOARD_AVB_INIT_BOOT_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_INIT_BOOT_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_INIT_BOOT_ROLLBACK_INDEX := 0
+BOARD_AVB_INIT_BOOT_ROLLBACK_INDEX_LOCATION := 8
+
+# Security patch levels: platform comes from Lineage; vendor/boot are the stock prebuilts
+VENDOR_SECURITY_PATCH := 2026-03-05
+BOOT_SECURITY_PATCH := 2026-09-01
+
+# SELinux: only system_ext/product policy (vendor policy is the stock prebuilt).
+# Unisoc/Xiaomi system_ext public types the stock vendor policy expects (generated, see
+# sepolicy/system_ext/public/unisoc_types.te) + their frozen API-33 copy for the mapping.
+SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/public
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/private
+BOARD_SYSTEM_EXT_SEPOLICY_PREBUILT_DIRS += $(DEVICE_PATH)/sepolicy/system_ext
+
+# VINTF: the vendor manifest/matrix are in the stock vendor image (target FCM level 7)
+
+# Properties
+TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop

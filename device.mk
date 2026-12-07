@@ -1,0 +1,59 @@
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+# Redmi A7 Pro / POCO C81 (Pro): arctic, Unisoc T7250 (ums9230 / qogirl6).
+# Bring-up layout (D5=A, D6=A, see Workdir PLAN.md): the whole vendor side (boot, vendor_boot,
+# dtbo, vendor, odm, vendor_dlkm, system_dlkm) is stock OS3.0.5.0.WBVINXM and prebuilt.
+# This tree builds only init_boot, system, system_ext, product and our vbmeta_system/vbmeta_product.
+
+DEVICE_PATH := device/xiaomi/arctic
+
+# Shipping API level: stock ro.product.first_api_level=36 (system); the vendor is frozen at 33
+# (ro.board.first_api_level / ro.board.api_level, see BoardConfig.mk).
+PRODUCT_SHIPPING_API_LEVEL := 36
+
+# Virtual A/B with compression (stock: userspace snapshots, xor, io_uring, batch writes)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.mk)
+# COW version left at the default: first-stage snapuserd comes from the stock vendor_boot ramdisk.
+PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := lz4
+
+# Emulated storage, FBE (fstab and encryption options come from the stock vendor ramdisk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
+
+# Dynamic partitions
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+PRODUCT_BUILD_SUPER_PARTITION := false
+
+# A/B
+AB_OTA_POSTINSTALL_CONFIG += \
+    RUN_POSTINSTALL_system=true \
+    POSTINSTALL_PATH_system=system/bin/otapreopt_script \
+    FILESYSTEM_TYPE_system=erofs \
+    POSTINSTALL_OPTIONAL_system=true
+
+PRODUCT_PACKAGES += \
+    checkpoint_gc \
+    otapreopt_script \
+    update_engine \
+    update_verifier
+
+# Boot control HAL, fastbootd and recovery: stock vendor / OrangeFox vendor_boot for now
+# (no Lineage recovery until the vendor_boot merge is done, see BoardConfig.mk).
+
+# Screen
+TARGET_SCREEN_HEIGHT := 1600
+TARGET_SCREEN_WIDTH := 720
+
+# Overlays (RRO): added from first-boot findings
+PRODUCT_ENFORCE_RRO_TARGETS := *
+
+# Soong namespaces
+PRODUCT_SOONG_NAMESPACES += \
+    $(DEVICE_PATH)
+
+# Characteristics (stock ro.build.characteristics)
+PRODUCT_CHARACTERISTICS := nosdcard
+
+# TODO (Phase 5, docs/IMS-PLAN.md): Unisoc IMS stack from the stock system/system_ext/product
+# (unisoc_ims_common.jar, radio_interactor_common.jar, ims.apk, radio_interactor_service.apk,
+# ims_bridged) via vendor/xiaomi/arctic once proprietary-files.txt exists.

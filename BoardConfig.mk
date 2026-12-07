@@ -59,7 +59,12 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 TARGET_NO_RECOVERY := true
 
 # init_boot: built (generic ramdisk, Lineage first-stage init); stock init_boot is header v4
+# Both are needed: BOARD_INIT_BOOT_HEADER_VERSION feeds soong's generated module, but the make rule
+# that writes out/init_boot.img only passes BOARD_MKBOOTIMG_INIT_ARGS. Without it mkbootimg writes a
+# header v0 image, the Unisoc bootloader misreads it, and both normal boot and recovery loop
+# (lineage-1 flash, 2026-12-07).
 BOARD_INIT_BOOT_HEADER_VERSION := 4
+BOARD_MKBOOTIMG_INIT_ARGS += --header_version $(BOARD_INIT_BOOT_HEADER_VERSION)
 BOARD_RAMDISK_USE_LZ4 := true
 
 # Partitions (stock sizes, bytes)

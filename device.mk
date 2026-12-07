@@ -40,6 +40,10 @@ PRODUCT_PACKAGES += \
 # Boot control HAL, fastbootd and recovery: stock vendor / OrangeFox vendor_boot for now
 # (no Lineage recovery until the vendor_boot merge is done, see BoardConfig.mk).
 
+# vendor_boot/boot are stock prebuilts: no vendor ramdisk to make the debug variants from
+PRODUCT_BUILD_DEBUG_BOOT_IMAGE := false
+PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
+
 # Screen
 TARGET_SCREEN_HEIGHT := 1600
 TARGET_SCREEN_WIDTH := 720

@@ -58,9 +58,13 @@ endif
 
 # The images are built with --input-directory-filter-file <partition>_intermediates/file_list.txt
 # (only make-installed files): add the copied files to those lists, or build_image leaves them out
-$(call intermediates-dir-for,PACKAGING,vendor)/file_list.txt: PRIVATE_FILES += $(ARCTIC_VENDOR_OVERLAY_FILES)
-$(call intermediates-dir-for,PACKAGING,odm)/file_list.txt: PRIVATE_FILES += \
-  $(ARCTIC_ODM_OVERLAY_FILES) $(ARCTIC_ODM_PATCHED_FILES)
+# (only files make does not list already: build_image fails on a duplicate entry, e.g. NOTICE.xml.gz)
+$(call intermediates-dir-for,PACKAGING,vendor)/file_list.txt: PRIVATE_FILES += $(filter-out \
+  $(subst $(TARGET_OUT_VENDOR)/,,$(filter $(TARGET_OUT_VENDOR)/%,$(INTERNAL_VENDORIMAGE_FILES))),\
+  $(ARCTIC_VENDOR_OVERLAY_FILES))
+$(call intermediates-dir-for,PACKAGING,odm)/file_list.txt: PRIVATE_FILES += $(filter-out \
+  $(subst $(TARGET_OUT_ODM)/,,$(filter $(TARGET_OUT_ODM)/%,$(INTERNAL_ODMIMAGE_FILES))),\
+  $(ARCTIC_ODM_OVERLAY_FILES) $(ARCTIC_ODM_PATCHED_FILES))
 
 # check_vintf reads the staged partitions directly: run it after the copies (overlaid VINTF
 # fragments, patched odm SKU manifests)

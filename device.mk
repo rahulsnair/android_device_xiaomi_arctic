@@ -73,6 +73,12 @@ TARGET_SCREEN_WIDTH := 720
 # Overlays (RRO): added from first-boot findings
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
+# Face unlock enrollment (FaceEnroll/Android.bp): Settings' own enroll screen evicts mifaced from
+# the front camera; this one hands its preview surface to the face HAL instead.
+PRODUCT_PACKAGES += \
+    ArcticFaceEnroll \
+    ArcticSettingsFaceEnrollOverlay
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)

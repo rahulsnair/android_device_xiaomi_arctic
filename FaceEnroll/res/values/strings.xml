@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Face enrollment</string>
+    <string name="title">Set up face unlock</string>
+    <string name="hint_start">Center your face in the circle and slowly move your head</string>
+    <string name="done">Face added</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="error_generic">Face enrollment didn\'t work. Try again.</string>
+    <string name="error_timeout">Time limit reached. Try again.</string>
+</resources>

@@ -1,0 +1,29 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+// Face enrollment for the stock Xiaomi face HAL (mifaced, IFace/default).
+//
+// AOSP Settings' FaceEnrollEnrolling opens the front camera itself for its preview, and as the
+// foreground app it evicts mifaced's camera session, so enrollment fails (Workdir LOG.md
+// 2026-12-07/08). mifaced renders the preview itself into the surface handed to IFace enroll
+// (libmiface: "no preview handle has been received!"), so this activity passes its TextureView's
+// surface to FaceManager.enroll() and never opens the camera. Settings launches it through
+// config_face_enroll (overlay below).
+
+android_app {
+    name: "ArcticFaceEnroll",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    // FaceManager.enroll and FaceEnrollOptions are @hide; MANAGE_BIOMETRIC is signature-only.
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "ArcticSettingsFaceEnrollOverlay",
+    manifest: "overlay-settings/AndroidManifest.xml",
+    resource_dirs: ["overlay-settings/res"],
+    system_ext_specific: true,
+}

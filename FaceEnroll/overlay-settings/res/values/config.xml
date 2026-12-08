@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Enroll with ArcticFaceEnroll: preview rendered by mifaced, no second camera client. -->
+    <string name="config_face_enroll" translatable="false">org.lineageos.arctic.faceenroll/.FaceEnrollActivity</string>
+</resources>

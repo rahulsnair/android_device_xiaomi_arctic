@@ -12,3 +12,6 @@ on init
 on boot
     # The panel stays dark until something sets the backlight (sysfs max 4095).
     write /sys/class/backlight/sprd_backlight/brightness 1600
+    # The recovery init.rc only starts classes default and hal; the AOSP boot control HAL
+    # (vendor.boot-default) is class early_hal. fastbootd and update_engine_sideload need it.
+    class_start early_hal

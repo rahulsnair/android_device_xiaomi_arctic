@@ -3,4 +3,4 @@
 
 # source: hal_drm
 allow hal_drm mediacodec:fd use;
-allow hal_drm { appdomain -isolated_app }:fd use;
+allow hal_drm { appdomain -isolated_app_all }:fd use;

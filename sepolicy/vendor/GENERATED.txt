@@ -6,12 +6,12 @@ mapping 33.0.cil sha256 839b68a4c64d1fd4
 mapping 33.0.cil sha256 6d40121adfdf87a3
 types: stock 763, emitted 628 (rest declared by base)
 attributes: stock 50, emitted 54
-rule atoms: stock 24624, base 2825, emitted 22515 in 317 files; base atoms not in stock: 951
-file_contexts: stock 642 lines, emitted 541
+rule atoms: stock 24624, base 2825, emitted 22515 in 316 files; base atoms not in stock: 951
+file_contexts: stock 642 lines, emitted 539
 property_contexts: stock 359 lines, emitted 359
 service_contexts: stock 63 lines, emitted 63
 hwservice_contexts: stock 35 lines, emitted 35
-seapp_contexts: stock 2 lines, emitted 2
+seapp_contexts: stock 2 lines, emitted 1
 vndservice_contexts: stock 4 lines, emitted 2
 warnings (2):
   no 33.0 mapping for srmi_service_33_0: dropped

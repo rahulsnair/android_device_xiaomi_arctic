@@ -7,4 +7,4 @@ allow hal_drm_clearkey mediadrm_vendor_data_file:dir { add_name create getattr i
 allow hal_drm_clearkey mediadrm_vendor_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
 allow hal_drm_clearkey vndbinder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
 allow hal_drm_clearkey vndservicemanager:binder { call transfer };
-allow hal_drm_clearkey { appdomain -isolated_app }:fd use;
+allow hal_drm_clearkey { appdomain -isolated_app_all }:fd use;

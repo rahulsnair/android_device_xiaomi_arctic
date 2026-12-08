@@ -13,5 +13,6 @@ allow hal_gnss_ext_default self:capability sys_nice;
 # create_spl_link walks sysfs with find (stats UFS/DPU attributes).
 allow create_spl_link { sysfs_memory sysfs_dpu sysfs_block }:file getattr;
 
-# mi_thermald looks up the display feature sysfs dir.
-allow mi_thermald vendor_sysfs_displayfeature:dir search;
+# mi_thermald reads the display feature sysfs (brightness_clone).
+allow mi_thermald vendor_sysfs_displayfeature:dir r_dir_perms;
+allow mi_thermald vendor_sysfs_displayfeature:file r_file_perms;

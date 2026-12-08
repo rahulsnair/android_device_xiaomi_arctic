@@ -7,3 +7,10 @@ allow init sysfs_devices_block:file rw_file_perms;
 # fsck these labels (fsck failed, the mount went on). fsck also stats the partition's sysfs node.
 allow fsck { blackbox_block_device rescue_block_device }:blk_file rw_file_perms;
 allow fsck sysfs:file getattr;
+
+# After the queue/mq relabel (sysfs_devices_block): fsck.f2fs reads the disk queue limits and
+# create_spl_link walks the UFS device tree with find.
+allow fsck sysfs_devices_block:dir search;
+allow fsck sysfs_devices_block:file r_file_perms;
+allow create_spl_link sysfs_devices_block:dir r_dir_perms;
+allow create_spl_link sysfs_devices_block:file getattr;

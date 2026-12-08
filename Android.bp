@@ -9,7 +9,9 @@ soong_namespace {
 // below from the product (make honours LOCAL_OVERRIDES_MODULES of ETC modules). The stock vendor
 // has its own A13 build of each of these (or nothing at that path); built from source they would
 // put A16 vendor variants of libutils/libbase/libc++/libhidlbase/... into /vendor/lib*.
-// Found with the D5=B probe build (Workdir LOG.md 2026-12-08).
+// Found with the D5=B probe build (Workdir LOG.md 2026-12-08). Modules whose stock file the blobs
+// replace under the AOSP name (prefer: true, Workdir tools/aosp-collisions.txt) are not listed:
+// overriding them would drop the stock file.
 prebuilt_etc {
     name: "arctic_vendor_base_overrides",
     src: "arctic_vendor_base_overrides.txt",
@@ -17,31 +19,12 @@ prebuilt_etc {
     installable: false,
     overrides: [
         // base_vendor.mk
-        "boringssl_self_test_vendor",
         "com.android.hardware.cas",
-        "dumpsys_vendor",
         "filterPowerSupplyEvents.o",
         "gralloc.default",
-        "libbundlewrapper",
-        "libclearkeycasplugin",
-        "libdownmix",
-        "libdrmclearkeyplugin",
-        "libdynproc",
-        "libeffectproxy",
-        "libeffects",
-        "libhapticgenerator",
-        "libldnhncr",
         "libreference-ril",
-        "libreverbwrapper",
         "libril",
-        "libvisualizer",
         "shell_and_utilities_vendor",
-        // handheld_vendor.mk / media_vendor.mk
-        "audio.primary.default",
-        "libaudiopreprocessing",
-        "local_time.default",
-        "power.default",
-        "vibrator.default",
         // telephony_vendor.mk
         "rild",
         // vendor/lineage (charger images; the stock vendor has none)

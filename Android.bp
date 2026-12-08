@@ -10,24 +10,26 @@ soong_namespace {
 // has its own A13 build of each of these (or nothing at that path); built from source they would
 // put A16 vendor variants of libutils/libbase/libc++/libhidlbase/... into /vendor/lib*.
 // Found with the D5=B probe build (Workdir LOG.md 2026-12-08). Modules whose stock file the blobs
-// replace under the AOSP name (prefer: true, Workdir tools/aosp-collisions.txt) are not listed:
-// overriding them would drop the stock file.
+// replace under the AOSP name ("prefer" in Workdir tools/aosp-collisions.txt) are not listed:
+// overriding them would drop the stock file. "overlay" ones stay listed: their stock file is copied
+// by build/tasks/arctic-stock-overlay.mk and the AOSP module must not be built.
 prebuilt_etc {
     name: "arctic_vendor_base_overrides",
     src: "arctic_vendor_base_overrides.txt",
     vendor: true,
     installable: false,
     overrides: [
-        // base_vendor.mk
         "com.android.hardware.cas",
         "filterPowerSupplyEvents.o",
         "gralloc.default",
+        "libbundlewrapper",
+        "libdownmix",
         "libreference-ril",
+        "libreverbwrapper",
         "libril",
         "shell_and_utilities_vendor",
-        // telephony_vendor.mk
+        "libaudiopreprocessing",
         "rild",
-        // vendor/lineage (charger images; the stock vendor has none)
         "lineage_charger_animation_vendor",
     ],
 }

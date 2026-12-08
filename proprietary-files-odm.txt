@@ -17,7 +17,7 @@ odm/bin/mlipayd_trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|0d1d0bc85de61efd6f
 odm/bin/mrmd_trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|0c3eedf1cab4ebd6d72994b3d837c18e8b9f8dc0
 
 # odm/etc/NOTICE.xml.gz
-odm/etc/NOTICE.xml.gz|e877a80dda4295d38aabb407d31d43c7fcfbab8b
+odm/etc/NOTICE.xml.gz;EXTRACT_ONLY|e877a80dda4295d38aabb407d31d43c7fcfbab8b
 
 # odm/etc/NOTICE_GPL.html.gz
 odm/etc/NOTICE_GPL.html.gz|e0338c48664b1d730c39aeba83fca9d6ef039b56

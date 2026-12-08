@@ -2,9 +2,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 # Redmi A7 Pro / POCO C81 (Pro): arctic, Unisoc T7250 (ums9230 / qogirl6).
-# Bring-up layout (D5=A, D6=A, see Workdir PLAN.md): the whole vendor side (boot, vendor_boot,
-# dtbo, vendor, odm, vendor_dlkm, system_dlkm) is stock OS3.0.5.0.WBVINXM and prebuilt.
-# This tree builds only init_boot, system, system_ext, product and our vbmeta_system/vbmeta_product.
+# Layout (Workdir PLAN.md): vendor/odm from stock OS3.0.5.0.WBVINXM blobs (D5=B); kernel, modules,
+# dtbo, vendor_dlkm and system_dlkm built from source (D34, D38); vendor_boot not built (OrangeFox
+# with our first-stage modules on the phone). Built: boot, init_boot, dtbo, system, system_ext,
+# product, vendor, odm, vendor_dlkm, system_dlkm and our chained vbmeta_* images.
 
 DEVICE_PATH := device/xiaomi/arctic
 

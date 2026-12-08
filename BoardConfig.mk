@@ -50,7 +50,11 @@ TARGET_KERNEL_EXT_MODULE_ROOT := kernel/xiaomi/arctic-modules
 TARGET_KERNEL_EXT_MODULES := .
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_USES_GENERIC_KERNEL_IMAGE := true
-BOARD_PREBUILT_DTBOIMAGE := $(PREBUILT_PATH)/dtbo.img
+# dtbo.img built from the kernel source: kernel.mk builds the dtbs in DTBO_OBJ and packs only the
+# arctic overlay (stock entry 0, id 0x610600) with mkdtboimg cfg_create (stock: 14 entries, the
+# other 13 are Unisoc reference boards; the phone boots with androidboot.dtbo_idx=0).
+BOARD_KERNEL_SEPARATED_DTBO := true
+BOARD_DTBO_CFG := $(DEVICE_PATH)/configs/dtbo/dtbo.cfg
 
 # Boot image layout (stock: header v4, pagesize 4096, os_version/os_patch_level 0)
 BOARD_BOOT_HEADER_VERSION := 4
@@ -349,6 +353,12 @@ BOARD_AVB_INIT_BOOT_ROLLBACK_INDEX_LOCATION := 8
 INIT_BOOT_OS_VERSION := 13
 INIT_BOOT_SECURITY_PATCH := 2026-03-05
 BOARD_MKBOOTIMG_INIT_ARGS += --os_version 0 --os_patch_level 0
+
+# dtbo: chained like stock (vbmeta_b chain descriptor, location 6), our key
+BOARD_AVB_DTBO_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_DTBO_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_DTBO_ROLLBACK_INDEX := 0
+BOARD_AVB_DTBO_ROLLBACK_INDEX_LOCATION := 6
 
 # Security patch levels: platform comes from Lineage; vendor = stock blobs. boot keeps the stock
 # boot AVB value (not the GKI date) for the same KeyMint reason as init_boot; raise it only together

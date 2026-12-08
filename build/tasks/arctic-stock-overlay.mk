@@ -56,6 +56,12 @@ $(eval $(call arctic-stock-overlay,odm_patched,$(TARGET_OUT_ODM),$(ARCTIC_ODM_PA
   device/xiaomi/arctic/patched/odm))
 endif
 
+# The images are built with --input-directory-filter-file <partition>_intermediates/file_list.txt
+# (only make-installed files): add the copied files to those lists, or build_image leaves them out
+$(call intermediates-dir-for,PACKAGING,vendor)/file_list.txt: PRIVATE_FILES += $(ARCTIC_VENDOR_OVERLAY_FILES)
+$(call intermediates-dir-for,PACKAGING,odm)/file_list.txt: PRIVATE_FILES += \
+  $(ARCTIC_ODM_OVERLAY_FILES) $(ARCTIC_ODM_PATCHED_FILES)
+
 # check_vintf reads the staged partitions directly: run it after the copies (overlaid VINTF
 # fragments, patched odm SKU manifests)
 arctic_overlay_stamps := $(strip $(foreach n,vendor odm odm_patched,$(arctic_overlay_stamp_$(n))))

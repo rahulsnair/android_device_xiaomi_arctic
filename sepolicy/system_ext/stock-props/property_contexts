@@ -60,3 +60,5 @@ ro.audio.bigvolume.music_speaker                   u:object_r:system_prop:s0
 ro.audio.bigvolume.voice_speaker                   u:object_r:system_prop:s0
 ro.audio.bigvolume.voice_earpiece                  u:object_r:system_prop:s0
 ro.com.android.national.roaming                    u:object_r:telephony_config_prop:s0 exact int
+# Stock labels it netflix_bsp_rev_prop (Xiaomi type); readable public type instead (set from system.prop).
+ro.netflix.bsp_rev                                 u:object_r:exported_system_prop:s0

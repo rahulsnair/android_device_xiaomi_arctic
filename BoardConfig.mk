@@ -40,9 +40,11 @@ AB_OTA_PARTITIONS += \
     vbmeta_product \
     vbmeta_system
 
-# Kernel (D6=A): stock Google GKI boot.img (5.15.194-android13-8), never rebuilt here.
-# Note: with AVB on, the build re-adds a hash footer to out/boot.img. Slot b already holds the
-# stock boot, so out/boot.img is not flashed.
+# Kernel (D6=A, Phase 6A/D31): Google certified GKI boot.img, never rebuilt here.
+# Currently android13-5.15-2026-09_r6 = 5.15.211-android13-8-00076-gdafddb0e137a-ab16965219
+# (ci.android.com build 16965219, kernel_aarch64 signed/certified-boot-img), verified on device
+# with the stock vendor_boot/vendor_dlkm modules (Workdir tools/kmi-check.py CLEAN). The build
+# replaces Google's AVB footer with our chained one (below).
 TARGET_NO_KERNEL := true
 BOARD_PREBUILT_BOOTIMAGE := $(PREBUILT_PATH)/boot.img
 BOARD_PREBUILT_DTBOIMAGE := $(PREBUILT_PATH)/dtbo.img
@@ -165,6 +167,13 @@ BOARD_AVB_VBMETA_ODM_ROLLBACK_INDEX_LOCATION := 7
 VENDOR_OS_VERSION := 13
 ODM_OS_VERSION := 13
 
+# boot: chained (stock: location 1), same version fields as stock boot (see init_boot note)
+BOARD_AVB_BOOT_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_BOOT_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_BOOT_ROLLBACK_INDEX := 0
+BOARD_AVB_BOOT_ROLLBACK_INDEX_LOCATION := 1
+BOOT_OS_VERSION := 13
+
 # init_boot: chained (stock: location 8)
 BOARD_AVB_INIT_BOOT_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_INIT_BOOT_ALGORITHM := SHA256_RSA4096
@@ -178,9 +187,11 @@ INIT_BOOT_OS_VERSION := 13
 INIT_BOOT_SECURITY_PATCH := 2026-03-05
 BOARD_MKBOOTIMG_INIT_ARGS += --os_version 0 --os_patch_level 0
 
-# Security patch levels: platform comes from Lineage; vendor = stock blobs, boot = stock prebuilt
+# Security patch levels: platform comes from Lineage; vendor = stock blobs. boot keeps the stock
+# boot AVB value (not the GKI date) for the same KeyMint reason as init_boot; raise it only together
+# with a data wipe (v0.5 release keys).
 VENDOR_SECURITY_PATCH := 2026-03-05
-BOOT_SECURITY_PATCH := 2026-09-01
+BOOT_SECURITY_PATCH := 2026-03-05
 
 # SELinux vendor + odm policy (D5=B): generated from the stock vendor/odm_sepolicy.cil by Workdir
 # tools/regen-vendor-sepolicy.sh (platform 33.0 references translated with the 33.0 compat mapping;

@@ -329,16 +329,10 @@ ARCTIC_AVB_KEY := device/xiaomi/arctic-prebuilts/keys/avb/avb_arctic_rsa4096.pem
 BOARD_AVB_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_ROLLBACK_INDEX := 0
-# Top vbmeta = stock's descriptor set (D44): also chain the modem images with the stock Xiaomi key
-# (sha1 81c7f4fc, all stock chains use it) at the stock locations; they are never built or flashed
-# by us. Stock's countrycode hash (per-device data) and mi_ext hashtree (deleted) are left out.
-ARCTIC_STOCK_FW_KEY := $(DEVICE_PATH)/configs/avb/xiaomi-stock-firmware.avbpubkey
-BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += \
-    --chain_partition l_modem:11:$(ARCTIC_STOCK_FW_KEY) \
-    --chain_partition l_ldsp:12:$(ARCTIC_STOCK_FW_KEY) \
-    --chain_partition l_gdsp:13:$(ARCTIC_STOCK_FW_KEY) \
-    --chain_partition pm_sys:14:$(ARCTIC_STOCK_FW_KEY) \
-    --chain_partition l_agdsp:15:$(ARCTIC_STOCK_FW_KEY)
+# Top vbmeta (D44): stock's chains for boot, dtbo, init_boot, vendor_boot and the vbmeta_* images.
+# Not mirrored: the modem chains (l_modem/l_ldsp/l_gdsp/pm_sys/l_agdsp; the vendor modem_control
+# loads and verifies those images by their own footers, and target-files' vbmeta digest would need
+# the stock modem images in the build), countrycode hash (per-device data), mi_ext (deleted).
 
 # vendor_boot: chained like stock (location 18), our key
 BOARD_AVB_VENDOR_BOOT_KEY_PATH := $(ARCTIC_AVB_KEY)

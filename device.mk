@@ -56,6 +56,7 @@ AB_OTA_POSTINSTALL_CONFIG += \
 PRODUCT_PACKAGES += \
     otapreopt_script \
     update_engine \
+    update_engine_sideload \
     update_verifier
 
 # vendor_boot with Lineage recovery (D44, see BoardConfig.mk). Vendor ramdisk = stock's first-stage

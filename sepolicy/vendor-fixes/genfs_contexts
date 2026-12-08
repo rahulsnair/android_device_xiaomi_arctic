@@ -1,0 +1,4 @@
+# UFS disk queue/blk-mq attributes: AOSP init.rc writes rootdisk/userdata queue/discard_max_bytes
+# and "requires enabling selinux entry for sda in vendor side"; A16 init also reads mq/*/nr_tags.
+genfscon sysfs /devices/platform/soc/soc:ap-apb/20200000.ufs/host0/target0:0:0/0:0:0:0/block/sda/queue u:object_r:sysfs_devices_block:s0
+genfscon sysfs /devices/platform/soc/soc:ap-apb/20200000.ufs/host0/target0:0:0/0:0:0:0/block/sda/mq u:object_r:sysfs_devices_block:s0

@@ -124,3 +124,65 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/modules/init.insmod.cfg:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/init.insmod.cfg \
     $(DEVICE_PATH)/configs/modules/modules.load.cali:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.load.cali \
     $(DEVICE_PATH)/configs/modules/modules.load.charger:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.load.charger
+
+# v0.5 release signing, part 2 (Workdir PLAN.md D41): modules that name their own in-tree AOSP
+# certificate keep it even with release keys (D40). Point them at certs/Android.bp: the APEX
+# containers (VNDK APEXes use the com.android.vndk pseudo name) and the APKs inside APEXes.
+# Only with the release keys present (vendor/lineage-priv/keys/keys.mk, D40).
+ifneq ($(wildcard vendor/lineage-priv/keys/keys.mk),)
+ARCTIC_RELEASE_APEXES := \
+    com.android.adbd \
+    com.android.adservices \
+    com.android.appsearch \
+    com.android.art \
+    com.android.bt \
+    com.android.cellbroadcast \
+    com.android.configinfrastructure \
+    com.android.conscrypt \
+    com.android.crashrecovery \
+    com.android.devicelock \
+    com.android.extservices \
+    com.android.healthfitness \
+    com.android.i18n \
+    com.android.ipsec \
+    com.android.media \
+    com.android.media.swcodec \
+    com.android.mediaprovider \
+    com.android.neuralnetworks \
+    com.android.nfcservices \
+    com.android.ondevicepersonalization \
+    com.android.os.statsd \
+    com.android.permission \
+    com.android.profiling \
+    com.android.resolv \
+    com.android.rkpd \
+    com.android.runtime \
+    com.android.scheduling \
+    com.android.sdkext \
+    com.android.telephonycore \
+    com.android.tethering \
+    com.android.tzdata \
+    com.android.uprobestats \
+    com.android.uwb \
+    com.android.virt \
+    com.android.vndk \
+    com.android.wifi
+PRODUCT_CERTIFICATE_OVERRIDES += \
+    $(foreach a,$(ARCTIC_RELEASE_APEXES),$(a):arctic.$(a).certificate) \
+    ServiceWifiResources:arctic.com.android.wifi.resources.certificate \
+    WifiDialog:arctic.com.android.wifi.dialog.certificate \
+    OsuLogin:arctic.com.android.hotspot2.osulogin.certificate \
+    ServiceUwbResources:arctic.com.android.uwb.resources.certificate \
+    ServiceConnectivityResources:arctic.com.android.connectivity.resources.certificate \
+    SafetyCenterResources:arctic.com.android.safetycenter.resources.certificate \
+    AdServicesApk:arctic.com.android.adservices.api.certificate \
+    FederatedCompute:arctic.com.android.federatedcompute.certificate \
+    HealthConnectController:arctic.com.android.healthconnect.controller.certificate \
+    HealthConnectBackupRestore:arctic.com.android.health.connect.backuprestore.certificate \
+    com.android.appsearch.apk:arctic.com.android.appsearch.apk.certificate
+# @BLUETOOTH in plat_mac_permissions.xml (system/sepolicy keys.conf) comes from
+# MAINLINE_BLUETOOTH_SEPOLICY_DEV_CERTIFICATES, which stays on the in-tree TEST dir unless set (only
+# com.google.android.bt follows the default cert). v0.5 run 1: Bluetooth.apk signed with our
+# bluetooth key got seinfo "default" -> zygote abort on every com.android.bluetooth start.
+PRODUCT_MAINLINE_BLUETOOTH_SEPOLICY_DEV_CERTIFICATES := vendor/lineage-priv/keys
+endif

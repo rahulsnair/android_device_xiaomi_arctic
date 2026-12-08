@@ -35,7 +35,6 @@ allow system_app hal_extRadio_hwservice:hwservice_manager find;
 allow system_app hal_fingerprint_default:binder { call transfer };
 allow system_app hal_gnss_ext_default:binder { call transfer };
 allow system_app hal_gnss_ext_default:fd use;
-allow system_app hal_health_storage_hwservice:binder call;
 allow system_app hal_memtrack_default:binder call;
 allow system_app hal_micharge_default:binder call;
 allow system_app hal_micharge_hwservice:hwservice_manager find;

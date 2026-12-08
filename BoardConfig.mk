@@ -74,6 +74,9 @@ BOARD_VENDOR_BOOTIMAGE_PARTITION_SIZE := 104857600
 BOARD_INIT_BOOT_IMAGE_PARTITION_SIZE := 8388608
 BOARD_DTBOIMG_PARTITION_SIZE := 8388608
 
+# Mount point for the Xiaomi blackbox partition (vendor fstab; stock system has /blackbox).
+BOARD_ROOT_EXTRA_FOLDERS += blackbox
+
 # Dynamic partitions (stock super 10200547328, group group_unisoc max 10190061568).
 # mi_ext is not listed: it is deleted at install (stock vendor fstab would overlay Xiaomi apps
 # from it onto /system and /product).

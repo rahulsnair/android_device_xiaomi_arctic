@@ -70,6 +70,20 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/modules/modules.load.recovery:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules/modules.load.recovery \
     $(DEVICE_PATH)/recovery/root/init.recovery.arctic.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.arctic.rc
 
+# Touch in Lineage recovery: the panel drivers (novatek nt36528a, omnivision td4160, chipone icnl9916x
+# + xiaomi_touch, lct_tp) are only in vendor_dlkm on stock, so stock recovery has no touch. They are
+# appended to modules.load.recovery (recovery-only; normal boot's modules.load is unchanged), and their
+# firmware goes to the recovery ramdisk, where firmware_class.path /odm/firmware -> /vendor/odm/firmware.
+ARCTIC_TOUCH_FW := \
+    chipone_firmware.bin \
+    novatek_ts_hx_fw.bin \
+    novatek_ts_hx_mp.bin \
+    novatek_ts_tianm_fw.bin \
+    novatek_ts_tianm_mp.bin \
+    omnivision_ts_truly_fw.img
+PRODUCT_COPY_FILES += \
+    $(foreach f,$(ARCTIC_TOUCH_FW),vendor/xiaomi/arctic/proprietary/odm/firmware/$(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/firmware/$(f))
+
 # Recovery HALs (AOSP): boot control on misc via libboot_control. The phone's misc uses the AOSP
 # bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
 # libboot_control too (Workdir docs/LOG.md 2026-12-08), so both sides read/write the same slot data.

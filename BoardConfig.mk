@@ -105,9 +105,10 @@ BOARD_MKBOOTIMG_INIT_ARGS += --header_version $(BOARD_INIT_BOOT_HEADER_VERSION)
 BOARD_RAMDISK_USE_LZ4 := true
 
 # First-stage modules in the vendor ramdisk (vb16 lists: stock minus the sourceless
-# perf_helper/binder_prio). BOOT_KERNEL_MODULES = every module copied (= stock modules.load.recovery,
-# 164), BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD = normal-boot modules.load (70). modules.load.recovery
-# itself is installed by device.mk. The same .ko files stay in vendor_dlkm, as on stock.
+# perf_helper/binder_prio). BOOT_KERNEL_MODULES = every module copied (= modules.load.recovery: stock's
+# 164 + 5 touch modules for recovery only, see device.mk), BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD =
+# normal-boot modules.load (70, as stock). modules.load.recovery itself is installed by device.mk.
+# The same .ko files stay in vendor_dlkm, as on stock.
 BOOT_KERNEL_MODULES := $(strip $(shell cat $(DEVICE_PATH)/configs/modules/modules.load.recovery))
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/configs/modules/modules.load.vendor_boot))
 

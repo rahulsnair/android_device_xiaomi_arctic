@@ -7,9 +7,6 @@ get_prop(hal_graphics_composer_default, graphics_config_writable_prop)
 # vendor_sys_prop reads: refnotify (modem time/ref service) and the camera HAL init thread.
 get_prop({ refnotify hal_camera_default }, vendor_sys_prop)
 
-# rild reads a system_prop name (system-public type).
-get_prop(rild, system_prop)
-
 # GNSS ext HAL raises thread priority (LCSMGT_TASK / libgps).
 allow hal_gnss_ext_default self:capability sys_nice;
 

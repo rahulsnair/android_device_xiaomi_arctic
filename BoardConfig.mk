@@ -30,9 +30,11 @@ TARGET_NO_BOOTLOADER := true
 # API levels: frozen A13 vendor (stock ro.board.first_api_level=33). BOARD_API_LEVEL is set by the build.
 BOARD_SHIPPING_API_LEVEL := 33
 
-# A/B. The OTA carries every slotted image we build (D44): the first-stage modules in vendor_boot
-# must match the kernel in boot, and a sideload installs to the other slot, which must be complete.
-# Firmware partitions are never in the OTA (Workdir docs/SAFETY.md; slot a gets them via D45).
+# A/B. The OTA carries every slotted image we build (D44) except the top vbmeta: the first-stage
+# modules in vendor_boot must match the kernel in boot, and a sideload installs to the other slot,
+# which must be complete. Firmware partitions are never in the OTA (Workdir docs/SAFETY.md; slot a
+# gets them via D45). The top vbmeta is never in the OTA either (D47-R, see AVB below): both slots
+# keep the stock, Xiaomi-signed vbmeta.
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS += \
     boot \
@@ -43,7 +45,6 @@ AB_OTA_PARTITIONS += \
     system \
     system_dlkm \
     system_ext \
-    vbmeta \
     vbmeta_odm \
     vbmeta_product \
     vbmeta_system \
@@ -320,9 +321,12 @@ TARGET_SCREEN_DENSITY := 320
 
 # AVB (Workdir docs/DEVICE.md "AVB / custom system rules"):
 # - never ship vbmeta flags (disable-verity/verification loops this bootloader);
-# - top vbmeta: ours since D44 (it is in the OTA; before, stock vbmeta_b with the Xiaomi key stayed).
-#   Our chained images use our own key (D16): the unlocked
-#   bootloader accepts the chain key mismatch (verified with a testkey vbmeta_system in Phase 4).
+# - top vbmeta: STOCK, never ours (D47-R, 2026-12-09). uboot hands the SHA-256 of the top vbmeta's
+#   signing key to the Unisoc TEE as root of trust ("use vbmeta avb key" -> "uboot_set_root_of_trust"),
+#   also when unlocked. With our key the TEE panics on every boot (tospanic). So vbmeta is not in
+#   AB_OTA_PARTITIONS; the vbmeta.img built here is for avbtool checks only, never flash it.
+#   Our chained images use our own key (D16): the unlocked bootloader accepts the chain key
+#   mismatch under the stock vbmeta (verified with a testkey vbmeta_system in Phase 4, v0.5).
 # - rollback index locations match the stock chain descriptors.
 BOARD_AVB_ENABLE := true
 # Soong only accepts in-tree key paths: keys is a git-ignored symlink to ~/.android-certs/arctic
@@ -331,7 +335,7 @@ ARCTIC_AVB_KEY := device/xiaomi/arctic-prebuilts/keys/avb/avb_arctic_rsa4096.pem
 BOARD_AVB_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_ROLLBACK_INDEX := 0
-# Top vbmeta (D44): stock's chains for boot, dtbo, init_boot, vendor_boot and the vbmeta_* images.
+# Top vbmeta (built, not shipped, D47-R): stock's chains for boot, dtbo, init_boot, vendor_boot and the vbmeta_* images.
 # Not mirrored: the modem chains (l_modem/l_ldsp/l_gdsp/pm_sys/l_agdsp; the vendor modem_control
 # loads and verifies those images by their own footers, and target-files' vbmeta digest would need
 # the stock modem images in the build), countrycode hash (per-device data), mi_ext (deleted).

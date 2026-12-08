@@ -192,6 +192,8 @@ SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/public
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/private
 # Unisoc IMS (ims_bridged, IMS binder services), hand-written; private/ is generated.
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/ims
+# Stock system-side property labels the stock vendor reads (else default_prop denials).
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/stock-props
 BOARD_SYSTEM_EXT_SEPOLICY_PREBUILT_DIRS += $(DEVICE_PATH)/sepolicy/system_ext
 
 # VINTF (D5=B): stock vendor manifest (minus its <sepolicy> 33.0: assemble_vintf adds ours; minus

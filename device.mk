@@ -116,3 +116,10 @@ $(call inherit-product, vendor/xiaomi/arctic/extra-odm/extra.mk)
 # blobs use, plus default HALs/rild next to the stock ones (see Android.bp).
 PRODUCT_PACKAGES += \
     arctic_vendor_base_overrides
+
+# Stock vendor_dlkm module loading config + bootmode load lists (init.insmod.sh reads these via
+# /vendor/lib/modules -> /vendor_dlkm/lib/modules; kernel.mk generates modules.load/dep/alias/softdep).
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/modules/init.insmod.cfg:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/init.insmod.cfg \
+    $(DEVICE_PATH)/configs/modules/modules.load.cali:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.load.cali \
+    $(DEVICE_PATH)/configs/modules/modules.load.charger:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.load.charger

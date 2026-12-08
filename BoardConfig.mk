@@ -40,19 +40,22 @@ AB_OTA_PARTITIONS += \
     vbmeta_product \
     vbmeta_system
 
-# Kernel (D6=A, Phase 6A/D31): Google certified GKI boot.img, never rebuilt here.
-# Currently android13-5.15-2026-09_r6 = 5.15.211-android13-8-00076-gdafddb0e137a-ab16965219
-# (ci.android.com build 16965219, kernel_aarch64 signed/certified-boot-img), verified on device
-# with the stock vendor_boot/vendor_dlkm modules (Workdir tools/kmi-check.py CLEAN). The build
-# replaces Google's AVB footer with our chained one (below).
-TARGET_NO_KERNEL := true
-BOARD_PREBUILT_BOOTIMAGE := $(PREBUILT_PATH)/boot.img
+# Kernel (D34/D35/D37): full inline build from source (pure ACK 5.15.223 core + Unisoc/arctic
+# modules/DTS + arctic.config, plus arctic-modules via TARGET_KERNEL_EXT_MODULES).
+# The 11 sourceless Xiaomi HyperOS helpers are omitted from BOARD_VENDOR_KERNEL_MODULES_LOAD.
+TARGET_KERNEL_SOURCE := kernel/xiaomi/arctic
+TARGET_KERNEL_CONFIG := gki_defconfig arctic.config
+TARGET_KERNEL_ADDITIONAL_FLAGS := KCFLAGS=-D__ANDROID_COMMON_KERNEL__
+TARGET_KERNEL_EXT_MODULE_ROOT := kernel/xiaomi/arctic-modules
+TARGET_KERNEL_EXT_MODULES := .
+BOARD_KERNEL_IMAGE_NAME := Image
+BOARD_USES_GENERIC_KERNEL_IMAGE := true
 BOARD_PREBUILT_DTBOIMAGE := $(PREBUILT_PATH)/dtbo.img
 
-# Boot image layout (stock: header v4, pagesize 4096)
+# Boot image layout (stock: header v4, pagesize 4096, os_version/os_patch_level 0)
 BOARD_BOOT_HEADER_VERSION := 4
 BOARD_KERNEL_PAGESIZE := 4096
-BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
+BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION) --os_version 0 --os_patch_level 0
 
 # vendor_boot: not built (PRODUCT_BUILD_VENDOR_BOOT_IMAGE := false in device.mk). The phone keeps
 # its vendor_boot (stock copy in arctic-prebuilts/images/vendor_boot.img): first-stage modules,
@@ -95,10 +98,160 @@ BOARD_GROUP_UNISOC_PARTITION_LIST := \
     vendor_dlkm
 
 # vendor + odm are built (D5=B, Workdir PLAN.md D26) from the stock files in vendor/xiaomi/arctic.
-# The D5=A stock images stay in arctic-prebuilts as the fallback.
-# Kernel modules stay prebuilt (stock images, byte-identical) until Phase 6.
-BOARD_PREBUILT_VENDOR_DLKMIMAGE := $(PREBUILT_PATH)/vendor_dlkm.img
+# vendor_dlkm is built from source (Phase 6B/D34, modules + modules.load); system_dlkm stays
+# prebuilt (Google GKI zram/zsmalloc, unused on stock).
 BOARD_PREBUILT_SYSTEM_DLKMIMAGE := $(PREBUILT_PATH)/system_dlkm.img
+BOARD_VENDOR_KERNEL_MODULES_LOAD := \
+    unisoc_userlog.ko \
+    trusty.ko \
+    trusty-pm.ko \
+    trusty-log.ko \
+    trusty-irq.ko \
+    trusty-ipc.ko \
+    trusty-virtio.ko \
+    sprd_shm.ko \
+    cfg80211.ko \
+    sprd-bc1p2.ko \
+    sprd_usbpinmux.ko \
+    sprd_aphang.ko \
+    sprd_flash_drv.ko \
+    flash_ic_ocp8137.ko \
+    flash_ic_ocp81375.ko \
+    sprd_camsys_pw_domain.ko \
+    unisoc_mm_emem.ko \
+    sprd-dma.ko \
+    system_heap.ko \
+    unisoc-iommu.ko \
+    ion_ipc_trusty.ko \
+    cma_heap.ko \
+    sprd-dmabuf.ko \
+    sprd_sensor.ko \
+    sprd_camera.ko \
+    sprd_qvga_drv.ko \
+    qvga_cxt_gc6163b_i.ko \
+    qvga_st_sc080cs_ii.ko \
+    qvga_cxt_sp0821_iii.ko \
+    sprd_cpp.ko \
+    apsys-dvfs.ko \
+    mmdvfs.ko \
+    unisoc_multi_control.ko \
+    sprd-drm.ko \
+    sprd-gsp.ko \
+    sm5109.ko \
+    sprd_cpu_cooling.ko \
+    extcon-usb-gpio.ko \
+    microarray_fp.ko \
+    core.ko \
+    gpio.ko \
+    pinctrl.ko \
+    mali_kbase.ko \
+    sprd-vsp-pw-domain.ko \
+    vpu.ko \
+    jpg.ko \
+    leds-sc27xx-bltc.ko \
+    ledtrig-pattern.ko \
+    pinctrl-sprd.ko \
+    pinctrl-sprd-qogirl6.ko \
+    spi-sprd.ko \
+    pwm-sprd.ko \
+    sc27xx_adc.ko \
+    sc27xx-poweroff.ko \
+    sc27xx_tsensor_thermal.ko \
+    sprd_ddr_dvfs.ko \
+    dmc_drv.ko \
+    unisoc_last_kmsg.ko \
+    cpufreq_userspace.ko \
+    sprd_freq_limit.ko \
+    sprd_bcl.ko \
+    unisoc_wcn_bsp.ko \
+    sprd_wlan_combo.ko \
+    thermal-generic-adc.ko \
+    sprd_virt_thm.ko \
+    sprd_tcpm.ko \
+    phy-sprd-commonphy.ko \
+    phy-sprd-qogirl6.ko \
+    battery_secret_manager.ko \
+    acl16_slg2.ko \
+    ds28e30.ko \
+    sc27xx_typec.ko \
+    sprd_battery_info.ko \
+    sc27xx_fuel_gauge.ko \
+    sc27xx_fuel_gauge_v2.ko \
+    sprd_uid.ko \
+    sprd_powerupcause.ko \
+    lc_charger_class.ko \
+    xm_smart_charger.ko \
+    sgm41513-charger.ko \
+    sc89601-charger.ko \
+    upm691x-charger.ko \
+    sprd-charger-manager.ko \
+    sprd_typec_displayport.ko \
+    sc27xx_pd.ko \
+    sprd_map.ko \
+    ims_bridge.ko \
+    sprd_pmic_wdt.ko \
+    xiaomi_touch.ko \
+    lct_tp.ko \
+    novatek_nt36528a_spi_ts.ko \
+    td4160_spi.ko \
+    chipone_icnl9916x_spi_ts.ko \
+    musb_hdrc.ko \
+    musb_sprd.ko \
+    cpufreq_userspace.ko \
+    sprd_cp_dvfs.ko \
+    agdsp_pd.ko \
+    audio-dsp-dump.ko \
+    sprd_audio_usb_offload.ko \
+    audio_mem.ko \
+    sprd_apipe.ko \
+    audio_sipc.ko \
+    audio-pipe.ko \
+    mcdt_hw_r2p0.ko \
+    sprd_audcp_dvfs.ko \
+    sprd_audcp_boot.ko \
+    lct_audio_info.ko \
+    snd-soc-sprd-pa-fs1815.ko \
+    snd-soc-sprd-pa-aw87xxx.ko \
+    snd-soc-sprd-codec-sc2730.ko \
+    snd-soc-sprd-codec-sc2730-power.ko \
+    snd-soc-sprd-codec-sc2730-power-dev.ko \
+    snd-soc-sprd-dummy-codec.ko \
+    snd-soc-sprd-pdm-r2p0.ko \
+    sprd-platform-pcm-routing.ko \
+    snd-soc-sprd-vbc-v4.ko \
+    snd-soc-sprd-vbc-fe.ko \
+    sprd-dmaengine-pcm.ko \
+    sprd-compr-2stage-dma.ko \
+    snd-soc-sprd-card.ko \
+    sprdbt_tty.ko \
+    sprd_fm.ko \
+    unisoc_gnss_common_ctl_all.ko \
+    unisoc_gnss_dbg.ko \
+    unisoc_gnss_pmnotify_ctl.ko \
+    mipiserdes_base.ko \
+    ums9230_serdes.ko \
+    sprd_coresight.ko \
+    sprd_coresight-tmc.ko \
+    sprd_coresight-funnel.ko \
+    sprd_coresight-replicator.ko \
+    sprd_coresight-etm4x.ko \
+    sprd_coresight-apetb-ctrl.ko \
+    sprd_coresight-apetb-main.ko \
+    kts_sync.ko \
+    unisoc_mm_reclaim.ko \
+    zram.ko \
+    zsmalloc.ko \
+    unisoc_pnp.ko \
+    cpumaxfreq.ko \
+    unisoc_binder.ko \
+    sla_core.ko \
+    kprobe_iomonitor.ko \
+    ntfs3.ko \
+    flash_ic_aw3641.ko \
+    fpc_fp.ko \
+    goodix_fp.ko \
+    silead_fp.ko \
+    simtray.ko
 
 # Filesystems (stock: logical partitions erofs, data f2fs)
 BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := erofs
@@ -166,6 +319,7 @@ BOARD_AVB_VBMETA_ODM_ROLLBACK_INDEX_LOCATION := 7
 # AVB props as stock (vendor/odm stay A13 blobs; see the init_boot note below on version fields)
 VENDOR_OS_VERSION := 13
 ODM_OS_VERSION := 13
+VENDOR_DLKM_OS_VERSION := 13
 
 # boot: chained (stock: location 1), same version fields as stock boot (see init_boot note)
 BOARD_AVB_BOOT_KEY_PATH := $(ARCTIC_AVB_KEY)

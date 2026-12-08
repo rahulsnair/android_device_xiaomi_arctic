@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-License-Identifier: Apache-2.0
+    Device configuration for arctic (720x1600, 320 dpi). Values from the stock HyperOS
+    OS3.0.5.0.WBVINXM product overlays: DevicesAndroidOverlay (cutout, corners, status bar)
+    and AospFrameworkResOverlay (auto-brightness curve; the stock vendor display map
+    full backlight = 650 nits is kept, curve points above 650 nits clamp there).
+-->
+<resources>
+    <!-- Centred camera hole: 82 x 74 px from the top centre. -->
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M 0,0 H -41 V 74 H 41 V 0 H 0 Z</string>
+    <!-- The status bar covers the cutout. -->
+    <dimen name="status_bar_height_default">74px</dimen>
+    <dimen name="status_bar_height_portrait">74px</dimen>
+
+    <dimen name="rounded_corner_radius">86px</dimen>
+    <dimen name="rounded_corner_radius_top">86px</dimen>
+    <dimen name="rounded_corner_radius_bottom">86px</dimen>
+
+    <!-- Auto-brightness (camera-based light sensor, sampled at screen-on) -->
+    <integer-array name="config_autoBrightnessLevels">
+        <item>2</item>
+        <item>4</item>
+        <item>6</item>
+        <item>8</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+        <item>35</item>
+        <item>40</item>
+        <item>45</item>
+        <item>50</item>
+        <item>55</item>
+        <item>60</item>
+        <item>65</item>
+        <item>70</item>
+        <item>75</item>
+        <item>80</item>
+        <item>85</item>
+        <item>90</item>
+        <item>95</item>
+        <item>100</item>
+        <item>120</item>
+        <item>140</item>
+        <item>160</item>
+        <item>180</item>
+        <item>200</item>
+        <item>220</item>
+        <item>240</item>
+        <item>260</item>
+        <item>280</item>
+        <item>300</item>
+        <item>320</item>
+        <item>340</item>
+        <item>360</item>
+        <item>380</item>
+        <item>400</item>
+        <item>420</item>
+        <item>440</item>
+        <item>460</item>
+        <item>480</item>
+        <item>500</item>
+        <item>700</item>
+        <item>900</item>
+        <item>1100</item>
+        <item>1300</item>
+        <item>1500</item>
+        <item>1700</item>
+        <item>1900</item>
+        <item>2000</item>
+        <item>2500</item>
+        <item>3000</item>
+        <item>3500</item>
+        <item>4000</item>
+        <item>4500</item>
+        <item>5000</item>
+        <item>5500</item>
+        <item>6000</item>
+        <item>6500</item>
+        <item>7000</item>
+        <item>7500</item>
+        <item>8000</item>
+        <item>8300</item>
+        <item>9000</item>
+        <item>10000</item>
+        <item>100000</item>
+    </integer-array>
+    <array name="config_autoBrightnessDisplayValuesNits">
+        <item>3</item>
+        <item>4.5</item>
+        <item>13</item>
+        <item>18</item>
+        <item>22</item>
+        <item>30</item>
+        <item>45</item>
+        <item>60</item>
+        <item>70</item>
+        <item>85</item>
+        <item>85</item>
+        <item>85</item>
+        <item>85</item>
+        <item>85</item>
+        <item>85</item>
+        <item>86</item>
+        <item>86</item>
+        <item>86</item>
+        <item>86</item>
+        <item>86</item>
+        <item>86</item>
+        <item>87</item>
+        <item>87</item>
+        <item>87</item>
+        <item>88</item>
+        <item>89</item>
+        <item>90</item>
+        <item>91</item>
+        <item>92</item>
+        <item>93</item>
+        <item>94</item>
+        <item>99</item>
+        <item>100</item>
+        <item>102</item>
+        <item>105</item>
+        <item>108</item>
+        <item>115</item>
+        <item>118</item>
+        <item>120</item>
+        <item>122</item>
+        <item>123</item>
+        <item>125</item>
+        <item>127</item>
+        <item>130</item>
+        <item>136</item>
+        <item>160</item>
+        <item>180</item>
+        <item>205</item>
+        <item>225</item>
+        <item>260</item>
+        <item>270</item>
+        <item>280</item>
+        <item>320</item>
+        <item>350</item>
+        <item>365</item>
+        <item>410</item>
+        <item>445</item>
+        <item>480</item>
+        <item>520</item>
+        <item>555</item>
+        <item>595</item>
+        <item>630</item>
+        <item>665</item>
+        <item>700</item>
+        <item>800</item>
+        <item>800</item>
+        <item>800</item>
+        <item>800</item>
+    </array>
+    <integer-array name="config_ambientBrighteningThresholds">
+        <item>7</item>
+        <item>10</item>
+        <item>10</item>
+        <item>30</item>
+        <item>100</item>
+        <item>400</item>
+        <item>600</item>
+        <item>1000</item>
+    </integer-array>
+    <integer-array name="config_ambientDarkeningThresholds">
+        <item>900</item>
+        <item>900</item>
+        <item>500</item>
+        <item>500</item>
+        <item>500</item>
+        <item>500</item>
+        <item>500</item>
+        <item>500</item>
+    </integer-array>
+    <integer-array name="config_ambientThresholdLevels">
+        <item>2</item>
+        <item>10</item>
+        <item>30</item>
+        <item>100</item>
+        <item>800</item>
+        <item>2000</item>
+        <item>4000</item>
+    </integer-array>
+    <integer-array name="config_screenBrighteningThresholds">
+        <item>0</item>
+    </integer-array>
+    <integer-array name="config_screenDarkeningThresholds">
+        <item>0</item>
+    </integer-array>
+    <integer-array name="config_screenThresholdLevels" />
+    <integer name="config_autoBrightnessBrighteningLightDebounce">1000</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">1000</integer>
+    <item name="config_brightnessRampRateFast" format="float" type="dimen">0.415038</item>
+    <item name="config_brightnessRampRateSlow" format="float" type="dimen">0.232283</item>
+</resources>

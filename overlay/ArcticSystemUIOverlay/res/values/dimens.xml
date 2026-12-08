@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-License-Identifier: Apache-2.0
+    From the stock HyperOS DevicesOverlay (OS3.0.5.0.WBVINXM): keeps status bar content
+    clear of the 86 px rounded corners.
+-->
+<resources>
+    <dimen name="rounded_corner_content_padding">44px</dimen>
+    <dimen name="status_bar_padding_top">16px</dimen>
+</resources>

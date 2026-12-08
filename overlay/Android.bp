@@ -1,0 +1,17 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "ArcticFrameworksOverlay",
+    manifest: "ArcticFrameworksOverlay/AndroidManifest.xml",
+    resource_dirs: ["ArcticFrameworksOverlay/res"],
+    system_ext_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "ArcticSystemUIOverlay",
+    manifest: "ArcticSystemUIOverlay/AndroidManifest.xml",
+    resource_dirs: ["ArcticSystemUIOverlay/res"],
+    system_ext_specific: true,
+}

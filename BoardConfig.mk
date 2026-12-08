@@ -30,15 +30,28 @@ TARGET_NO_BOOTLOADER := true
 # API levels: frozen A13 vendor (stock ro.board.first_api_level=33). BOARD_API_LEVEL is set by the build.
 BOARD_SHIPPING_API_LEVEL := 33
 
-# A/B
+# A/B. The OTA carries every slotted image we build (D44): the first-stage modules in vendor_boot
+# must match the kernel in boot, and a sideload installs to the other slot, which must be complete.
+# Firmware partitions are never in the OTA (Workdir docs/SAFETY.md; slot a gets them via D45).
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS += \
+    boot \
+    dtbo \
     init_boot \
+    odm \
     product \
     system \
+    system_dlkm \
     system_ext \
+    vbmeta \
+    vbmeta_odm \
     vbmeta_product \
-    vbmeta_system
+    vbmeta_system \
+    vbmeta_system_ext \
+    vbmeta_vendor \
+    vendor \
+    vendor_boot \
+    vendor_dlkm
 
 # Kernel (D34/D35/D37): full inline build from source (pure ACK 5.15.223 core + Unisoc/arctic
 # modules/DTS + arctic.config, plus arctic-modules via TARGET_KERNEL_EXT_MODULES).
@@ -56,16 +69,31 @@ BOARD_USES_GENERIC_KERNEL_IMAGE := true
 BOARD_KERNEL_SEPARATED_DTBO := true
 BOARD_DTBO_CFG := $(DEVICE_PATH)/configs/dtbo/dtbo.cfg
 
-# Boot image layout (stock: header v4, pagesize 4096, os_version/os_patch_level 0)
+# Boot image layout (stock: header v4, pagesize 4096, os_version/os_patch_level 0).
+# The offsets only matter for vendor_boot (the v4 boot header has no load addresses); stock
+# vendor_boot: base 0, kernel 0x8000, ramdisk 0x5400000, tags 0x100, dtb 0x1f00000, board ''.
 BOARD_BOOT_HEADER_VERSION := 4
 BOARD_KERNEL_PAGESIZE := 4096
+BOARD_KERNEL_BASE := 0x00000000
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION) --os_version 0 --os_patch_level 0
+BOARD_MKBOOTIMG_ARGS += --kernel_offset 0x00008000 --ramdisk_offset 0x05400000
+BOARD_MKBOOTIMG_ARGS += --tags_offset 0x00000100 --dtb_offset 0x01f00000
 
-# vendor_boot: not built (PRODUCT_BUILD_VENDOR_BOOT_IMAGE := false in device.mk). The phone keeps
-# its vendor_boot (stock copy in arctic-prebuilts/images/vendor_boot.img): first-stage modules,
-# fstab, DTB, recovery. Lineage recovery needs the vendor-ramdisk merge from the OrangeFox work
-# first (Workdir tools/repack-vendor-boot.sh); until then OrangeFox vb14 stays on vendor_boot_b.
-TARGET_NO_RECOVERY := true
+# vendor_boot (D44): built, with Lineage recovery inside. Like stock it holds ONE vendor ramdisk
+# (type platform): first-stage fstab + modules for normal boot, and the recovery files merged in
+# (BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT without a separate recovery fragment). There is
+# no recovery partition. Offline gate before flashing: Workdir tools/compare-vendor-boot.sh.
+# vendor cmdline must be exactly stock's "console=ttyS1,115200n8 bootconfig bootconfig": the
+# build appends one "bootconfig" itself because BOARD_BOOTCONFIG is set.
+BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT := true
+BOARD_KERNEL_CMDLINE := console=ttyS1,115200n8 bootconfig
+BOARD_BOOTCONFIG := androidboot.hardware=arctic
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery/recovery.fstab
+TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
+
+# DTB inside vendor_boot, from the kernel source: a one-entry dt table like stock (configs/dtb).
+BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+BOARD_DTB_CFG := $(DEVICE_PATH)/configs/dtb/dtb.cfg
 
 # init_boot: built (generic ramdisk, Lineage first-stage init); stock init_boot is header v4
 # Both are needed: BOARD_INIT_BOOT_HEADER_VERSION feeds soong's generated module, but the make rule
@@ -75,6 +103,13 @@ TARGET_NO_RECOVERY := true
 BOARD_INIT_BOOT_HEADER_VERSION := 4
 BOARD_MKBOOTIMG_INIT_ARGS += --header_version $(BOARD_INIT_BOOT_HEADER_VERSION)
 BOARD_RAMDISK_USE_LZ4 := true
+
+# First-stage modules in the vendor ramdisk (vb16 lists: stock minus the sourceless
+# perf_helper/binder_prio). BOOT_KERNEL_MODULES = every module copied (= stock modules.load.recovery,
+# 164), BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD = normal-boot modules.load (70). modules.load.recovery
+# itself is installed by device.mk. The same .ko files stay in vendor_dlkm, as on stock.
+BOOT_KERNEL_MODULES := $(strip $(shell cat $(DEVICE_PATH)/configs/modules/modules.load.recovery))
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/configs/modules/modules.load.vendor_boot))
 
 # Partitions (stock sizes, bytes)
 BOARD_FLASH_BLOCK_SIZE := 262144
@@ -283,7 +318,8 @@ TARGET_SCREEN_DENSITY := 320
 
 # AVB (Workdir docs/DEVICE.md "AVB / custom system rules"):
 # - never ship vbmeta flags (disable-verity/verification loops this bootloader);
-# - stock vbmeta_b stays (Xiaomi key). Our chained images use our own key (D16): the unlocked
+# - top vbmeta: ours since D44 (it is in the OTA; before, stock vbmeta_b with the Xiaomi key stayed).
+#   Our chained images use our own key (D16): the unlocked
 #   bootloader accepts the chain key mismatch (verified with a testkey vbmeta_system in Phase 4).
 # - rollback index locations match the stock chain descriptors.
 BOARD_AVB_ENABLE := true
@@ -293,6 +329,22 @@ ARCTIC_AVB_KEY := device/xiaomi/arctic-prebuilts/keys/avb/avb_arctic_rsa4096.pem
 BOARD_AVB_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_ROLLBACK_INDEX := 0
+# Top vbmeta = stock's descriptor set (D44): also chain the modem images with the stock Xiaomi key
+# (sha1 81c7f4fc, all stock chains use it) at the stock locations; they are never built or flashed
+# by us. Stock's countrycode hash (per-device data) and mi_ext hashtree (deleted) are left out.
+ARCTIC_STOCK_FW_KEY := $(DEVICE_PATH)/configs/avb/xiaomi-stock-firmware.avbpubkey
+BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += \
+    --chain_partition l_modem:11:$(ARCTIC_STOCK_FW_KEY) \
+    --chain_partition l_ldsp:12:$(ARCTIC_STOCK_FW_KEY) \
+    --chain_partition l_gdsp:13:$(ARCTIC_STOCK_FW_KEY) \
+    --chain_partition pm_sys:14:$(ARCTIC_STOCK_FW_KEY) \
+    --chain_partition l_agdsp:15:$(ARCTIC_STOCK_FW_KEY)
+
+# vendor_boot: chained like stock (location 18), our key
+BOARD_AVB_VENDOR_BOOT_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_VENDOR_BOOT_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_VENDOR_BOOT_ROLLBACK_INDEX := 0
+BOARD_AVB_VENDOR_BOOT_ROLLBACK_INDEX_LOCATION := 18
 
 # vbmeta_system: system + system_ext (stock: location 2)
 BOARD_AVB_VBMETA_SYSTEM := system system_ext

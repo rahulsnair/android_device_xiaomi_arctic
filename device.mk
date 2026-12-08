@@ -3,9 +3,9 @@
 #
 # Redmi A7 Pro / POCO C81 (Pro): arctic, Unisoc T7250 (ums9230 / qogirl6).
 # Layout (Workdir PLAN.md): vendor/odm from stock OS3.0.5.0.WBVINXM blobs (D5=B); kernel, modules,
-# dtbo, vendor_dlkm and system_dlkm built from source (D34, D38); vendor_boot not built (OrangeFox
-# with our first-stage modules on the phone). Built: boot, init_boot, dtbo, system, system_ext,
-# product, vendor, odm, vendor_dlkm, system_dlkm and our chained vbmeta_* images.
+# dtbo, vendor_dlkm and system_dlkm built from source (D34, D38); vendor_boot built with Lineage
+# recovery (D44). Built: boot, init_boot, vendor_boot, dtbo, system, system_ext, product, vendor,
+# odm, vendor_dlkm, system_dlkm, vbmeta and our chained vbmeta_* images (all in the OTA).
 
 DEVICE_PATH := device/xiaomi/arctic
 
@@ -58,14 +58,26 @@ PRODUCT_PACKAGES += \
     update_engine \
     update_verifier
 
-# Boot control HAL, fastbootd and recovery: stock vendor / OrangeFox vendor_boot for now
-# (no Lineage recovery until the vendor_boot merge is done, see BoardConfig.mk).
-
-# vendor_boot is not an output of this build (stock image in arctic-prebuilts; OrangeFox stays on
-# the phone). Building it, even from a prebuilt, makes the build list an empty vendor ramdisk and fail.
-PRODUCT_BUILD_VENDOR_BOOT_IMAGE := false
+# vendor_boot with Lineage recovery (D44, see BoardConfig.mk). Vendor ramdisk = stock's first-stage
+# fstab + first-stage modules (kernel.mk, BOOT_KERNEL_MODULES) + modules.load.recovery; the recovery
+# files are merged into the same ramdisk. No debug variants (stock ships vendor_boot-debug, unused).
+PRODUCT_BUILD_VENDOR_BOOT_IMAGE := true
 PRODUCT_BUILD_DEBUG_BOOT_IMAGE := false
 PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/rootdir/first_stage_ramdisk/fstab.arctic:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.arctic \
+    $(DEVICE_PATH)/configs/modules/modules.load.recovery:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules/modules.load.recovery \
+    $(DEVICE_PATH)/recovery/root/init.recovery.arctic.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.arctic.rc
+
+# Recovery HALs (AOSP): boot control on misc via libboot_control. The phone's misc uses the AOSP
+# bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
+# libboot_control too (Workdir docs/LOG.md 2026-12-08), so both sides read/write the same slot data.
+# Android keeps the stock vendor HIDL boot HAL. Health: fastbootd waits for it (OrangeFox finding).
+PRODUCT_PACKAGES += \
+    android.hardware.boot-service.default_recovery \
+    android.hardware.fastboot-service.example_recovery \
+    android.hardware.health-service.example_recovery \
+    fastbootd
 
 # Screen
 TARGET_SCREEN_HEIGHT := 1600

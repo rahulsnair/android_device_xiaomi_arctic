@@ -1,0 +1,14 @@
+# Lineage recovery on arctic (Workdir PLAN.md D44), imported by the recovery init.rc as
+# /init.recovery.${ro.hardware}.rc. First-stage init has already loaded modules.load.recovery
+# (display, touch, UFS, USB, ...) from the vendor ramdisk.
+
+on init
+    # GKI kernel: configfs USB gadget only (the recovery init.rc builds it when configfs=1).
+    setprop sys.usb.configfs 1
+    # UDC seen in Android and in OrangeFox on this phone (the stock vendor build.prop value
+    # musb-hdrc.0.auto is wrong). Workdir docs/LOG.md 2026-12-07.
+    setprop sys.usb.controller musb-hdrc.1.auto
+
+on boot
+    # The panel stays dark until something sets the backlight (sysfs max 4095).
+    write /sys/class/backlight/sprd_backlight/brightness 1600

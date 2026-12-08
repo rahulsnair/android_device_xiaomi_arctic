@@ -21,5 +21,5 @@ allow hal_fingerprint_default vendor_fp_prop:property_service set;
 allow hal_fingerprint_default vendor_fpsensor_prop:file { getattr map open read };
 allow hal_fingerprint_default vendor_fpsensor_prop:property_service set;
 allow hal_fingerprint_default vendor_sys_prop:file { getattr map open read };
-allow hal_fingerprint_default vendor_userdir_file:dir { add_name create getattr open read remove_name search write };
-allow hal_fingerprint_default vendor_userdir_file:file { create getattr open read rename unlink write };
+allow hal_fingerprint_default vendor_userdir_file:dir { create getattr open read search };
+allow hal_fingerprint_default vendor_userdir_file:file { getattr read write };

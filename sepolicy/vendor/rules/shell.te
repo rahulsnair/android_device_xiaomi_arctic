@@ -16,7 +16,7 @@ allow shell log_reboot_file:dir { getattr open read remove_name rmdir search wri
 allow shell log_reboot_file:file { getattr open read unlink write };
 allow shell log_service:unix_stream_socket { connectto read write };
 allow shell mi_ic_data_file:dir getattr;
-allow shell net_dns_prop:file { getattr open };
+allow shell net_dns_prop:file getattr;
 allow shell proc_sprd_dmc:dir { getattr open read search };
 allow shell proc_sprd_dmc:file { getattr open read write };
 allow shell proc_trace_bd_r:file { getattr open read };

@@ -6,7 +6,7 @@ allow adbd blackbox_file:dir { getattr open read search };
 allow adbd blackbox_file:file { getattr open read };
 allow adbd coredump_file:dir { getattr open read search };
 allow adbd coredump_file:file { getattr open read };
-allow adbd ctl_mdnsd_prop:file { getattr map open read };
+allow adbd ctl_mdnsd_prop:file { getattr map };
 allow adbd ctl_mdnsd_prop:property_service set;
 allow adbd ext_data:file { getattr open read };
 allow adbd init:unix_stream_socket connectto;

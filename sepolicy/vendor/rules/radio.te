@@ -5,7 +5,6 @@
 allow radio addon_service:service_manager find;
 allow radio connectionEx_service:service_manager find;
 allow radio exported_dumpstate_prop:file { getattr map open read };
-allow radio exported_dumpstate_prop:property_service set;
 allow radio ext_data:unix_stream_socket connectto;
 allow radio ext_radio_service:service_manager find;
 allow radio fwk_srmi_service:service_manager find;
@@ -16,7 +15,7 @@ allow radio hal_extRadio_hwservice:hwservice_manager find;
 allow radio ims_bridged:unix_stream_socket { connectto read sendto write };
 allow radio init:unix_stream_socket connectto;
 allow radio mediametrics_service:service_manager find;
-allow radio net_dns_prop:file { getattr map open };
+allow radio net_dns_prop:file { getattr map };
 allow radio net_eth0_prop:file { getattr map open read };
 allow radio networkadapter_service:service_manager find;
 allow radio node:icmp_socket node_bind;
@@ -27,7 +26,6 @@ allow radio proc_touchpad:file { append getattr ioctl lock map open read watch w
 allow radio prod_file:dir { add_name search write };
 allow radio prod_file:file { create getattr open read setattr write };
 allow radio property_socket:sock_file write;
-allow radio racoon:unix_stream_socket connectto;
 allow radio radio:icmp_socket { bind create getopt read setopt write };
 allow radio radio:udp_socket ioctl;
 allow radio radio_service:service_manager add;

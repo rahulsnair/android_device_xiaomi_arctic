@@ -24,8 +24,8 @@ allow hal_wifi_default vendor_data_file:dir { add_name create getattr open read 
 allow hal_wifi_default vendor_data_file:file { create getattr open read write };
 allow hal_wifi_default vendor_default_prop:file { getattr open read };
 allow hal_wifi_default vendor_file:system module_load;
-allow hal_wifi_default vendor_userdir_file:dir { add_name create getattr open read remove_name search write };
-allow hal_wifi_default vendor_userdir_file:file { create getattr open read write };
+allow hal_wifi_default vendor_userdir_file:dir { create getattr open read search };
+allow hal_wifi_default vendor_userdir_file:file { getattr read write };
 allow hal_wifi_default vendor_wifi_version:file { getattr map open read };
 allow hal_wifi_default vendor_wifi_version:property_service set;
 allowxperm hal_wifi_default hal_wifi_default:udp_socket ioctl 0x89f8;

@@ -34,5 +34,4 @@ allow hal_misys_default vendor_mi_ic_prop:file { getattr map open read };
 allow hal_misys_default vendor_mi_ic_prop:property_service set;
 allow hal_misys_default vendor_mi_ric_prop:file { getattr map open read };
 allow hal_misys_default vendor_mi_ric_prop:property_service set;
-allow hal_misys_default vendor_userdir_file:dir { add_name write };
-allow hal_misys_default vendor_userdir_file:file { create getattr ioctl lock map open read setattr watch watch_reads write };
+allow hal_misys_default vendor_userdir_file:file { getattr ioctl map read write };

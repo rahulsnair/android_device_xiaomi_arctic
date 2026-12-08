@@ -22,7 +22,6 @@ allow platform_app hal_extGnss_service:service_manager find;
 allow platform_app hal_fingerprint_default:binder { call transfer };
 allow platform_app hal_fingerprint_server:binder { call transfer };
 allow platform_app hal_fingerprint_server:fd use;
-allow platform_app hal_fingerprint_service:service_manager find;
 allow platform_app hal_gnss_ext_default:binder call;
 allow platform_app hal_ifaa_default:binder call;
 allow platform_app hal_ifaa_hwservice:hwservice_manager find;

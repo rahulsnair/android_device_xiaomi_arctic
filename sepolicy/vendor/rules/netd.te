@@ -12,8 +12,6 @@ allow netd gpsd:tcp_socket { getopt read setopt write };
 allow netd kernel:system module_request;
 allow netd netd:capability { net_bind_service sys_resource };
 allow netd netd_service:service_manager add;
-allow netd ppp_device:chr_file { ioctl open read write };
-allow netd ppp_exec:file { execute execute_no_trans getattr map open read };
 allow netd self:rawip_socket ioctl;
 allow netd serial_device:chr_file { getattr ioctl open read write };
 allow netd sprd_autoslt_app:fd use;

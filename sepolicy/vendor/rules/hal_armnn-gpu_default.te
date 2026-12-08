@@ -17,7 +17,6 @@ allow hal_armnn-gpu_default ion_device:chr_file { ioctl open read write };
 allow hal_armnn-gpu_default mnt_vendor_file:dir search;
 allow hal_armnn-gpu_default prod_file:dir search;
 allow hal_armnn-gpu_default system_data_file:dir search;
-allow hal_armnn-gpu_default system_userdir_file:dir search;
 allow hal_armnn-gpu_default vendor_arm_prop:file { getattr map open read };
 allow hal_armnn-gpu_default vendor_armnn-gpu_prop:file { getattr map open read };
 allow hal_armnn-gpu_default vndbinder_device:chr_file { ioctl map open read write };

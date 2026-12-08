@@ -41,7 +41,6 @@ allow goldfish_setup system_data_file:dir getattr;
 allow goldfish_setup system_suspend_hwservice:hwservice_manager find;
 allow goldfish_setup system_suspend_server:binder { call transfer };
 allow goldfish_setup system_suspend_server:fd use;
-allow goldfish_setup system_userdir_file:dir getattr;
 allow goldfish_setup varrun_file:dir { add_name mounton open read remove_name search write };
 allow goldfish_setup varrun_file:file { create getattr mounton open read unlink write };
 allow goldfish_setup vendor_file:file execute_no_trans;

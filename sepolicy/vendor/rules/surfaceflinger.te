@@ -24,7 +24,6 @@ allow surfaceflinger surfaceflinger:netlink_socket { bind create read write };
 allow surfaceflinger sysfs:file getattr;
 allow surfaceflinger system_data_file:dir { add_name write };
 allow surfaceflinger system_file:file { open read };
-allow surfaceflinger system_userdir_file:dir { add_name write };
 allow surfaceflinger systemheap_device:chr_file { ioctl open read write };
 allow surfaceflinger vendor_arm_prop:file { getattr map open read };
 allow surfaceflinger vendor_displayfeature_device:chr_file { ioctl open read write };

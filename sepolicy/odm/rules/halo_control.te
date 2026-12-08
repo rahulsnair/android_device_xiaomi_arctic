@@ -44,5 +44,5 @@ allow halo_control vendor_radio_prop:file { getattr map open read };
 allow halo_control vendor_shell_exec:file { execute execute_no_trans getattr open read };
 allow halo_control vendor_sysh_prop:file { getattr map open read };
 allow halo_control vendor_sysh_prop:property_service set;
-allow halo_control vendor_userdir_file:dir { add_name append create getattr open read remove_name search write };
-allow halo_control vendor_userdir_file:file { append create getattr open read write };
+allow halo_control vendor_userdir_file:dir { append create getattr open read search };
+allow halo_control vendor_userdir_file:file { append getattr read write };

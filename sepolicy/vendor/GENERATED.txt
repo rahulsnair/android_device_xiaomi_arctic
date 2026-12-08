@@ -4,9 +4,9 @@ stock vendor_sepolicy.cil sha256 05059ac6c8e04aa1
 base  vendor_sepolicy.cil sha256 fa005c0842e631df
 mapping 33.0.cil sha256 839b68a4c64d1fd4
 mapping 33.0.cil sha256 6d40121adfdf87a3
-types: stock 763, emitted 633 (rest declared by base)
-attributes: stock 50, emitted 50
-rule atoms: stock 24624, base 2825, emitted 22750 in 319 files; base atoms not in stock: 951
+types: stock 763, emitted 628 (rest declared by base)
+attributes: stock 50, emitted 54
+rule atoms: stock 24624, base 2825, emitted 22518 in 317 files; base atoms not in stock: 951
 file_contexts: stock 642 lines, emitted 541
 property_contexts: stock 359 lines, emitted 359
 service_contexts: stock 63 lines, emitted 63

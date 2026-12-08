@@ -111,7 +111,7 @@ allow servicemanager system_server:binder { call transfer };
 allow servicemanager system_server:dir search;
 allow servicemanager system_server:file { open read };
 allow servicemanager system_server:process getattr;
-allow servicemanager system_userdir_file:dir { append lock map open write };
+allow servicemanager system_userdir_file:dir { append lock map open };
 allow servicemanager vendor_hal_citsensorservice_xiaomi_default:binder { call transfer };
 allow servicemanager vendor_hal_citsensorservice_xiaomi_default:dir search;
 allow servicemanager vendor_hal_citsensorservice_xiaomi_default:file { open read };

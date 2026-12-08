@@ -22,5 +22,4 @@ allow hal_secure_element_default vendor_data_file:file { append create getattr o
 allow hal_secure_element_default vendor_hal_nxpnfc_service:service_manager find;
 allow hal_secure_element_default vendor_tms_nfc_prop:file { getattr map open read };
 allow hal_secure_element_default vendor_tms_nfc_prop:property_service set;
-allow hal_secure_element_default vendor_userdir_file:dir { add_name remove_name write };
-allow hal_secure_element_default vendor_userdir_file:file { append create getattr open read unlink write };
+allow hal_secure_element_default vendor_userdir_file:file { append getattr read write };

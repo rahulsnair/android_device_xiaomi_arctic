@@ -41,6 +41,6 @@ allow hal_cplog_svcaidl_default vendor_shell_exec:file execute_no_trans;
 allow hal_cplog_svcaidl_default vendor_sp_prop:file { getattr map open read };
 allow hal_cplog_svcaidl_default vendor_sys_prop:file { getattr map open read };
 allow hal_cplog_svcaidl_default vendor_sys_prop:property_service set;
-allow hal_cplog_svcaidl_default vendor_userdir_file:dir { add_name create open read remove_name write };
-allow hal_cplog_svcaidl_default vendor_userdir_file:file { create getattr open read unlink write };
+allow hal_cplog_svcaidl_default vendor_userdir_file:dir { create open read };
+allow hal_cplog_svcaidl_default vendor_userdir_file:file { getattr read write };
 allow hal_cplog_svcaidl_default wcnd:unix_stream_socket { connectto read write };

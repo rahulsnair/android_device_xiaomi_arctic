@@ -17,5 +17,5 @@ allow hal_bluetooth_default tty_device:chr_file { ioctl open read write };
 allow hal_bluetooth_default vendor_data_file:dir { add_name create getattr open read remove_name search write };
 allow hal_bluetooth_default vendor_data_file:file { create getattr open read rename setattr unlink write };
 allow hal_bluetooth_default vendor_sys_prop:file { getattr map open read };
-allow hal_bluetooth_default vendor_userdir_file:dir { add_name create getattr open read remove_name search write };
-allow hal_bluetooth_default vendor_userdir_file:file { create getattr open read rename setattr unlink write };
+allow hal_bluetooth_default vendor_userdir_file:dir { create getattr open read search };
+allow hal_bluetooth_default vendor_userdir_file:file { getattr read write };

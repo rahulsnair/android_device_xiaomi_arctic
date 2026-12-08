@@ -560,27 +560,27 @@ vendor/etc/imsUserAgent.xml|f1bcce0f0157f6195ffbb4119b5ede6081870e68
 
 # vendor/etc/init
 vendor/etc/init/ai_engine-default.rc|182a3c7f7d945c1f0d18ddb52a53ca8481374060
-vendor/etc/init/android.hardware.audio.service.rc|b5b280576bb2fdeaac538adb70d6eeba12c02ea2
+vendor/etc/init/android.hardware.audio.service.rc;EXTRACT_ONLY|b5b280576bb2fdeaac538adb70d6eeba12c02ea2
 vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc|690878c85ae20d4ed7cf9b4693c5790e53136859
 vendor/etc/init/android.hardware.camera.provider@2.7-service_64.rc|f65e989d1877fb045c798e51a5ee59fc2934ff29
-vendor/etc/init/android.hardware.cas@1.2-service.rc|fa8586669ba6a851688607ddb9660f9c523c135e
-vendor/etc/init/android.hardware.drm-service.clearkey.rc|c0465ba6570a1d84f65548ec9a9354a76bf3166c
+vendor/etc/init/android.hardware.cas@1.2-service.rc;EXTRACT_ONLY|fa8586669ba6a851688607ddb9660f9c523c135e
+vendor/etc/init/android.hardware.drm-service.clearkey.rc;EXTRACT_ONLY|c0465ba6570a1d84f65548ec9a9354a76bf3166c
 vendor/etc/init/android.hardware.drm-service.widevine.rc|54c79ef531c9c135fa234a8515b3d37f0e1ccc4d
 vendor/etc/init/android.hardware.gatekeeper@1.0-service.trusty.rc|24bf239f09757c08ba5079bfe78e2fd982cbc80c
 vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc|0417d92e52088b42081845eddd3eecdba4213370
-vendor/etc/init/android.hardware.graphics.composer@2.4-service.rc|9dc5814006d8ea969d67ca365134029151b508ae
-vendor/etc/init/android.hardware.health-service.example.rc|7fdfcfb791ee281c920f6baadc3a01fadd969703
+vendor/etc/init/android.hardware.graphics.composer@2.4-service.rc;EXTRACT_ONLY|9dc5814006d8ea969d67ca365134029151b508ae
+vendor/etc/init/android.hardware.health-service.example.rc;EXTRACT_ONLY|7fdfcfb791ee281c920f6baadc3a01fadd969703
 vendor/etc/init/android.hardware.media.c2@1.1-unisoc-service.rc|a93190f40f7984eda1c968dad3173e2723c4da8e
-vendor/etc/init/android.hardware.media.omx@1.0-service.rc|fa9a04099519f3dc76dfee111a28fa67c5b2c18a
+vendor/etc/init/android.hardware.media.omx@1.0-service.rc;EXTRACT_ONLY|fa9a04099519f3dc76dfee111a28fa67c5b2c18a
 vendor/etc/init/android.hardware.neuralnetworks@aidl-service-armnn-gpu.rc|ef6254a8b570e38797760e37d6d882782a5b7c71
 vendor/etc/init/android.hardware.security.keymint@2.0-unisoc.service.trusty.rc|330faac3411bca3f2c19bae014bb3105c542e738
-vendor/etc/init/android.hardware.sensors-service-multihal.rc|6875550a4b2389ac8c9c379295d402b62c646329
+vendor/etc/init/android.hardware.sensors-service-multihal.rc;EXTRACT_ONLY|6875550a4b2389ac8c9c379295d402b62c646329
 vendor/etc/init/android.hardware.usb-service.unisoc.rc|60686986f6e340376a8af1190cbe28554b60bcd5
 vendor/etc/init/android.hardware.wifi.hostapd-service.rc|26c43d4e7f78acebf40c0be95d845ecdedb5eb38
 vendor/etc/init/android.hardware.wifi.supplicant-service.rc|aafd0b5ee666f1621abebf520c879f87cbb864a3
 vendor/etc/init/android.hardware.wifi@1.0-service.rc|9a3dae9fae49a721d329aea450aa69ad93805ca7
 vendor/etc/init/autotest.rc|cccb3696706221b2bce7a27425117324a03b4a98
-vendor/etc/init/boringssl_self_test.rc|2bdb4653416c63baaf04589ddb4116d291b50615
+vendor/etc/init/boringssl_self_test.rc;EXTRACT_ONLY|2bdb4653416c63baaf04589ddb4116d291b50615
 vendor/etc/init/charge.rc|1101cb13dbfd4da2e274b52dc2bbe47b1417a3d8
 vendor/etc/init/charged.rc|b4b21272d0c8d63b5a16dac315a0c538da1fbf7b
 vendor/etc/init/cit.rc|58ca306517865bc25da906e7a3423ca21b95fb5f
@@ -620,9 +620,9 @@ vendor/etc/init/mi_ric.rc|77622d4296bb6c74960257a6494a9ff72ca6d4c1
 vendor/etc/init/miface.rc|9d9e17e4bc2a8c0165d06951b910c77417512c71
 vendor/etc/init/modem_control.rc|ff319da6d4af0150d54598f94699877c59908d9b
 vendor/etc/init/network-default.rc|17898215f40149b0b4e5a94cd4b46d14c8bbbf51
-vendor/etc/init/nfc-service-nxp.rc|0610ab2b285e94feadee820fe79e1e468445dc05
+vendor/etc/init/nfc-service-nxp.rc;EXTRACT_ONLY|0610ab2b285e94feadee820fe79e1e468445dc05
 vendor/etc/init/phasecheckserver.rc|838b34580cad5942557b9f8e998d1651b9a6295d
-vendor/etc/init/power.stats-default.rc|9704bdd7ea15d6aab55c426c22c847fcb0e764c5
+vendor/etc/init/power.stats-default.rc;EXTRACT_ONLY|9704bdd7ea15d6aab55c426c22c847fcb0e764c5
 vendor/etc/init/rebootescrow-default.rc|9b96e1cf958e8ae6ac2cd2d7c2f198df73c91cc4
 vendor/etc/init/refnotify.rc|4b696681025bca7c60d7945d4a31ad0a21e18b07
 vendor/etc/init/rpmbserver.rc|f1bd5346c9449bd55296137c502f00c0ecfe9d00
@@ -656,7 +656,7 @@ vendor/etc/init/vendor.xiaomi.hardware.misys@3.0-service.rc|b2097e5ba297fb88d713
 vendor/etc/init/vendor.xiaomi.hardware.misys@4.0-service.rc|9669e5a463cf20ad0c9afe6d3362844675bb7247
 vendor/etc/init/vendor.xiaomi.hardware.mtdservice-trustyservice.rc|64f204a845ac95f9f41b2e9e457044ceca0c4ff8
 vendor/etc/init/vibrator.rc|48b0d755a5d935de2880fb92fd472b15716b4dd9
-vendor/etc/init/vndservicemanager.rc|fd8dced0d9066349fcb677e89d625a705738c3de
+vendor/etc/init/vndservicemanager.rc;EXTRACT_ONLY|fd8dced0d9066349fcb677e89d625a705738c3de
 vendor/etc/init/vowifi.rc|864987440bb4e30a1ace75eaabf9ffd89c7e9302
 vendor/etc/init/wcn_chr.rc|f44a7536d5c4cc4e243aa470140ba55a3becfa68
 vendor/etc/init/yloglite.rc|6b611afb4b0e1eb88ce561887bc10553929eca78

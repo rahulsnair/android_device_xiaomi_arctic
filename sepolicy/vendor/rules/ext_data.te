@@ -16,7 +16,6 @@ allow ext_data net_data_file:dir search;
 allow ext_data net_data_file:file { getattr open read };
 allow ext_data proc_net:file { getattr open read write };
 allow ext_data property_socket:sock_file { read write };
-allow ext_data racoon:tun_socket relabelfrom;
 allow ext_data servicemanager:binder call;
 allow ext_data shell_exec:file { execute execute_no_trans getattr map open read };
 allow ext_data srmi_proxyd:unix_stream_socket connectto;

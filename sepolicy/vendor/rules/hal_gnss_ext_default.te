@@ -20,8 +20,8 @@ allow hal_gnss_ext_default hal_gnss_ext_default:netlink_kobject_uevent_socket { 
 allow hal_gnss_ext_default hal_gnss_ext_default:tcp_socket { bind connect create getopt ioctl read setopt write };
 allow hal_gnss_ext_default hal_gnss_ext_default_exec:file { entrypoint execute getattr map open read };
 allow hal_gnss_ext_default init:unix_stream_socket connectto;
-allow hal_gnss_ext_default kernel:dir { add_name create open remove_name search write };
-allow hal_gnss_ext_default kernel:file { append create open read write };
+allow hal_gnss_ext_default kernel:dir { create open search };
+allow hal_gnss_ext_default kernel:file { append open read write };
 allow hal_gnss_ext_default media_prop:file { getattr map open read };
 allow hal_gnss_ext_default mmcblk_device:blk_file { getattr open read };
 allow hal_gnss_ext_default mnt_vendor_file:dir { add_name create open read remove_name search write };

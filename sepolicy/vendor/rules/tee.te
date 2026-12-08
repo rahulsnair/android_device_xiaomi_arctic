@@ -20,5 +20,5 @@ allow tee teetz_device:chr_file { ioctl open read write };
 allow tee userdata_block_device:blk_file { ioctl open read write };
 allow tee vendor_storageproxyd_default_prop:file { getattr map open read };
 allow tee vendor_storageproxyd_default_prop:property_service set;
-allowxperm tee mmcblk_device:blk_file ioctl 0xb300-0xb301;
-allowxperm tee userdata_block_device:blk_file ioctl 0xb300-0xb301;
+allowxperm tee mmcblk_device:blk_file ioctl { 0xb300-0xb301 };
+allowxperm tee userdata_block_device:blk_file ioctl { 0xb300-0xb301 };

@@ -55,7 +55,7 @@ allow tool_service system_data_file:file { getattr open };
 allow tool_service system_file:file { execute execute_no_trans getattr open read };
 allow tool_service system_prop:file { getattr map open read };
 allow tool_service system_prop:property_service set;
-allow tool_service system_userdir_file:dir { add_name create open read remove_name setattr write };
+allow tool_service system_userdir_file:dir { create open read setattr };
 allow tool_service system_userdir_file:file { getattr open };
 allow tool_service tool_service:capability { chown fsetid net_raw setgid setuid sys_admin sys_nice };
 allow tool_service toolbox_exec:file { execute execute_no_trans getattr map open read };

@@ -41,5 +41,4 @@ allow charge_logger system_suspend_server:binder { call transfer };
 allow charge_logger system_suspend_server:fd use;
 allow charge_logger vendor_data_file:dir { add_name write };
 allow charge_logger vendor_data_file:file { append create open read write };
-allow charge_logger vendor_userdir_file:dir { add_name write };
-allow charge_logger vendor_userdir_file:file { append create open read write };
+allow charge_logger vendor_userdir_file:file { append read write };

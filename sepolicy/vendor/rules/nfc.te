@@ -3,7 +3,6 @@
 
 # source: nfc
 allow nfc hal_nfc_hwservice:hwservice_manager find;
-allow nfc hal_secure_element_hwservice:hwservice_manager find;
 allow nfc nfc_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
 allow nfc nfc_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
 allow nfc nfc_device:chr_file { getattr ioctl open read write };

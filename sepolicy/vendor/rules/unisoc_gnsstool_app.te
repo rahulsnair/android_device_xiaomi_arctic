@@ -20,7 +20,6 @@ allow unisoc_gnsstool_app debug_prop:file { getattr map open read };
 allow unisoc_gnsstool_app debug_prop:property_service set;
 allow unisoc_gnsstool_app display_service:service_manager find;
 allow unisoc_gnsstool_app engpc:unix_stream_socket { connectto read write };
-allow unisoc_gnsstool_app ext_radio_service:service_manager find;
 allow unisoc_gnsstool_app fm_device:chr_file { ioctl open read write };
 allow unisoc_gnsstool_app fwmarkd_socket:sock_file write;
 allow unisoc_gnsstool_app gnss_file:dir search;

@@ -8,4 +8,4 @@ allow hal_wifi_hostapd_default prod_file:dir search;
 allow hal_wifi_hostapd_default vendor_data_file:dir search;
 allow hal_wifi_hostapd_default vendor_data_file:file { open read write };
 allow hal_wifi_hostapd_default vendor_userdir_file:dir search;
-allow hal_wifi_hostapd_default vendor_userdir_file:file { open read write };
+allow hal_wifi_hostapd_default vendor_userdir_file:file { read write };

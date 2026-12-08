@@ -48,6 +48,5 @@ allow hal_sensors_default vendor_dynamic_sensor_prop:file { getattr map open rea
 allow hal_sensors_default vendor_pvr_prop:file { getattr open read };
 allow hal_sensors_default vendor_sensors_prop:file { getattr map open read };
 allow hal_sensors_default vendor_sensors_prop:property_service set;
-allow hal_sensors_default vendor_userdir_file:dir { add_name write };
-allow hal_sensors_default vendor_userdir_file:file { create getattr open read setattr write };
+allow hal_sensors_default vendor_userdir_file:file { getattr read write };
 allow hal_sensors_default virtual_proximity_file:file { open read write };

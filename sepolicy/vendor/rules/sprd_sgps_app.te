@@ -25,7 +25,7 @@ allow sprd_sgps_app gpuservice:binder { call transfer };
 allow sprd_sgps_app gpuservice:fd use;
 allow sprd_sgps_app graphicsstats_service:service_manager find;
 allow sprd_sgps_app hal_toolaidl_default:binder { call transfer };
-allow sprd_sgps_app hal_toolaidl_service:service_manager { add find };
+allow sprd_sgps_app hal_toolaidl_service:service_manager add;
 allow sprd_sgps_app init:unix_stream_socket connectto;
 allow sprd_sgps_app input_method_service:service_manager find;
 allow sprd_sgps_app input_service:service_manager find;

@@ -73,11 +73,13 @@ TARGET_SCREEN_WIDTH := 720
 # Overlays (RRO): added from first-boot findings
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
-# Display: camera cutout, rounded corners, status bar height and the stock auto-brightness curve
+# Stock device config (HyperOS product overlays): display cutout, corners, status bar, auto-brightness
+# curve, power/telephony/Night Light/face messages, Wi-Fi tuning
 # (stock HyperOS product overlays, overlay/Android.bp).
 PRODUCT_PACKAGES += \
     ArcticFrameworksOverlay \
-    ArcticSystemUIOverlay
+    ArcticSystemUIOverlay \
+    ArcticWifiOverlay
 
 # Face unlock enrollment (FaceEnroll/Android.bp): Settings' own enroll screen evicts mifaced from
 # the front camera; this one hands its preview surface to the face HAL instead.

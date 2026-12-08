@@ -15,3 +15,10 @@ runtime_resource_overlay {
     resource_dirs: ["ArcticSystemUIOverlay/res"],
     system_ext_specific: true,
 }
+
+runtime_resource_overlay {
+    name: "ArcticWifiOverlay",
+    manifest: "ArcticWifiOverlay/AndroidManifest.xml",
+    resource_dirs: ["ArcticWifiOverlay/res"],
+    system_ext_specific: true,
+}

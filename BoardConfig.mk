@@ -98,9 +98,10 @@ BOARD_GROUP_UNISOC_PARTITION_LIST := \
     vendor_dlkm
 
 # vendor + odm are built (D5=B, Workdir PLAN.md D26) from the stock files in vendor/xiaomi/arctic.
-# vendor_dlkm is built from source (Phase 6B/D34, modules + modules.load); system_dlkm stays
-# prebuilt (Google GKI zram/zsmalloc, unused on stock).
-BOARD_PREBUILT_SYSTEM_DLKMIMAGE := $(PREBUILT_PATH)/system_dlkm.img
+# vendor_dlkm is built from source (Phase 6B/D34, modules + modules.load). system_dlkm is built
+# too, without modules: kernel.mk needs a built system_dlkm when the partition exists, and stock's
+# copy only held Google's zram/zsmalloc, which stock never loads (init.insmod.sh modprobes
+# /vendor/lib/modules; the zram/zsmalloc it loads are the vendor_dlkm ones, kept there).
 BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     unisoc_userlog.ko \
     trusty.ko \
@@ -316,6 +317,14 @@ BOARD_AVB_VBMETA_ODM_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_VBMETA_ODM_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_VBMETA_ODM_ROLLBACK_INDEX := 0
 BOARD_AVB_VBMETA_ODM_ROLLBACK_INDEX_LOCATION := 7
+# vbmeta_system_ext: system_dlkm + vendor_dlkm (custom, stock: location 3). Must be flashed with
+# any built vendor_dlkm/system_dlkm, else dm-verity uses the stock digests.
+BOARD_AVB_VBMETA_CUSTOM_PARTITIONS += system_ext
+BOARD_AVB_VBMETA_SYSTEM_EXT := system_dlkm vendor_dlkm
+BOARD_AVB_VBMETA_SYSTEM_EXT_KEY_PATH := $(ARCTIC_AVB_KEY)
+BOARD_AVB_VBMETA_SYSTEM_EXT_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_VBMETA_SYSTEM_EXT_ROLLBACK_INDEX := 0
+BOARD_AVB_VBMETA_SYSTEM_EXT_ROLLBACK_INDEX_LOCATION := 3
 # AVB props as stock (vendor/odm stay A13 blobs; see the init_boot note below on version fields)
 VENDOR_OS_VERSION := 13
 ODM_OS_VERSION := 13

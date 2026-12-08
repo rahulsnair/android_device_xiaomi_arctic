@@ -795,23 +795,6 @@ odm/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.aidl.mtdservice.xml;EXTRA
 odm/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml;EXTRACT_ONLY|b33073514226901092ebf9a56964708c70a5a688
 odm/etc/vintf/manifest/mrm.xml;EXTRACT_ONLY|8d10d6522e16bb8a5b35a81ab98d1dfbb7f6b086
 odm/etc/vintf/manifest/vendor.xiaomi.sensor.citsensorservice.aidl.xml;EXTRACT_ONLY|2062a2d571436ae7e4b42d2d39c47acfdb3cd83d
-odm/etc/vintf/manifest_p25aae.xml;EXTRACT_ONLY|feffa5fc2f6496fd2c098868fd8362b9d9c10a9f
-odm/etc/vintf/manifest_p25aae_ss.xml;EXTRACT_ONLY|122330c70ba6ee0f82826beae08068fb019f0bab
-odm/etc/vintf/manifest_p25aaep.xml;EXTRACT_ONLY|a5a61860bad51bc33e920f4099f6fe8b83210069
-odm/etc/vintf/manifest_p25aaep_ss.xml;EXTRACT_ONLY|99c208f72d2be3522974a8e631b8a713ede4fad9
-odm/etc/vintf/manifest_p25agl.xml;EXTRACT_ONLY|77d1140dc9b66f66f0a7cc37c1147ef84ceb813d
-odm/etc/vintf/manifest_p25agl_ss.xml;EXTRACT_ONLY|617d7912cce7f3ff5810391cb517502216f77311
-odm/etc/vintf/manifest_p25aglp.xml;EXTRACT_ONLY|823c493167d54f9f90ec6cd6061181f50e6fa1bb
-odm/etc/vintf/manifest_p25aglp_ss.xml;EXTRACT_ONLY|5c42104f19218eac4ee773691592e5ca99bcce79
-odm/etc/vintf/manifest_p25ain.xml;EXTRACT_ONLY|6014740b054ef9579974114807e0766a8394ad57
-odm/etc/vintf/manifest_p25ain_ss.xml;EXTRACT_ONLY|d5a913f10acf7b7ac39d2872f5af0f20565813b4
-odm/etc/vintf/manifest_p25ainp.xml;EXTRACT_ONLY|f89a541959e14dc8eed7edcabfd7c4bf1a23343d
-odm/etc/vintf/manifest_p25ainp_ss.xml;EXTRACT_ONLY|c5892b7fd645b56d3af137fe5000b9d3ef91c405
-odm/etc/vintf/manifest_p25ala.xml;EXTRACT_ONLY|8d8b6155d9c4cc4a52fc432caaeeb8884646c17c
-odm/etc/vintf/manifest_p25ala_ss.xml;EXTRACT_ONLY|435523d5399cf5385bbe581c8e9c1d8e7acf003d
-odm/etc/vintf/manifest_p25alap.xml;EXTRACT_ONLY|3aba5977052498cc4a745173a5333445ccfe79d5
-odm/etc/vintf/manifest_p25alap_ss.xml;EXTRACT_ONLY|fdcccd1f846fa31af89532071e08969c901f8129
-odm/etc/vintf/manifest_wifionly.xml;EXTRACT_ONLY|9e8013d116b9082dc29edc27203641bcdaaf769e
 
 # odm/etc/zoom_config.json
 odm/etc/zoom_config.json|5639a557c43351aeac9e8bdeb70873bc58024241

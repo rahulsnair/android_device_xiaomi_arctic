@@ -194,11 +194,16 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/private
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/ims
 BOARD_SYSTEM_EXT_SEPOLICY_PREBUILT_DIRS += $(DEVICE_PATH)/sepolicy/system_ext
 
-# VINTF (D5=B): stock vendor manifest (minus its <sepolicy> 33.0: assemble_vintf adds ours) and
-# device compatibility matrix, target FCM level 7. Fragments (etc/vintf/manifest/*.xml) and the odm
-# manifests are blobs.
+# VINTF (D5=B): stock vendor manifest (minus its <sepolicy> 33.0: assemble_vintf adds ours; minus
+# camera.provider@2.4, vendor.sprd.hardware.enhance/network, which stock fragments also declare:
+# A16 libvintf rejects the cross-file duplicates) and device compatibility matrix, target FCM
+# level 7. Fragments (etc/vintf/manifest/*.xml) are blobs; the odm SKU manifests are patched copies
+# (patched/odm, Workdir tools/gen-odm-vintf.py) installed by build/tasks/arctic-stock-overlay.mk.
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintf/manifest.xml
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
+# The stock vendor HALs (vendor.sprd/unisoc/xiaomi/nxp, com.fingerprints) must be named by a
+# framework matrix; stock shipped them on the system side (Workdir tools/gen-device-fcm.py).
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/framework_compatibility_matrix.xml
 
 # Graphics (stock ro.hwui.use_vulkan=true)
 TARGET_USES_VULKAN := true

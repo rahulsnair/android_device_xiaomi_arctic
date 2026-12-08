@@ -577,7 +577,7 @@ vendor/etc/init/android.hardware.security.keymint@2.0-unisoc.service.trusty.rc|3
 vendor/etc/init/android.hardware.sensors-service-multihal.rc;EXTRACT_ONLY|6875550a4b2389ac8c9c379295d402b62c646329
 vendor/etc/init/android.hardware.usb-service.unisoc.rc|60686986f6e340376a8af1190cbe28554b60bcd5
 vendor/etc/init/android.hardware.wifi.hostapd-service.rc|26c43d4e7f78acebf40c0be95d845ecdedb5eb38
-vendor/etc/init/android.hardware.wifi.supplicant-service.rc|aafd0b5ee666f1621abebf520c879f87cbb864a3
+vendor/etc/init/android.hardware.wifi.supplicant-service.rc;EXTRACT_ONLY|aafd0b5ee666f1621abebf520c879f87cbb864a3
 vendor/etc/init/android.hardware.wifi@1.0-service.rc|9a3dae9fae49a721d329aea450aa69ad93805ca7
 vendor/etc/init/autotest.rc|cccb3696706221b2bce7a27425117324a03b4a98
 vendor/etc/init/boringssl_self_test.rc;EXTRACT_ONLY|2bdb4653416c63baaf04589ddb4116d291b50615
@@ -585,7 +585,7 @@ vendor/etc/init/charge.rc|1101cb13dbfd4da2e274b52dc2bbe47b1417a3d8
 vendor/etc/init/charged.rc|b4b21272d0c8d63b5a16dac315a0c538da1fbf7b
 vendor/etc/init/cit.rc|58ca306517865bc25da906e7a3423ca21b95fb5f
 vendor/etc/init/citin.rc|0644f1041a73263cb2c214d57859108ef7fa424d
-vendor/etc/init/connmgr.rc|bdf4a31a1940e4b6fa223349a38a5832c2d62f4d
+vendor/etc/init/connmgr.rc;EXTRACT_ONLY|bdf4a31a1940e4b6fa223349a38a5832c2d62f4d
 vendor/etc/init/cp_diskserver.rc|1c9ffe591e46fdcb3cc20b68ed987904d6bd5b22
 vendor/etc/init/cplog_svc-default.rc|3efbe1332b92a870ab2133e2ae41e6d8dbae63a3
 vendor/etc/init/dcxsrv.rc|c1b2ecac8954d9e7861fdc5bff9b584cbb168b26
@@ -597,7 +597,7 @@ vendor/etc/init/enhance-default.rc|c09bcb42008a22cd990d7b5a0d924aea7d1d6b02
 vendor/etc/init/ffu.rc|4c8c108d0be2e90ec49c1a22111b3d8d7fea3444
 vendor/etc/init/fingerprint-default1.rc|6c6ea3a7afc383ec6f1ceaf16d51dacea151814a
 vendor/etc/init/hdcp-default-lazy.rc|64428ab7489392f0b5da4884fe2811d84d506cf3
-vendor/etc/init/hw/init.arctic.rc|9933cf238de4efc6abc0d52c7aa960e286d23132
+vendor/etc/init/hw/init.arctic.rc;EXTRACT_ONLY|9933cf238de4efc6abc0d52c7aa960e286d23132
 vendor/etc/init/hw/init.arctic.usb.rc|74e6acf36b9d85a947b6ba8d9afe5632791bbb7a
 vendor/etc/init/hw/init.cali.rc|f538fe0f437c62b01df66bcc13c0193137c3e8b4
 vendor/etc/init/hw/init.ram.gms.rc|dc92906e39c31485b73e2fab78858384234aa312
@@ -607,7 +607,7 @@ vendor/etc/init/hw/init.socmodel.rc|9ce721e843e1f1a23fb4fc1ddb6ddd4d72b0cf10
 vendor/etc/init/hw/init.storage.rc|b7008d949769e3d34d2b4ec93165e64d3c623521
 vendor/etc/init/hw/init.zramwb.rc|5f3b480dbfb623c98b4111026598df3658c1c3a9
 vendor/etc/init/init.grf.rc|bf11003b876db62631d51990feff15bb9f26d82f
-vendor/etc/init/init.md.rc|7803680a0e9b531cb296946d84e1f7583f64e488
+vendor/etc/init/init.md.rc;EXTRACT_ONLY|7803680a0e9b531cb296946d84e1f7583f64e488
 vendor/etc/init/init.mi_thermald.rc|375bf066f88d90f0d764eba18ae49cac0206d511
 vendor/etc/init/init.mivendor_ums9230_global.nfc.rc|e70adc658c905fa62302f6ffa4bd8129318d8942
 vendor/etc/init/init.vendor.ins.rc|3a36be9b21229e26c837e20a908a3de7eb5c4141
@@ -625,11 +625,11 @@ vendor/etc/init/phasecheckserver.rc|838b34580cad5942557b9f8e998d1651b9a6295d
 vendor/etc/init/power.stats-default.rc;EXTRACT_ONLY|9704bdd7ea15d6aab55c426c22c847fcb0e764c5
 vendor/etc/init/rebootescrow-default.rc|9b96e1cf958e8ae6ac2cd2d7c2f198df73c91cc4
 vendor/etc/init/refnotify.rc|4b696681025bca7c60d7945d4a31ad0a21e18b07
-vendor/etc/init/rpmbserver.rc|f1bd5346c9449bd55296137c502f00c0ecfe9d00
+vendor/etc/init/rpmbserver.rc;EXTRACT_ONLY|f1bd5346c9449bd55296137c502f00c0ecfe9d00
 vendor/etc/init/runin.rc|f17ddab073897bf45d28d042669a23060bc7afb2
 vendor/etc/init/slogmodem_vendor.rc|6418029e33a080873272be32520ac49f20f8509b
 vendor/etc/init/srtd.rc|f36273ac99733bf123dd79736b4d28b1749a2a1a
-vendor/etc/init/storageproxyd_android.rc|893bc997d8583319d9caacea98fa7be4b914c662
+vendor/etc/init/storageproxyd_android.rc;EXTRACT_ONLY|893bc997d8583319d9caacea98fa7be4b914c662
 vendor/etc/init/systemDebuggerd.rc|9bb162cd40506cb4586645e1c4457d6c45c71936
 vendor/etc/init/tee_rpc.rc|24848a72c85366fdfc2343a661177d8e717d1bf5
 vendor/etc/init/trusty-default.rc|aedabde2418b121016c1c577f0829178eaf33928

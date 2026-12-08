@@ -1,0 +1,5 @@
+xiaomi_touch.ko
+lct_tp.ko
+novatek_nt36528a_spi_ts.ko
+chipone_icnl9916x_spi_ts.ko
+td4160_spi.ko

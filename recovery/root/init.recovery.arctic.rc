@@ -15,3 +15,7 @@ on boot
     # The recovery init.rc only starts classes default and hal; the AOSP boot control HAL
     # (vendor.boot-default) is class early_hal. fastbootd and update_engine_sideload need it.
     class_start early_hal
+    # Touch: one driver per panel variant; the ones for other panels fail to load (EINVAL/EPERM),
+    # so they can't be in first-stage modules.load.recovery (any failure there is fatal). modprobe -a
+    # goes on past failures. In the background: the novatek driver updates panel firmware in probe.
+    exec_background u:r:modprobe:s0 -- /system/bin/modprobe -a -d /lib/modules xiaomi_touch lct_tp novatek_nt36528a_spi_ts chipone_icnl9916x_spi_ts td4160_spi

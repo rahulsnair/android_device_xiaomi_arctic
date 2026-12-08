@@ -71,9 +71,11 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/recovery/root/init.recovery.arctic.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.arctic.rc
 
 # Touch in Lineage recovery: the panel drivers (novatek nt36528a, omnivision td4160, chipone icnl9916x
-# + xiaomi_touch, lct_tp) are only in vendor_dlkm on stock, so stock recovery has no touch. They are
-# appended to modules.load.recovery (recovery-only; normal boot's modules.load is unchanged), and their
-# firmware goes to the recovery ramdisk, where firmware_class.path /odm/firmware -> /vendor/odm/firmware.
+# + xiaomi_touch, lct_tp) are only in vendor_dlkm on stock, so stock recovery has no touch. Their .ko
+# go into the vendor ramdisk (configs/modules/modules.recovery.touch, BoardConfig.mk) but into no load
+# list: only one panel's driver binds and the others fail to load, which first-stage init treats as
+# fatal (reboot to bootloader). init.recovery.arctic.rc modprobes them instead (failures non-fatal).
+# Their firmware goes to the recovery ramdisk, where firmware_class.path /odm/firmware -> /vendor/odm/firmware.
 ARCTIC_TOUCH_FW := \
     chipone_firmware.bin \
     novatek_ts_hx_fw.bin \

@@ -162,8 +162,3 @@ unisoc_mm_reclaim.ko
 zram.ko
 zsmalloc.ko
 ntfs3.ko
-xiaomi_touch.ko
-lct_tp.ko
-novatek_nt36528a_spi_ts.ko
-td4160_spi.ko
-chipone_icnl9916x_spi_ts.ko

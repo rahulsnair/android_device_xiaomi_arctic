@@ -224,6 +224,10 @@
         <item>-0.0000000189359041</item><item>0.000302412211</item><item>0.509</item>
     </string-array>
 
+    <!-- Ring / notification steps = the stock Xiaomi engine's indexMax (odm *_mi stream volumes) -->
+    <integer name="config_audio_notif_vol_steps">15</integer>
+    <integer name="config_audio_ring_vol_steps">15</integer>
+
     <!-- Fingerprint sensor in the right-side power button -->
     <bool name="config_is_powerbutton_fps">true</bool>
     <!-- displayId (uniqueId), x, y (sensor centre on the right edge, px), radius (half the length) -->

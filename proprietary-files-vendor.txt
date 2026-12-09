@@ -449,9 +449,6 @@ vendor/etc/enhance/flash.xml|a5e7e4baf7626fbd3e294944478b89f561beeb97
 vendor/etc/enhance/game_sdr2hdr.xml|bd4be7954d0ecca6f89ab2435ee5c8d3c2b2d4dd
 vendor/etc/enhance/gamma.xml|5d4d4b0a15ae123bd636c1d5b35c4966ac10c37a
 
-# vendor/etc/fstab.arctic
-vendor/etc/fstab.arctic|9f12440f0fc87e1554d03518ded1c1adc5a0e03c
-
 # vendor/etc/fstab.cali
 vendor/etc/fstab.cali|58ee168c2090fc51816d6c33d352d3101b3b7981
 
@@ -1153,7 +1150,6 @@ vendor/etc/vintf/manifest/fp-aidl.xml;EXTRACT_ONLY|62bd6053386faa11e93d56fa36248
 vendor/etc/vintf/manifest/hdcp-default.xml;EXTRACT_ONLY|6f1dee185c73d542c610a054e42e0226f5967118
 vendor/etc/vintf/manifest/lights.xml;EXTRACT_ONLY|ca8c1e5c25d2f11671285d0ea6426dd228c78961
 vendor/etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml;EXTRACT_ONLY|7e13b6628572b1cdd76351b744e2805d4e6f2dd9
-vendor/etc/vintf/manifest/manifest_dualsim.xml;EXTRACT_ONLY|a7a18078b4d939b18a273bc099bbfc0e7cca9138
 vendor/etc/vintf/manifest/manifest_media_c2_V1_1_unisoc.xml;EXTRACT_ONLY|778f32d9d2bca6670a32d6649b09124ba7e25717
 vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.cld.xml;EXTRACT_ONLY|0443b86e949e6d56630a6fd609f6853f007247ac
 vendor/etc/vintf/manifest/memtrack.xml;EXTRACT_ONLY|dd85b3310a15ee09ba9c3b4b9b49e0b4dab1c301

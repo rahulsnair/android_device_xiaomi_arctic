@@ -439,8 +439,10 @@ BOARD_SYSTEM_EXT_SEPOLICY_PREBUILT_DIRS += $(DEVICE_PATH)/sepolicy/system_ext
 # VINTF: stock vendor manifest (minus its <sepolicy> 33.0: assemble_vintf adds ours; minus
 # camera.provider@2.4, vendor.sprd.hardware.enhance/network, which stock fragments also declare:
 # A16 libvintf rejects the cross-file duplicates) and device compatibility matrix, target FCM
-# level 7. Fragments (etc/vintf/manifest/*.xml) are blobs; the odm SKU manifests are patched copies
-# (patched/odm: without the instances the vendor manifests declare) installed by build/tasks/arctic-stock-overlay.mk.
+# level 7. Fragments (etc/vintf/manifest/*.xml) and the odm SKU manifests are blobs. The vendor
+# manifest_dualsim.xml fragment is left out: every odm SKU manifest declares its own radio HALs
+# (dual SIM: the same instances; _ss: slot1 override; wifionly: disabled), and A16 libvintf rejects
+# the cross-file duplicates that A13 merged.
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintf/manifest.xml
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
 # The stock vendor HALs (vendor.sprd/unisoc/xiaomi/nxp, com.fingerprints) must be named by a

@@ -121,6 +121,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
 
+# fstab (stock vendor fstab, cleaned: rootdir/etc/fstab.arctic)
+PRODUCT_PACKAGES += \
+    fstab.arctic
+
 # Characteristics (stock ro.build.characteristics)
 PRODUCT_CHARACTERISTICS := nosdcard
 

@@ -191,6 +191,7 @@ PRODUCT_PACKAGES += \
     libminijail.vendor \
     libradio_metadata.vendor \
     libstagefright_bufferqueue_helper-v33 \
+    libtinyxml2-v33 \
     libstagefright_omx.vendor \
     libstagefright_xmlparser.vendor
 

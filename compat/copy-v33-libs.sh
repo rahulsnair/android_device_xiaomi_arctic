@@ -11,10 +11,14 @@ PATCHELF=$TOP/prebuilts/extract-tools/linux-x86/bin/patchelf-0_9
 V33=$TOP/prebuilts/vndk/v33/arm64
 # libstagefright_bufferqueue_helper: GraphicBufferSource::getHGraphicBufferProducer() (V2_0) is
 # gone in A16; the stock 32-bit libcodec2_hidl@1.0/1.1 (codec2 service) import it.
-for arch in arm; do
-  for lib in libstagefright_bufferqueue_helper; do
-    dst=compat/v33/$arch/$lib-v33.so
-    cp "$V33/arch-$arch-armv8-a/shared/vndk-core/$lib.so" "$dst"
-    "$PATCHELF" --set-soname "$lib-v33.so" "$dst"
-  done
-done
+copy() {  # arch lib
+  mkdir -p "compat/v33/$1"
+  dst=compat/v33/$1/$2-v33.so
+  cp "$V33/arch-$1-armv8-a/shared/vndk-core/$2.so" "$dst"
+  "$PATCHELF" --set-soname "$2-v33.so" "$dst"
+}
+copy arm libstagefright_bufferqueue_helper
+# libtinyxml2: A16's newer tinyxml2 changed the class layout; stock users crash parsing XML
+# (enhance.unisoc.so VersionXmlParser, cplog_svc-service: null deref on p8d)
+copy arm libtinyxml2
+copy arm64 libtinyxml2

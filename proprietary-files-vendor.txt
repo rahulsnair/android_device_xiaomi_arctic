@@ -101,7 +101,6 @@ vendor/bin/hw/mifaced;DISABLE_DEPS;MODULE_SUFFIX=_arctic|5d46101ca717500141e137a
 vendor/bin/hw/unionpnp_service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|ead6cd741e954cc69a9b0c87152b481472f6a12d
 vendor/bin/hw/urild;DISABLE_DEPS;MODULE_SUFFIX=_arctic|a26fa0a122f85581174f17600634bfedeadbc0cb
 vendor/bin/hw/vendor.silead.hardware.fingerprintext-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|20adbe1dfc559a6341fab1d9ad5f92488f5a3d77
-vendor/bin/hw/vendor.sprd.hardware.boot@1.2-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|83446ba164a243e69697274932049fbefe9a0d99
 vendor/bin/hw/vendor.sprd.hardware.broadcastradio@2.0-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|20344de8b6f28ad00bc8d755f38763977937275b
 vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|d5ba61ba065574ec28fe49249fb28a9317d3b71b
 vendor/bin/hw/vendor.sprd.hardware.cplog_svc-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|1f6a4a6391f6302c92dc9016d6381d0625f16ce6
@@ -546,7 +545,6 @@ vendor/etc/init/vendor-oemlock-default.rc|3532d7078aca0b221cea424f6bce9bd2138fdf
 vendor/etc/init/vendor-power-default.rc|e9bb765d9841d8a1952ac2256ee5f8e7ff90253c
 vendor/etc/init/vendor.silead.hardware.fingerprintext-service.rc|54acff6a22dcc854a8007936ed2a18416319bd52
 vendor/etc/init/vendor.sprd.gnss-default.rc|d64c89dea2a3d2e6c9e425fcbb36e4b8872fde77
-vendor/etc/init/vendor.sprd.hardware.boot@1.2-service.rc|71069eb4590bff59c39cc42884268d8582cca529
 vendor/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc|d53df089612c7216b742d1dc59301c4971cc6816
 vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc|84e3f115fa0ed012f6a7ca6ad1e71b0c4495f7ed
 vendor/etc/init/vendor.sprd.hardware.thermal@2.0-service.rc|d03def3fb3b35ead373f39b0e467bcaeaa2e73b5
@@ -1150,7 +1148,6 @@ vendor/etc/vintf/manifest/vendor-oemlock-default.xml;EXTRACT_ONLY|a142609918666e
 vendor/etc/vintf/manifest/vendor-power-default.xml;EXTRACT_ONLY|636a491f58e8ef0e2c0baa98827a8f0ab4cfa1ef
 vendor/etc/vintf/manifest/vendor-tool-default.xml;EXTRACT_ONLY|79570e7c79a27ad4d02973f4b7088ecb0498cd4d
 vendor/etc/vintf/manifest/vendor.sprd.gnss-default.xml;EXTRACT_ONLY|eef47f3538eb16f071884ee7b9cb3e5e0d0c0aa7
-vendor/etc/vintf/manifest/vendor.sprd.hardware.boot@1.2.xml;EXTRACT_ONLY|5648e4ee06bff2f7f6de4e6fd71f7e5e4754171e
 vendor/etc/vintf/manifest/vendor.sprd.hardware.thermal@2.0-service.xml;EXTRACT_ONLY|2075794c0fa4e488eb8aa737f1abdc0e167b6c1a
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature_aidl-service.xml;EXTRACT_ONLY|7d8730f60a6ce4864aaf3b197f7ef7e4c4fa8721
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge@1.0.xml;EXTRACT_ONLY|44d32cc6da975596fd407670d9e016340b60a9d1

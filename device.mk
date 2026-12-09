@@ -102,10 +102,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.usb-service.arctic
 
+# Boot control (AOSP AIDL default in its vendor APEX: libboot_control on misc, as the stock
+# Unisoc HIDL HAL and our recovery)
+PRODUCT_PACKAGES += \
+    com.android.hardware.boot
+
 # Recovery HALs (AOSP): boot control on misc via libboot_control. The phone's misc uses the AOSP
 # bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
 # libboot_control too, so both sides read/write the same slot data.
-# Android keeps the stock vendor HIDL boot HAL. Health: fastbootd waits for it.
+# Android uses the same AOSP HAL from com.android.hardware.boot. Health: fastbootd waits for it.
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.default_recovery \
     android.hardware.fastboot-service.example_recovery \

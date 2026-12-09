@@ -1,6 +1,7 @@
 <!--
     Stock OS3.0.5.0.WBVINXM /vendor/etc/vintf/manifest.xml (assembled), minus <sepolicy>:
-    our vendor policy is built at the platform version. Original inputs:
+    our vendor policy is built at the platform version. Minus the HIDL android.hardware.boot@1.2
+    (the AOSP AIDL boot HAL from com.android.hardware.boot declares itself). Original inputs:
         manifest.xml
         manifest_boot.xml
         manifest_network.xml
@@ -35,16 +36,6 @@
             <instance>default</instance>
         </interface>
         <fqname>@1.1::IBluetoothHci/default</fqname>
-    </hal>
-    <hal format="hidl">
-        <name>android.hardware.boot</name>
-        <transport>hwbinder</transport>
-        <version>1.2</version>
-        <interface>
-            <name>IBootControl</name>
-            <instance>default</instance>
-        </interface>
-        <fqname>@1.2::IBootControl/default</fqname>
     </hal>
     <hal format="hidl">
         <name>android.hardware.broadcastradio</name>

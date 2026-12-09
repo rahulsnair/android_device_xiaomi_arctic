@@ -391,7 +391,9 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/init/hw/init.arctic.rc': add_user_root('watchdogd'),
     'vendor/etc/init/init.md.rc': add_user_root(
         'lightsensor', 'p2p_supplicant', 'vendor.wpa_supplicant', 'bugreport'
-    ),
+    )
+    # uniber (Unisoc IRQ balancer) is a non-PIE binary, not shipped (charter): drop its service
+    .regex_replace(r'(?m)^service uniber [^\n]*\n(?:    [^\n]*\n)*', ''),
     'vendor/etc/init/rpmbserver.rc': add_user_root('vendor.rpmbsvr'),
     'vendor/etc/init/storageproxyd_android.rc': add_user_root(
         'vendor.rpmbproxy', 'vendor.nsproxy', 'vendor.prodproxy', 'vendor.teensproxy'

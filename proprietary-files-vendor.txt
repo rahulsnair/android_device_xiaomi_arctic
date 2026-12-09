@@ -126,9 +126,6 @@ vendor/bin/hw/wpa_supplicant;DISABLE_DEPS;MODULE=wpa_supplicant;DISABLE_CHECKELF
 # vendor/bin/init.insmod.sh
 vendor/bin/init.insmod.sh;EXTRACT_ONLY|7ae787be99238cf1353475582a30322cf01d0890
 
-# vendor/bin/iperf
-vendor/bin/iperf;MODULE_SUFFIX=_arctic|33e969c3c96f4ee14b8f037b4407c11a1205c24b
-
 # vendor/bin/iwlist
 vendor/bin/iwlist;MODULE_SUFFIX=_arctic|eb1bdef15819c3adbb3923c729fba8a06ab4d760
 
@@ -252,9 +249,6 @@ vendor/bin/uet;MODULE_SUFFIX=_arctic|6b0be1aed59ef726400c0a7034f471023fb01aab
 
 # vendor/bin/ufs_ffu
 vendor/bin/ufs_ffu;MODULE_SUFFIX=_arctic|5a457e5f06c07d307884ad0b4bfca6aaebfd8640
-
-# vendor/bin/uniber
-vendor/bin/uniber;MODULE_SUFFIX=_arctic|390575048aa597425f34640772a32a557fe7d976
 
 # vendor/bin/vndservicemanager
 vendor/bin/vndservicemanager;DISABLE_DEPS;MODULE=vndservicemanager|a7d6b34ff173ba4e944cf34539d158f703084ffe
@@ -1088,9 +1082,6 @@ vendor/etc/thermald-devices.conf|d30d9341518595f8ddfb5d44c90f23ecb514bdef
 
 # vendor/etc/ueventd.rc
 vendor/etc/ueventd.rc|a7b36d1cbc739f8cd36e88ea2b48190e173edfdd
-
-# vendor/etc/uniber.conf
-vendor/etc/uniber.conf|e5609b608de2521789fbb03632e5cee989a02923
 
 # vendor/etc/usb_audio_policy_configuration.xml
 vendor/etc/usb_audio_policy_configuration.xml|0b7a90e2d9c67d724caa659c08ddb4bf58f39182

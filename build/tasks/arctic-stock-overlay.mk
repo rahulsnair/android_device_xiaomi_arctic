@@ -7,6 +7,10 @@
 # make). soong writes an install rule for every module variant, so a second module cannot install
 # there. These files are copied over the staged partition after every other install of that
 # partition and before its image / file list / target-files are made.
+# The copies are not make-installed files, so make never removes them: <stamp>.list records the
+# copied paths, and the next run deletes the earlier copies that left the list (unless the build
+# installed that path since; its install is newer than the record). check_vintf reads the staged
+# tree, so a stale VINTF fragment would otherwise fail it.
 # Lists: vendor repo extra-{vendor,odm}/overlay-files.mk.
 # Included by build/make/core/Makefile after the image rules.
 
@@ -21,11 +25,17 @@ $$(arctic_overlay_stamp_$(1)): PRIVATE_SRC := $(6)
 $$(arctic_overlay_stamp_$(1)): PRIVATE_DST := $(2)
 $$(arctic_overlay_stamp_$(1)): $(4) $$(addprefix $(6)/,$(3))
 	@echo "arctic: copying $$(words $$(PRIVATE_FILES)) stock files over the staged $(1)"
+	$$(hide) set -e; if [ -f $$@.list ]; then for f in $$$$(cat $$@.list); do \
+	  case " $$(PRIVATE_FILES) " in *" $$$$f "*) continue;; esac; \
+	  if [ -e "$$(PRIVATE_DST)/$$$$f" ] && [ ! "$$(PRIVATE_DST)/$$$$f" -nt $$@.list ]; then \
+	    echo "arctic: removing stale overlay copy $$$$f"; rm -f "$$(PRIVATE_DST)/$$$$f"; \
+	  fi; \
+	done; fi
 	$$(hide) set -e; for f in $$(PRIVATE_FILES); do \
 	  mkdir -p "$$(PRIVATE_DST)/$$$$(dirname $$$$f)"; \
 	  cp -f --remove-destination "$$(PRIVATE_SRC)/$$$$f" "$$(PRIVATE_DST)/$$$$f"; \
 	done
-	$$(hide) mkdir -p $$(dir $$@) && touch $$@
+	$$(hide) mkdir -p $$(dir $$@) && echo $$(PRIVATE_FILES) > $$@.list && touch $$@
 $(5): $$(arctic_overlay_stamp_$(1))
 endef
 

@@ -13,11 +13,6 @@ DEVICE_PATH := device/xiaomi/arctic
 # (ro.board.first_api_level / ro.board.api_level, see BoardConfig.mk).
 PRODUCT_SHIPPING_API_LEVEL := 36
 
-# VNDK v33 apex for the A13 vendor (stock vendor ro.vndk.version=33). Without it no vendor HAL can
-# load its VNDK libs: boot hangs at the boot control HAL (vold waiting forever, no adb).
-# Stock system ships com.android.vndk.v30-v34; AOSP's gsi_release.mk does the same (31-34).
-PRODUCT_EXTRA_VNDK_VERSIONS := 33
-
 # HIDL runtime for the A13 vendor (HIDL audio 7.1 etc.). AOSP adds these only when the shipping
 # level is <= 34 (PRODUCT_PACKAGES_SHIPPING_API_LEVEL_34); stock system_ext ships them too.
 PRODUCT_PACKAGES += \
@@ -168,9 +163,9 @@ $(call inherit-product, vendor/xiaomi/arctic/arctic-vendor.mk)
 $(call inherit-product, vendor/xiaomi/arctic/extra-vendor/extra.mk)
 $(call inherit-product, vendor/xiaomi/arctic/extra-odm/extra.mk)
 
-# Keep the AOSP/Lineage default vendor modules out of /vendor: they would add A16 builds of
-# libutils/libbase/libc++/libhidlbase... to /vendor/lib*, shadowing the VNDK v33 libs the stock
-# blobs use, plus default HALs/rild next to the stock ones (see Android.bp).
+# Keep the AOSP/Lineage default vendor HALs/rild out of /vendor, next to the stock ones (see
+# Android.bp). No VNDK APEX (PLAN.md D55): the stock blobs load the A16 vendor variants of the
+# former VNDK libs from /vendor/lib*, which the blob modules pull in as shared_libs.
 PRODUCT_PACKAGES += \
     arctic_vendor_base_overrides
 

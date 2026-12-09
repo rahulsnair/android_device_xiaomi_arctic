@@ -1,20 +1,20 @@
 # Stock odm files of OS3.0.5.0.WBVINXM, except the files the build makes itself and
 # the ones nothing on this device uses.
-# lib/bin ELFs: DISABLE_DEPS (no A16 VNDK vendor variants pulled into /odm).
+# lib/bin ELFs: shared_libs from DT_NEEDED (A16 vendor variants of the former VNDK libs).
 # Symlinks, apk/jar/apex/VINTF/other ELFs: vendor repo extra-odm/Android.bp.
 
 # odm/bin/fm_tools
-odm/bin/fm_tools;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|8013a444382ce017eb60775ce5283b891c02bc3a
+odm/bin/fm_tools;MODULE_SUFFIX=_arctic_odm|8013a444382ce017eb60775ce5283b891c02bc3a
 
 # odm/bin/hw
-odm/bin/hw/android.hardware.weaver;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ced870bbf330b125ae52517522dbae50e20c3a5f
-odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ced73374a375bc83b3e6f6b6da4994d50ae8df6f
+odm/bin/hw/android.hardware.weaver;MODULE_SUFFIX=_arctic_odm|ced870bbf330b125ae52517522dbae50e20c3a5f
+odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl;MODULE_SUFFIX=_arctic_odm|ced73374a375bc83b3e6f6b6da4994d50ae8df6f
 
 # odm/bin/mlipayd_trusty
-odm/bin/mlipayd_trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|0d1d0bc85de61efd6fc12b7dbb9b1a0d5a9b42b3
+odm/bin/mlipayd_trusty;MODULE_SUFFIX=_arctic_odm|0d1d0bc85de61efd6fc12b7dbb9b1a0d5a9b42b3
 
 # odm/bin/mrmd_trusty
-odm/bin/mrmd_trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|0c3eedf1cab4ebd6d72994b3d837c18e8b9f8dc0
+odm/bin/mrmd_trusty;MODULE_SUFFIX=_arctic_odm|0c3eedf1cab4ebd6d72994b3d837c18e8b9f8dc0
 
 # odm/etc/NOTICE.xml.gz
 odm/etc/NOTICE.xml.gz;EXTRACT_ONLY|e877a80dda4295d38aabb407d31d43c7fcfbab8b
@@ -891,403 +891,403 @@ odm/firmware/wifi_board_config.ini|e618251ce46540e15d1b2cd4aa5fe20fea922895
 odm/firmware/xinli_firmware_selftest.img|28a63c16c524527f6641df023e1141ae03556131
 
 # odm/lib/hw
-odm/lib/hw/sensors.unisoc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|9abf7bc4a99328b4b460caf6796d9c23f912d7f1
+odm/lib/hw/sensors.unisoc.so;MODULE_SUFFIX=_arctic_odm|9abf7bc4a99328b4b460caf6796d9c23f912d7f1
 
 # odm/lib/libMiPhotoFilter.so
-odm/lib/libMiPhotoFilter.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|caa240d51b12119e5f1739ddf2712283719678b6
+odm/lib/libMiPhotoFilter.so;MODULE_SUFFIX=_arctic_odm|caa240d51b12119e5f1739ddf2712283719678b6
 
 # odm/lib/libSprduniscedec.so
-odm/lib/libSprduniscedec.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|b62b250e25f05b7e80917a991e827c520de52825
+odm/lib/libSprduniscedec.so;MODULE_SUFFIX=_arctic_odm|b62b250e25f05b7e80917a991e827c520de52825
 
 # odm/lib/libanc_night.so
-odm/lib/libanc_night.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|884cd9ca545a706c40cf9d66e05b0afb1ef05574
+odm/lib/libanc_night.so;MODULE_SUFFIX=_arctic_odm|884cd9ca545a706c40cf9d66e05b0afb1ef05574
 
 # odm/lib/libanc_single_bokeh.so
-odm/lib/libanc_single_bokeh.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|0755376714c4b168aea2e1070908cdede664e7e2
+odm/lib/libanc_single_bokeh.so;MODULE_SUFFIX=_arctic_odm|0755376714c4b168aea2e1070908cdede664e7e2
 
 # odm/lib/libanc_single_rt_bokeh.so
-odm/lib/libanc_single_rt_bokeh.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|380dba202ddc8b2b49ace3c7af44d003ec513e02
+odm/lib/libanc_single_rt_bokeh.so;MODULE_SUFFIX=_arctic_odm|380dba202ddc8b2b49ace3c7af44d003ec513e02
 
 # odm/lib/libarcsoft_beautyshot.so
-odm/lib/libarcsoft_beautyshot.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|6e904a9d771e15e263354de30c6deaf9d7c201a6
+odm/lib/libarcsoft_beautyshot.so;MODULE_SUFFIX=_arctic_odm|6e904a9d771e15e263354de30c6deaf9d7c201a6
 
 # odm/lib/libbt-vendor.so
-odm/lib/libbt-vendor.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|92305b01ea373d492cfae0467f7601ad8a038abd
+odm/lib/libbt-vendor.so;MODULE_SUFFIX=_arctic_odm|92305b01ea373d492cfae0467f7601ad8a038abd
 
 # odm/lib/libc++_shared.so
-odm/lib/libc++_shared.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|80788710d55e7bbf4018c423370b406b714ae853
+odm/lib/libc++_shared.so;MODULE_SUFFIX=_arctic_odm|80788710d55e7bbf4018c423370b406b714ae853
 
 # odm/lib/libcam_otp_parser.so
-odm/lib/libcam_otp_parser.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|757852e1d44b5b4b6dad6946f28eb788654cac0f
+odm/lib/libcam_otp_parser.so;MODULE_SUFFIX=_arctic_odm|757852e1d44b5b4b6dad6946f28eb788654cac0f
 
 # odm/lib/libcampss_ext.so
-odm/lib/libcampss_ext.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|685505a8535721f09aa68c59bbd4b4985b561d9a
+odm/lib/libcampss_ext.so;MODULE_SUFFIX=_arctic_odm|685505a8535721f09aa68c59bbd4b4985b561d9a
 
 # odm/lib/libcamsensor.so
-odm/lib/libcamsensor.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|79016729bed59e7513df1ddada287a90c23de793
+odm/lib/libcamsensor.so;MODULE_SUFFIX=_arctic_odm|79016729bed59e7513df1ddada287a90c23de793
 
 # odm/lib/libcodec2_unisoc_avcdec_secure.so
-odm/lib/libcodec2_unisoc_avcdec_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|b66ce8199999d56dee31b7488a8e18827f6da1ca
+odm/lib/libcodec2_unisoc_avcdec_secure.so;MODULE_SUFFIX=_arctic_odm|b66ce8199999d56dee31b7488a8e18827f6da1ca
 
 # odm/lib/libcodec2_unisoc_avcenc_secure.so
-odm/lib/libcodec2_unisoc_avcenc_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|fe83a02754eadaf9d8f74314cf7f19027a5f974c
+odm/lib/libcodec2_unisoc_avcenc_secure.so;MODULE_SUFFIX=_arctic_odm|fe83a02754eadaf9d8f74314cf7f19027a5f974c
 
 # odm/lib/libcodec2_unisoc_hevcdec_secure.so
-odm/lib/libcodec2_unisoc_hevcdec_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|23a9745656badc3d65cadefb3251cad4267f0b8b
+odm/lib/libcodec2_unisoc_hevcdec_secure.so;MODULE_SUFFIX=_arctic_odm|23a9745656badc3d65cadefb3251cad4267f0b8b
 
 # odm/lib/libcodec2_unisoc_vp9dec_secure.so
-odm/lib/libcodec2_unisoc_vp9dec_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|1db401c36bc2bc1ffa0122201e0e733842d64163
+odm/lib/libcodec2_unisoc_vp9dec_secure.so;MODULE_SUFFIX=_arctic_odm|1db401c36bc2bc1ffa0122201e0e733842d64163
 
 # odm/lib/liblwp3rdnodes.so
-odm/lib/liblwp3rdnodes.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|72218eff9311f537a30b9ff36f9ddf75d0bb8b6d
+odm/lib/liblwp3rdnodes.so;MODULE_SUFFIX=_arctic_odm|72218eff9311f537a30b9ff36f9ddf75d0bb8b6d
 
 # odm/lib/libmialgo_sd.so
-odm/lib/libmialgo_sd.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|291ce3d51517d2ae798af0ecd51db5bd4f57665a
+odm/lib/libmialgo_sd.so;MODULE_SUFFIX=_arctic_odm|291ce3d51517d2ae798af0ecd51db5bd4f57665a
 
 # odm/lib/libmlipay_trusty.so
-odm/lib/libmlipay_trusty.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|c67cbbd69fbe76d3eea595cc115373ef4cd99bfd
+odm/lib/libmlipay_trusty.so;MODULE_SUFFIX=_arctic_odm|c67cbbd69fbe76d3eea595cc115373ef4cd99bfd
 
 # odm/lib/libmorpho_HDSR.so
-odm/lib/libmorpho_HDSR.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|4b689ee60a99215f98d837292e7c68b61d4ca534
+odm/lib/libmorpho_HDSR.so;MODULE_SUFFIX=_arctic_odm|4b689ee60a99215f98d837292e7c68b61d4ca534
 
 # odm/lib/libmorpho_HdrChecker.so
-odm/lib/libmorpho_HdrChecker.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|03b73dfcab782711abe08aeb04dfc721d9e22818
+odm/lib/libmorpho_HdrChecker.so;MODULE_SUFFIX=_arctic_odm|03b73dfcab782711abe08aeb04dfc721d9e22818
 
 # odm/lib/libmorpho_ImageRefiner.so
-odm/lib/libmorpho_ImageRefiner.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|064ee664564aca8e5403edf2b66e31e327b6390f
+odm/lib/libmorpho_ImageRefiner.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|064ee664564aca8e5403edf2b66e31e327b6390f
 
 # odm/lib/libmpbase.so
-odm/lib/libmpbase.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|89cbecf5df0fe3db34da6df64c74fe0bde33e4b3
+odm/lib/libmpbase.so;MODULE_SUFFIX=_arctic_odm|89cbecf5df0fe3db34da6df64c74fe0bde33e4b3
 
 # odm/lib/liboemcrypto.so
-odm/lib/liboemcrypto.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|bc0fcd5eaec4558d582b443c28236f771ea14557
+odm/lib/liboemcrypto.so;MODULE_SUFFIX=_arctic_odm|bc0fcd5eaec4558d582b443c28236f771ea14557
 
 # odm/lib/libomx_avcdec_hw_sprd_secure.so
-odm/lib/libomx_avcdec_hw_sprd_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|66c7c6059e32ef3315193fa8981864a7f82f2d0a
+odm/lib/libomx_avcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|66c7c6059e32ef3315193fa8981864a7f82f2d0a
 
 # odm/lib/libomx_avcenc_hw_sprd_secure.so
-odm/lib/libomx_avcenc_hw_sprd_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|724267207e9006ecd0e633bec0a8cce075869bb3
+odm/lib/libomx_avcenc_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|724267207e9006ecd0e633bec0a8cce075869bb3
 
 # odm/lib/libomx_hevcdec_hw_sprd_secure.so
-odm/lib/libomx_hevcdec_hw_sprd_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|8cb71946be687affb279be665f6fc88914032034
+odm/lib/libomx_hevcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|8cb71946be687affb279be665f6fc88914032034
 
 # odm/lib/libomx_vp9dec_hw_sprd_secure.so
-odm/lib/libomx_vp9dec_hw_sprd_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|1f3167895e1e78a6b40565d9eae69fd997194809
+odm/lib/libomx_vp9dec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|1f3167895e1e78a6b40565d9eae69fd997194809
 
 # odm/lib/libotp_gc5035_common.so
-odm/lib/libotp_gc5035_common.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|15c3e41dfda7f14338b60112658ed473188853bf
+odm/lib/libotp_gc5035_common.so;MODULE_SUFFIX=_arctic_odm|15c3e41dfda7f14338b60112658ed473188853bf
 
 # odm/lib/libotp_general.so
-odm/lib/libotp_general.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ea88bec047fca03dffad083783715d099625305f
+odm/lib/libotp_general.so;MODULE_SUFFIX=_arctic_odm|ea88bec047fca03dffad083783715d099625305f
 
 # odm/lib/libotp_general_xml.so
-odm/lib/libotp_general_xml.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|6995919e5d99bd4fa19ff2c39a8806605b39a053
+odm/lib/libotp_general_xml.so;MODULE_SUFFIX=_arctic_odm|6995919e5d99bd4fa19ff2c39a8806605b39a053
 
 # odm/lib/libotp_ov13855.so
-odm/lib/libotp_ov13855.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|48eb598d0c65357b85aa78519718047cf806bb82
+odm/lib/libotp_ov13855.so;MODULE_SUFFIX=_arctic_odm|48eb598d0c65357b85aa78519718047cf806bb82
 
 # odm/lib/libotp_s5k3l6_common.so
-odm/lib/libotp_s5k3l6_common.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|16166f2c54f2c63d29efc20010aeea971729952d
+odm/lib/libotp_s5k3l6_common.so;MODULE_SUFFIX=_arctic_odm|16166f2c54f2c63d29efc20010aeea971729952d
 
 # odm/lib/libotp_s5k4h7_tsp.so
-odm/lib/libotp_s5k4h7_tsp.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|fd1b5cebacf1a0eefb3d0a1397230b739a3d0147
+odm/lib/libotp_s5k4h7_tsp.so;MODULE_SUFFIX=_arctic_odm|fd1b5cebacf1a0eefb3d0a1397230b739a3d0147
 
 # odm/lib/libotp_s5k5e8yx_jd.so
-odm/lib/libotp_s5k5e8yx_jd.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|81a9d4958c728825db212f744e7049d7e9057b83
+odm/lib/libotp_s5k5e8yx_jd.so;MODULE_SUFFIX=_arctic_odm|81a9d4958c728825db212f744e7049d7e9057b83
 
 # odm/lib/libotp_s5kjn1.so
-odm/lib/libotp_s5kjn1.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|297f856e277a086ef482c860d8890d813c7bfea1
+odm/lib/libotp_s5kjn1.so;MODULE_SUFFIX=_arctic_odm|297f856e277a086ef482c860d8890d813c7bfea1
 
 # odm/lib/libsample.so
-odm/lib/libsample.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|314e8badfa18ef6e3e4acf15f58a5f59156f4368
+odm/lib/libsample.so;MODULE_SUFFIX=_arctic_odm|314e8badfa18ef6e3e4acf15f58a5f59156f4368
 
 # odm/lib/libsensor_p25a_cxt_gc08a8_f_ii.so
-odm/lib/libsensor_p25a_cxt_gc08a8_f_ii.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|677a8dd3c7f6c3f437e2405f5ea12afdd4c5ed96
+odm/lib/libsensor_p25a_cxt_gc08a8_f_ii.so;MODULE_SUFFIX=_arctic_odm|677a8dd3c7f6c3f437e2405f5ea12afdd4c5ed96
 
 # odm/lib/libsensor_p25a_jk_mt815_f_iii.so
-odm/lib/libsensor_p25a_jk_mt815_f_iii.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|d5abcbee4e35b481ba35a828b1b85749f749ad94
+odm/lib/libsensor_p25a_jk_mt815_f_iii.so;MODULE_SUFFIX=_arctic_odm|d5abcbee4e35b481ba35a828b1b85749f749ad94
 
 # odm/lib/libsensor_p25a_of_gc13a0_m_ii.so
-odm/lib/libsensor_p25a_of_gc13a0_m_ii.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|c5e18de32be25738c3bbe4cd61b1147bcaeb00d6
+odm/lib/libsensor_p25a_of_gc13a0_m_ii.so;MODULE_SUFFIX=_arctic_odm|c5e18de32be25738c3bbe4cd61b1147bcaeb00d6
 
 # odm/lib/libsensor_p25a_st_ov13b10_m_iii.so
-odm/lib/libsensor_p25a_st_ov13b10_m_iii.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|72a533d753e465fc7a2ac0514400c26274c39904
+odm/lib/libsensor_p25a_st_ov13b10_m_iii.so;MODULE_SUFFIX=_arctic_odm|72a533d753e465fc7a2ac0514400c26274c39904
 
 # odm/lib/libsensor_p25a_tr_sc1320cs_m_i.so
-odm/lib/libsensor_p25a_tr_sc1320cs_m_i.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|2a8185c51b16f2a9580c948817a57861e4bfd9d3
+odm/lib/libsensor_p25a_tr_sc1320cs_m_i.so;MODULE_SUFFIX=_arctic_odm|2a8185c51b16f2a9580c948817a57861e4bfd9d3
 
 # odm/lib/libsensor_p25a_tr_sc820cs_f_i.so
-odm/lib/libsensor_p25a_tr_sc820cs_f_i.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|bd656b90e3164316e62a49389703554dd79086f9
+odm/lib/libsensor_p25a_tr_sc820cs_f_i.so;MODULE_SUFFIX=_arctic_odm|bd656b90e3164316e62a49389703554dd79086f9
 
 # odm/lib/libsensor_virtual_sensor.so
-odm/lib/libsensor_virtual_sensor.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|c253d4767368adac9eb1afa10a70d62a72b69915
+odm/lib/libsensor_virtual_sensor.so;MODULE_SUFFIX=_arctic_odm|c253d4767368adac9eb1afa10a70d62a72b69915
 
 # odm/lib/libsensorlistcfg.so
-odm/lib/libsensorlistcfg.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|cf337f311d436abacf6a0910153eae6b0777ea28
+odm/lib/libsensorlistcfg.so;MODULE_SUFFIX=_arctic_odm|cf337f311d436abacf6a0910153eae6b0777ea28
 
 # odm/lib/libtuneconnector.so
-odm/lib/libtuneconnector.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|7b396c057054fbca3cffaf5c05fb2b34c7e0968f
+odm/lib/libtuneconnector.so;MODULE_SUFFIX=_arctic_odm|7b396c057054fbca3cffaf5c05fb2b34c7e0968f
 
 # odm/lib/libvcm_ak7316.so
-odm/lib/libvcm_ak7316.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|a3ca5b6cae0743c4f7495e4696c269b960bd2f47
+odm/lib/libvcm_ak7316.so;MODULE_SUFFIX=_arctic_odm|a3ca5b6cae0743c4f7495e4696c269b960bd2f47
 
 # odm/lib/libvcm_cn398a.so
-odm/lib/libvcm_cn398a.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|aedee2d312edcaa40847d225f88d62b678bdd4ee
+odm/lib/libvcm_cn398a.so;MODULE_SUFFIX=_arctic_odm|aedee2d312edcaa40847d225f88d62b678bdd4ee
 
 # odm/lib/libvcm_dw9714.so
-odm/lib/libvcm_dw9714.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|44526ebc9defbac663f3c69eb44798f8c61df44a
+odm/lib/libvcm_dw9714.so;MODULE_SUFFIX=_arctic_odm|44526ebc9defbac663f3c69eb44798f8c61df44a
 
 # odm/lib/libvcm_dw9714p.so
-odm/lib/libvcm_dw9714p.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|a8e77219f444731aa43bc74d840df5087c47c901
+odm/lib/libvcm_dw9714p.so;MODULE_SUFFIX=_arctic_odm|a8e77219f444731aa43bc74d840df5087c47c901
 
 # odm/lib/libvcm_dw9714v.so
-odm/lib/libvcm_dw9714v.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|d236e978d1ff15ae074b1660cbb1c4244409c51c
+odm/lib/libvcm_dw9714v.so;MODULE_SUFFIX=_arctic_odm|d236e978d1ff15ae074b1660cbb1c4244409c51c
 
 # odm/lib/libvcm_dw9718s.so
-odm/lib/libvcm_dw9718s.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|53c5ac150a445de958a51f14e284e76e45592f67
+odm/lib/libvcm_dw9718s.so;MODULE_SUFFIX=_arctic_odm|53c5ac150a445de958a51f14e284e76e45592f67
 
 # odm/lib/libvcm_dw9768v.so
-odm/lib/libvcm_dw9768v.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|6c8b4e83c306b3c3e27cd73a197b991d222f6f80
+odm/lib/libvcm_dw9768v.so;MODULE_SUFFIX=_arctic_odm|6c8b4e83c306b3c3e27cd73a197b991d222f6f80
 
 # odm/lib/libvcm_dw9781b.so
-odm/lib/libvcm_dw9781b.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|1444d28b8163ff2ec468695a6f447940e010c899
+odm/lib/libvcm_dw9781b.so;MODULE_SUFFIX=_arctic_odm|1444d28b8163ff2ec468695a6f447940e010c899
 
 # odm/lib/libvcm_dw9800.so
-odm/lib/libvcm_dw9800.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|13db9d9e21ac1fd098ab01678d7945c3c1d5902f
+odm/lib/libvcm_dw9800.so;MODULE_SUFFIX=_arctic_odm|13db9d9e21ac1fd098ab01678d7945c3c1d5902f
 
 # odm/lib/libvcm_dw9825a.so
-odm/lib/libvcm_dw9825a.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|38e81fea3a9e6fa8a74c43b695b348f8d6d995da
+odm/lib/libvcm_dw9825a.so;MODULE_SUFFIX=_arctic_odm|38e81fea3a9e6fa8a74c43b695b348f8d6d995da
 
 # odm/lib/libvcm_dw9827c.so
-odm/lib/libvcm_dw9827c.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|6dced52d3d5bdaab1e7135495d780bc3d87db80d
+odm/lib/libvcm_dw9827c.so;MODULE_SUFFIX=_arctic_odm|6dced52d3d5bdaab1e7135495d780bc3d87db80d
 
 # odm/lib/libvcm_fp5510ee4.so
-odm/lib/libvcm_fp5510ee4.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|02e0630a932b4f5b7aa96c7c4e59f56f46f02992
+odm/lib/libvcm_fp5510ee4.so;MODULE_SUFFIX=_arctic_odm|02e0630a932b4f5b7aa96c7c4e59f56f46f02992
 
 # odm/lib/libvcm_gt9764.so
-odm/lib/libvcm_gt9764.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|a5414bbe1299d4bcbb6dcdff031329eac8b936ce
+odm/lib/libvcm_gt9764.so;MODULE_SUFFIX=_arctic_odm|a5414bbe1299d4bcbb6dcdff031329eac8b936ce
 
 # odm/lib/libvcm_gt9772.so
-odm/lib/libvcm_gt9772.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|e2256770a8cd2f89a693afa07dd57fcdddcdc11f
+odm/lib/libvcm_gt9772.so;MODULE_SUFFIX=_arctic_odm|e2256770a8cd2f89a693afa07dd57fcdddcdc11f
 
 # odm/lib/libvcm_lc898213.so
-odm/lib/libvcm_lc898213.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|cee8d00096fd9715c0d7be1ac30410bce3e17806
+odm/lib/libvcm_lc898213.so;MODULE_SUFFIX=_arctic_odm|cee8d00096fd9715c0d7be1ac30410bce3e17806
 
 # odm/lib/libvcm_lc898219.so
-odm/lib/libvcm_lc898219.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|de9695c2abbcb083721a73891f1c3fb9babd4b50
+odm/lib/libvcm_lc898219.so;MODULE_SUFFIX=_arctic_odm|de9695c2abbcb083721a73891f1c3fb9babd4b50
 
 # odm/lib/libvcm_lc898229.so
-odm/lib/libvcm_lc898229.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|81c2c33c70b6327e1a71385a4c1b8b4a74f81bac
+odm/lib/libvcm_lc898229.so;MODULE_SUFFIX=_arctic_odm|81c2c33c70b6327e1a71385a4c1b8b4a74f81bac
 
 # odm/lib/libvcm_p25a_of_gc13a0_m_ii_gt9779.so
-odm/lib/libvcm_p25a_of_gc13a0_m_ii_gt9779.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|9bd598818afa3dfa8a79d842d91bfbdb26c20591
+odm/lib/libvcm_p25a_of_gc13a0_m_ii_gt9779.so;MODULE_SUFFIX=_arctic_odm|9bd598818afa3dfa8a79d842d91bfbdb26c20591
 
 # odm/lib/libvcm_p25a_st_ov13b10_m_iii_gt9779.so
-odm/lib/libvcm_p25a_st_ov13b10_m_iii_gt9779.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|6c4ee08193e3d4d39041181b85dd8612a64db227
+odm/lib/libvcm_p25a_st_ov13b10_m_iii_gt9779.so;MODULE_SUFFIX=_arctic_odm|6c4ee08193e3d4d39041181b85dd8612a64db227
 
 # odm/lib/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so
-odm/lib/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|54dbeb7e0011cee383814080670c66cb7adf2392
+odm/lib/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so;MODULE_SUFFIX=_arctic_odm|54dbeb7e0011cee383814080670c66cb7adf2392
 
 # odm/lib/libvcm_zc524.so
-odm/lib/libvcm_zc524.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|40be41421be90e5e4721f14384bf876fb5b879c7
+odm/lib/libvcm_zc524.so;MODULE_SUFFIX=_arctic_odm|40be41421be90e5e4721f14384bf876fb5b879c7
 
 # odm/lib64/hw
-odm/lib64/hw/sensors.unisoc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|665148b6ec321d1c68163dcf5d3d6cb77ee567d7
+odm/lib64/hw/sensors.unisoc.so;MODULE_SUFFIX=_arctic_odm|665148b6ec321d1c68163dcf5d3d6cb77ee567d7
 
 # odm/lib64/libMiPhotoFilter.so
-odm/lib64/libMiPhotoFilter.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|fd3ed2483e03e480f14e01d2d1be434441453f89
+odm/lib64/libMiPhotoFilter.so;MODULE_SUFFIX=_arctic_odm|fd3ed2483e03e480f14e01d2d1be434441453f89
 
 # odm/lib64/libSprduniscedec.so
-odm/lib64/libSprduniscedec.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|2c056162fcce9667152b1bb8b6381726fef8ba78
+odm/lib64/libSprduniscedec.so;MODULE_SUFFIX=_arctic_odm|2c056162fcce9667152b1bb8b6381726fef8ba78
 
 # odm/lib64/libanc_night.so
-odm/lib64/libanc_night.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|7d31095346bb5e61cdab3a6eaf5b6dad173f5370
+odm/lib64/libanc_night.so;MODULE_SUFFIX=_arctic_odm|7d31095346bb5e61cdab3a6eaf5b6dad173f5370
 
 # odm/lib64/libanc_single_bokeh.so
-odm/lib64/libanc_single_bokeh.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|d7b3f36960aa8d955d96c96cfeb9f2972b36f42d
+odm/lib64/libanc_single_bokeh.so;MODULE_SUFFIX=_arctic_odm|d7b3f36960aa8d955d96c96cfeb9f2972b36f42d
 
 # odm/lib64/libanc_single_rt_bokeh.so
-odm/lib64/libanc_single_rt_bokeh.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|e41e8bb8eb3c704e97c4325b9fc70d63b354bac9
+odm/lib64/libanc_single_rt_bokeh.so;MODULE_SUFFIX=_arctic_odm|e41e8bb8eb3c704e97c4325b9fc70d63b354bac9
 
 # odm/lib64/libarcsoft_beautyshot.so
-odm/lib64/libarcsoft_beautyshot.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|6c111e0623f418a018c11c6b841986676966914d
+odm/lib64/libarcsoft_beautyshot.so;MODULE_SUFFIX=_arctic_odm|6c111e0623f418a018c11c6b841986676966914d
 
 # odm/lib64/libbt-vendor.so
-odm/lib64/libbt-vendor.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|7f4cb57b4925fe675b0750fd8e1ce0b7e1f4597b
+odm/lib64/libbt-vendor.so;MODULE_SUFFIX=_arctic_odm|7f4cb57b4925fe675b0750fd8e1ce0b7e1f4597b
 
 # odm/lib64/libc++_shared.so
-odm/lib64/libc++_shared.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|af38d090b336426959b89d11fe1a17e6a6512856
+odm/lib64/libc++_shared.so;MODULE_SUFFIX=_arctic_odm|af38d090b336426959b89d11fe1a17e6a6512856
 
 # odm/lib64/libcam_otp_parser.so
-odm/lib64/libcam_otp_parser.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|a2a36137d6006b17af696cebbb7a1f3413235efd
+odm/lib64/libcam_otp_parser.so;MODULE_SUFFIX=_arctic_odm|a2a36137d6006b17af696cebbb7a1f3413235efd
 
 # odm/lib64/libcampss_ext.so
-odm/lib64/libcampss_ext.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|7eedc5f9d37b94ca1fd4a2d52f9a486ff988a0b5
+odm/lib64/libcampss_ext.so;MODULE_SUFFIX=_arctic_odm|7eedc5f9d37b94ca1fd4a2d52f9a486ff988a0b5
 
 # odm/lib64/libcamsensor.so
-odm/lib64/libcamsensor.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|4d98f4acf3655eef51c7308575a82ca1c73f727c
+odm/lib64/libcamsensor.so;MODULE_SUFFIX=_arctic_odm|4d98f4acf3655eef51c7308575a82ca1c73f727c
 
 # odm/lib64/liblwp3rdnodes.so
-odm/lib64/liblwp3rdnodes.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|83bfdebaaf9a1153c5ceb06c788034cf9deef819
+odm/lib64/liblwp3rdnodes.so;MODULE_SUFFIX=_arctic_odm|83bfdebaaf9a1153c5ceb06c788034cf9deef819
 
 # odm/lib64/libmialgo_sd.so
-odm/lib64/libmialgo_sd.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|cdf525b97dea187ef285aceb9c7c353de704ef34
+odm/lib64/libmialgo_sd.so;MODULE_SUFFIX=_arctic_odm|cdf525b97dea187ef285aceb9c7c353de704ef34
 
 # odm/lib64/libmiriskmanager_trusty.so
-odm/lib64/libmiriskmanager_trusty.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|bfd68018d2ff74991ff3921a76b70190e58a5db6
+odm/lib64/libmiriskmanager_trusty.so;MODULE_SUFFIX=_arctic_odm|bfd68018d2ff74991ff3921a76b70190e58a5db6
 
 # odm/lib64/libmlipay_trusty.so
-odm/lib64/libmlipay_trusty.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|b4d2c68a3e39c212af954cc2914facec4d052b5c
+odm/lib64/libmlipay_trusty.so;MODULE_SUFFIX=_arctic_odm|b4d2c68a3e39c212af954cc2914facec4d052b5c
 
 # odm/lib64/libmorpho_HDSR.so
-odm/lib64/libmorpho_HDSR.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|9209cae6274d547bf4d0eda4d4f2a533788fbec5
+odm/lib64/libmorpho_HDSR.so;MODULE_SUFFIX=_arctic_odm|9209cae6274d547bf4d0eda4d4f2a533788fbec5
 
 # odm/lib64/libmorpho_HdrChecker.so
-odm/lib64/libmorpho_HdrChecker.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|3f26a016345c6060df4ed57f26edcff6c992b824
+odm/lib64/libmorpho_HdrChecker.so;MODULE_SUFFIX=_arctic_odm|3f26a016345c6060df4ed57f26edcff6c992b824
 
 # odm/lib64/libmorpho_ImageRefiner.so
-odm/lib64/libmorpho_ImageRefiner.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|99dac7020a57fe5dbec92b4070b94fbe4df70bd5
+odm/lib64/libmorpho_ImageRefiner.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|99dac7020a57fe5dbec92b4070b94fbe4df70bd5
 
 # odm/lib64/libmpbase.so
-odm/lib64/libmpbase.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|04999d59d63c2757779c7ef9a7163b3cdd76ac85
+odm/lib64/libmpbase.so;MODULE_SUFFIX=_arctic_odm|04999d59d63c2757779c7ef9a7163b3cdd76ac85
 
 # odm/lib64/liboemcrypto.so
-odm/lib64/liboemcrypto.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|31733019ee72efe3f30f79c7906bc5f897ed7ea8
+odm/lib64/liboemcrypto.so;MODULE_SUFFIX=_arctic_odm|31733019ee72efe3f30f79c7906bc5f897ed7ea8
 
 # odm/lib64/libomx_avcdec_hw_sprd_secure.so
-odm/lib64/libomx_avcdec_hw_sprd_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|85007d8bc25933607bb9add0fae53e47741140e1
+odm/lib64/libomx_avcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|85007d8bc25933607bb9add0fae53e47741140e1
 
 # odm/lib64/libomx_avcenc_hw_sprd_secure.so
-odm/lib64/libomx_avcenc_hw_sprd_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|eceeb795210be3427a907c51a7640597b16e6e17
+odm/lib64/libomx_avcenc_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|eceeb795210be3427a907c51a7640597b16e6e17
 
 # odm/lib64/libomx_hevcdec_hw_sprd_secure.so
-odm/lib64/libomx_hevcdec_hw_sprd_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|7ebea197ac0c0503418bc73d69b6d81b18d6672e
+odm/lib64/libomx_hevcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|7ebea197ac0c0503418bc73d69b6d81b18d6672e
 
 # odm/lib64/libomx_vp9dec_hw_sprd_secure.so
-odm/lib64/libomx_vp9dec_hw_sprd_secure.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|390ca4848b3635ff0ee93bb84eb165c0f016369a
+odm/lib64/libomx_vp9dec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|390ca4848b3635ff0ee93bb84eb165c0f016369a
 
 # odm/lib64/libotp_gc5035_common.so
-odm/lib64/libotp_gc5035_common.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|091a64cf18ce11bc272f0dde9ff88a268395a725
+odm/lib64/libotp_gc5035_common.so;MODULE_SUFFIX=_arctic_odm|091a64cf18ce11bc272f0dde9ff88a268395a725
 
 # odm/lib64/libotp_general.so
-odm/lib64/libotp_general.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|03541cb387e74513401be8a3d0126ab3a54454a7
+odm/lib64/libotp_general.so;MODULE_SUFFIX=_arctic_odm|03541cb387e74513401be8a3d0126ab3a54454a7
 
 # odm/lib64/libotp_general_xml.so
-odm/lib64/libotp_general_xml.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|6a479e1a34128fd67443ba843f25b8f09320c62b
+odm/lib64/libotp_general_xml.so;MODULE_SUFFIX=_arctic_odm|6a479e1a34128fd67443ba843f25b8f09320c62b
 
 # odm/lib64/libotp_ov13855.so
-odm/lib64/libotp_ov13855.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|d920909ae94c2e53aeaf8789963c8ce35e3f3c3c
+odm/lib64/libotp_ov13855.so;MODULE_SUFFIX=_arctic_odm|d920909ae94c2e53aeaf8789963c8ce35e3f3c3c
 
 # odm/lib64/libotp_s5k3l6_common.so
-odm/lib64/libotp_s5k3l6_common.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|d8580c39657130a818aedb9808a1dd0f5cff9dea
+odm/lib64/libotp_s5k3l6_common.so;MODULE_SUFFIX=_arctic_odm|d8580c39657130a818aedb9808a1dd0f5cff9dea
 
 # odm/lib64/libotp_s5k4h7_tsp.so
-odm/lib64/libotp_s5k4h7_tsp.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|df54c2709ef7b1da147b74d2b3d37e81bf2e2d1a
+odm/lib64/libotp_s5k4h7_tsp.so;MODULE_SUFFIX=_arctic_odm|df54c2709ef7b1da147b74d2b3d37e81bf2e2d1a
 
 # odm/lib64/libotp_s5k5e8yx_jd.so
-odm/lib64/libotp_s5k5e8yx_jd.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|9e365b4a63e5c6f29d9bc6e0a8ffde1f404a32d9
+odm/lib64/libotp_s5k5e8yx_jd.so;MODULE_SUFFIX=_arctic_odm|9e365b4a63e5c6f29d9bc6e0a8ffde1f404a32d9
 
 # odm/lib64/libotp_s5kjn1.so
-odm/lib64/libotp_s5kjn1.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|7bc54973f0f33b0a9286839696b75210c9f48e30
+odm/lib64/libotp_s5kjn1.so;MODULE_SUFFIX=_arctic_odm|7bc54973f0f33b0a9286839696b75210c9f48e30
 
 # odm/lib64/libsample.so
-odm/lib64/libsample.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|7e0a17c60bac4baadad11f233ca7b4d782345601
+odm/lib64/libsample.so;MODULE_SUFFIX=_arctic_odm|7e0a17c60bac4baadad11f233ca7b4d782345601
 
 # odm/lib64/libsensor_p25a_cxt_gc08a8_f_ii.so
-odm/lib64/libsensor_p25a_cxt_gc08a8_f_ii.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|8fe7f0f0ac84ff69a80d7346d5214be7b9b43889
+odm/lib64/libsensor_p25a_cxt_gc08a8_f_ii.so;MODULE_SUFFIX=_arctic_odm|8fe7f0f0ac84ff69a80d7346d5214be7b9b43889
 
 # odm/lib64/libsensor_p25a_jk_mt815_f_iii.so
-odm/lib64/libsensor_p25a_jk_mt815_f_iii.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|511c2b9afe37ccb941bb761f54ba8e8ddf35e66d
+odm/lib64/libsensor_p25a_jk_mt815_f_iii.so;MODULE_SUFFIX=_arctic_odm|511c2b9afe37ccb941bb761f54ba8e8ddf35e66d
 
 # odm/lib64/libsensor_p25a_of_gc13a0_m_ii.so
-odm/lib64/libsensor_p25a_of_gc13a0_m_ii.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|74fa15e287d578b7feb3c74637819e06bb2d8600
+odm/lib64/libsensor_p25a_of_gc13a0_m_ii.so;MODULE_SUFFIX=_arctic_odm|74fa15e287d578b7feb3c74637819e06bb2d8600
 
 # odm/lib64/libsensor_p25a_st_ov13b10_m_iii.so
-odm/lib64/libsensor_p25a_st_ov13b10_m_iii.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|aff3853834a1b206edb6eb4af60d15d7eff144bd
+odm/lib64/libsensor_p25a_st_ov13b10_m_iii.so;MODULE_SUFFIX=_arctic_odm|aff3853834a1b206edb6eb4af60d15d7eff144bd
 
 # odm/lib64/libsensor_p25a_tr_sc1320cs_m_i.so
-odm/lib64/libsensor_p25a_tr_sc1320cs_m_i.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|0da6cfb404e4313c4b70777614143947eabc81b8
+odm/lib64/libsensor_p25a_tr_sc1320cs_m_i.so;MODULE_SUFFIX=_arctic_odm|0da6cfb404e4313c4b70777614143947eabc81b8
 
 # odm/lib64/libsensor_p25a_tr_sc820cs_f_i.so
-odm/lib64/libsensor_p25a_tr_sc820cs_f_i.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|b6cf2d4208e18137942579ec32b9cd40d3c4844e
+odm/lib64/libsensor_p25a_tr_sc820cs_f_i.so;MODULE_SUFFIX=_arctic_odm|b6cf2d4208e18137942579ec32b9cd40d3c4844e
 
 # odm/lib64/libsensor_virtual_sensor.so
-odm/lib64/libsensor_virtual_sensor.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|b042ad7e2fa47962a4c38eca8a6bc57f89706ee6
+odm/lib64/libsensor_virtual_sensor.so;MODULE_SUFFIX=_arctic_odm|b042ad7e2fa47962a4c38eca8a6bc57f89706ee6
 
 # odm/lib64/libsensorlistcfg.so
-odm/lib64/libsensorlistcfg.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|7c6a2822b0cd1ddbb1df58d82808cec2eef1abcd
+odm/lib64/libsensorlistcfg.so;MODULE_SUFFIX=_arctic_odm|7c6a2822b0cd1ddbb1df58d82808cec2eef1abcd
 
 # odm/lib64/libtuneconnector.so
-odm/lib64/libtuneconnector.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|82538c6fb14e3969206eafb59ee20d886d5e6d6d
+odm/lib64/libtuneconnector.so;MODULE_SUFFIX=_arctic_odm|82538c6fb14e3969206eafb59ee20d886d5e6d6d
 
 # odm/lib64/libvcm_ak7316.so
-odm/lib64/libvcm_ak7316.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|0db9e57a8ab284cf6a4b28b86716f18f45316f7b
+odm/lib64/libvcm_ak7316.so;MODULE_SUFFIX=_arctic_odm|0db9e57a8ab284cf6a4b28b86716f18f45316f7b
 
 # odm/lib64/libvcm_cn398a.so
-odm/lib64/libvcm_cn398a.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|c61e780b03164f7d0d09f45b1c475e115d7648e0
+odm/lib64/libvcm_cn398a.so;MODULE_SUFFIX=_arctic_odm|c61e780b03164f7d0d09f45b1c475e115d7648e0
 
 # odm/lib64/libvcm_dw9714.so
-odm/lib64/libvcm_dw9714.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|bf26d618066f71e17df23894eb514ce772a9f8b4
+odm/lib64/libvcm_dw9714.so;MODULE_SUFFIX=_arctic_odm|bf26d618066f71e17df23894eb514ce772a9f8b4
 
 # odm/lib64/libvcm_dw9714p.so
-odm/lib64/libvcm_dw9714p.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|dce8c9f3a67344ed355d6a393e6032eb764f1bdc
+odm/lib64/libvcm_dw9714p.so;MODULE_SUFFIX=_arctic_odm|dce8c9f3a67344ed355d6a393e6032eb764f1bdc
 
 # odm/lib64/libvcm_dw9714v.so
-odm/lib64/libvcm_dw9714v.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|4433e47d924a2a9c238861947f86004ac88ef635
+odm/lib64/libvcm_dw9714v.so;MODULE_SUFFIX=_arctic_odm|4433e47d924a2a9c238861947f86004ac88ef635
 
 # odm/lib64/libvcm_dw9718s.so
-odm/lib64/libvcm_dw9718s.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|d5c1a4eddf619379f5b78e208554969233291139
+odm/lib64/libvcm_dw9718s.so;MODULE_SUFFIX=_arctic_odm|d5c1a4eddf619379f5b78e208554969233291139
 
 # odm/lib64/libvcm_dw9768v.so
-odm/lib64/libvcm_dw9768v.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|8ffe705f968d4cc822f4d8dcc9ea4b48d82bc81b
+odm/lib64/libvcm_dw9768v.so;MODULE_SUFFIX=_arctic_odm|8ffe705f968d4cc822f4d8dcc9ea4b48d82bc81b
 
 # odm/lib64/libvcm_dw9781b.so
-odm/lib64/libvcm_dw9781b.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|5143b717d677ac427ac9948934c72477a28864eb
+odm/lib64/libvcm_dw9781b.so;MODULE_SUFFIX=_arctic_odm|5143b717d677ac427ac9948934c72477a28864eb
 
 # odm/lib64/libvcm_dw9800.so
-odm/lib64/libvcm_dw9800.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ccad9466b4294b6fc36a54713952434da329ca98
+odm/lib64/libvcm_dw9800.so;MODULE_SUFFIX=_arctic_odm|ccad9466b4294b6fc36a54713952434da329ca98
 
 # odm/lib64/libvcm_dw9825a.so
-odm/lib64/libvcm_dw9825a.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|f241fc74e2497574979a74621b006ea09b213966
+odm/lib64/libvcm_dw9825a.so;MODULE_SUFFIX=_arctic_odm|f241fc74e2497574979a74621b006ea09b213966
 
 # odm/lib64/libvcm_dw9827c.so
-odm/lib64/libvcm_dw9827c.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|92db9ca1a8430219ca3f179db8e4fdf534669290
+odm/lib64/libvcm_dw9827c.so;MODULE_SUFFIX=_arctic_odm|92db9ca1a8430219ca3f179db8e4fdf534669290
 
 # odm/lib64/libvcm_fp5510ee4.so
-odm/lib64/libvcm_fp5510ee4.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|36fbed2b15feca6cda529a19677d53814f810485
+odm/lib64/libvcm_fp5510ee4.so;MODULE_SUFFIX=_arctic_odm|36fbed2b15feca6cda529a19677d53814f810485
 
 # odm/lib64/libvcm_gt9764.so
-odm/lib64/libvcm_gt9764.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|641dbcc9bf4db55bc64898d103d46bdb654c13bd
+odm/lib64/libvcm_gt9764.so;MODULE_SUFFIX=_arctic_odm|641dbcc9bf4db55bc64898d103d46bdb654c13bd
 
 # odm/lib64/libvcm_gt9772.so
-odm/lib64/libvcm_gt9772.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ce0766884ecf55d3c0c4f4933f4f74e5c3a2f8c9
+odm/lib64/libvcm_gt9772.so;MODULE_SUFFIX=_arctic_odm|ce0766884ecf55d3c0c4f4933f4f74e5c3a2f8c9
 
 # odm/lib64/libvcm_lc898213.so
-odm/lib64/libvcm_lc898213.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|573e42e117173689f0446ed7bb8f1592502cc9cd
+odm/lib64/libvcm_lc898213.so;MODULE_SUFFIX=_arctic_odm|573e42e117173689f0446ed7bb8f1592502cc9cd
 
 # odm/lib64/libvcm_lc898219.so
-odm/lib64/libvcm_lc898219.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|39c91788ce05442538f61330ff439382792c736c
+odm/lib64/libvcm_lc898219.so;MODULE_SUFFIX=_arctic_odm|39c91788ce05442538f61330ff439382792c736c
 
 # odm/lib64/libvcm_lc898229.so
-odm/lib64/libvcm_lc898229.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|14fc63bf6f83084c8a81d40d70d77fb18620b89d
+odm/lib64/libvcm_lc898229.so;MODULE_SUFFIX=_arctic_odm|14fc63bf6f83084c8a81d40d70d77fb18620b89d
 
 # odm/lib64/libvcm_p25a_of_gc13a0_m_ii_gt9779.so
-odm/lib64/libvcm_p25a_of_gc13a0_m_ii_gt9779.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|520b28959dab2107995f6a79ff66153f0de447c3
+odm/lib64/libvcm_p25a_of_gc13a0_m_ii_gt9779.so;MODULE_SUFFIX=_arctic_odm|520b28959dab2107995f6a79ff66153f0de447c3
 
 # odm/lib64/libvcm_p25a_st_ov13b10_m_iii_gt9779.so
-odm/lib64/libvcm_p25a_st_ov13b10_m_iii_gt9779.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|5c454034b80c766a30aa4c73187e24318c7a2679
+odm/lib64/libvcm_p25a_st_ov13b10_m_iii_gt9779.so;MODULE_SUFFIX=_arctic_odm|5c454034b80c766a30aa4c73187e24318c7a2679
 
 # odm/lib64/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so
-odm/lib64/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ddb77735c08a4698223882a40800a41ea7ce9b06
+odm/lib64/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so;MODULE_SUFFIX=_arctic_odm|ddb77735c08a4698223882a40800a41ea7ce9b06
 
 # odm/lib64/libvcm_zc524.so
-odm/lib64/libvcm_zc524.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|2636abf767a5252e18ac7dbc45804594b7dd2ec6
+odm/lib64/libvcm_zc524.so;MODULE_SUFFIX=_arctic_odm|2636abf767a5252e18ac7dbc45804594b7dd2ec6
 
 # odm/lib64/vendor.xiaomi.hardware.misauth-V1-ndk.so
-odm/lib64/vendor.xiaomi.hardware.misauth-V1-ndk.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ece8cbc240a42a3aaee49e1836ad06884f8e5145
+odm/lib64/vendor.xiaomi.hardware.misauth-V1-ndk.so;MODULE_SUFFIX=_arctic_odm|ece8cbc240a42a3aaee49e1836ad06884f8e5145
 
 # odm/lib64/vendor.xiaomi.hardware.mrm-V1-ndk.so
-odm/lib64/vendor.xiaomi.hardware.mrm-V1-ndk.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|73a302d90b58243c29e6a54664c1f9ac1c3543a9
+odm/lib64/vendor.xiaomi.hardware.mrm-V1-ndk.so;MODULE_SUFFIX=_arctic_odm|73a302d90b58243c29e6a54664c1f9ac1c3543a9
 
 # odm/logo/logowatermark
 odm/logo/logowatermark/logo_1500x300.rgba|1e0a8644f9c393c7354880f2c9436a4ef7288395

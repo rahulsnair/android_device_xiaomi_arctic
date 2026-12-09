@@ -1,0 +1,46 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Compat libs for the stock A13 vendor blobs on the A16 vendor variants of the former VNDK libs
+// (PLAN.md D55). Most gaps are covered by hardware/lineage/compat; these are the rest.
+
+cc_library_shared {
+    name: "libshim_crypto",
+    srcs: ["libcrypto/stack.c"],
+    shared_libs: ["libcrypto"],
+    vendor: true,
+}
+
+// compat/copy-v33-libs.sh
+cc_prebuilt_library_shared {
+    name: "libstagefright_bufferqueue_helper-v33",
+    vendor: true,
+    strip: {
+        none: true,
+    },
+    compile_multilib: "32",
+    shared_libs: [
+        "android.hardware.graphics.bufferqueue@1.0",
+        "android.hardware.graphics.bufferqueue@2.0",
+        "android.hidl.token@1.0-utils",
+        "libbase",
+        "libc++",
+        "libcutils",
+        "libEGL",
+        "libhidlbase",
+        "libhidlmemory",
+        "liblog",
+        "libnativewindow",
+        "libstagefright_foundation",
+        "libui",
+        "libutils",
+        "libvndksupport",
+    ],
+    target: {
+        android_arm: {
+            srcs: ["v33/arm/libstagefright_bufferqueue_helper-v33.so"],
+        },
+    },
+}

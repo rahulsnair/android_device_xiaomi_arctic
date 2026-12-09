@@ -58,7 +58,6 @@ ro.vendor.arm.egl.configs.p010.hal_format=0x104
 ro.vendor.arm.egl.configs.p010.recordable=true
 ro.vendor.arm.egl.configs.q410.hal_format=0x10a
 ro.vendor.arm.egl.configs.q410.recordable=true
-ro.vndk.version=33
 ro.minui.pixel_format=RGBX_8888
 ro.board.api_level=33
 ro.apex.updatable=true

@@ -1,0 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow network_stack system_data_file:dir add_name;
+allow network_stack system_data_file:file { ioctl lock open };
+allow network_stack system_userdir_file:file { ioctl lock open };

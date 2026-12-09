@@ -1,0 +1,10 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow shell blackbox_file:dir { getattr open read remove_name rmdir search write };
+allow shell blackbox_file:file { getattr open read unlink write };
+allow shell mi_ic_data_file:dir getattr;
+allow shell vendor_fp_prop:file { getattr map open read };
+allow shell vendor_thermald_prop:file { getattr map open read };

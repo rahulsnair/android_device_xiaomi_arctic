@@ -1,0 +1,17 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type lightsensor, domain;
+type lightsensor_exec, exec_type, file_type, vendor_file_type;
+
+allow lightsensor fwk_sensor_hwservice:hwservice_manager find;
+allow lightsensor hal_enhanceaidl_default:binder call;
+allow lightsensor hal_enhanceaidl_service:service_manager find;
+allow lightsensor hwservicemanager:binder { call transfer };
+allow lightsensor hwservicemanager_prop:file { getattr map open read };
+allow lightsensor lightsensor_exec:file { entrypoint execute getattr map open read };
+allow lightsensor servicemanager:binder call;
+allow lightsensor sysfs:file { open read };
+allow lightsensor system_server:binder { call transfer };

@@ -1,0 +1,25 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow platform_app hal_fingerprint_default:binder { call transfer };
+allow platform_app hal_fingerprint_server:binder { call transfer };
+allow platform_app hal_fingerprint_server:fd use;
+allow platform_app hal_misys_default:binder { call transfer };
+allow platform_app hal_misys_hwservice:hwservice_manager find;
+allow platform_app hal_mlipay_default:binder { call transfer };
+allow platform_app hal_mlipay_default:fd use;
+allow platform_app hal_mlipay_service:service_manager find;
+allow platform_app hal_mrm_default:binder { call transfer };
+allow platform_app hal_mrm_default:fd use;
+allow platform_app hal_mrm_service:service_manager find;
+allow platform_app hal_mtdservice_default:binder { call transfer };
+allow platform_app hal_mtdservice_default:fd use;
+allow platform_app hal_mtdservice_service:service_manager find;
+allow platform_app silead_fp_service:service_manager find;
+allow platform_app vendor_displayfeature_prop:file { getattr map open read };
+allow platform_app vendor_fp_prop:file { getattr map open read };
+allow platform_app vendor_fpsensor_prop:file { getattr map open read };
+allow platform_app vendor_hal_displayfeature_xiaomi_default:binder call;
+allow platform_app vendor_hal_displayfeature_xiaomi_service:service_manager find;

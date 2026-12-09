@@ -1,0 +1,30 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hwservicemanager charge_logger:binder { call transfer };
+allow hwservicemanager charge_logger:dir search;
+allow hwservicemanager charge_logger:file { map open read };
+allow hwservicemanager charge_logger:process getattr;
+allow hwservicemanager hal_micharge_default:binder { call transfer };
+allow hwservicemanager hal_micharge_default:dir search;
+allow hwservicemanager hal_micharge_default:file { map open read };
+allow hwservicemanager hal_micharge_default:process getattr;
+allow hwservicemanager hal_miface_default:binder { call transfer };
+allow hwservicemanager hal_miface_default:dir search;
+allow hwservicemanager hal_miface_default:file { map open read };
+allow hwservicemanager hal_miface_default:process getattr;
+allow hwservicemanager hal_mimd_default:binder { call transfer };
+allow hwservicemanager hal_mimd_default:dir search;
+allow hwservicemanager hal_mimd_default:file { map open read };
+allow hwservicemanager hal_mimd_default:process getattr;
+allow hwservicemanager hal_misys_default:binder { call transfer };
+allow hwservicemanager hal_misys_default:dir search;
+allow hwservicemanager hal_misys_default:file { map open read };
+allow hwservicemanager hal_misys_default:process getattr;
+allow hwservicemanager lightsensor:binder { call transfer };
+allow hwservicemanager vendor_displayfeature:binder { call transfer };
+allow hwservicemanager vendor_displayfeature:dir search;
+allow hwservicemanager vendor_displayfeature:file { map open read };
+allow hwservicemanager vendor_displayfeature:process getattr;

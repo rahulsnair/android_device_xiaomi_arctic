@@ -1,0 +1,10 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+typeattribute hal_drm_default hal_graphics_composer_client;
+typeattribute hal_drm_default halclientdomain;
+
+allow hal_drm_default vndbinder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_drm_default vndservicemanager:binder { call transfer };

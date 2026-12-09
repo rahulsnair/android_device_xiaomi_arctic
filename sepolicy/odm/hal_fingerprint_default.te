@@ -1,0 +1,26 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_fingerprint_default device:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow hal_fingerprint_default hal_fingerprint_default:netlink_socket { bind create read write };
+allow hal_fingerprint_default init:unix_stream_socket connectto;
+allow hal_fingerprint_default madev_fp_device:chr_file { ioctl map open read write };
+allow hal_fingerprint_default property_socket:sock_file write;
+allow hal_fingerprint_default self:netlink_socket { bind create getattr getopt read setopt write };
+allow hal_fingerprint_default sysfs_fpc_clk:file { getattr open read write };
+allow hal_fingerprint_default system_app:binder { call transfer };
+allow hal_fingerprint_default system_app:fd use;
+allow hal_fingerprint_default uhid_device:chr_file { ioctl open read write };
+allow hal_fingerprint_default vendor_data_file:dir { add_name create getattr open read remove_name search write };
+allow hal_fingerprint_default vendor_data_file:file { create getattr open read rename unlink write };
+allow hal_fingerprint_default vendor_fingerprint_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
+allow hal_fingerprint_default vendor_fingerprint_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow hal_fingerprint_default vendor_fp_prop:file { getattr map open read };
+allow hal_fingerprint_default vendor_fp_prop:property_service set;
+allow hal_fingerprint_default vendor_fpsensor_prop:file { getattr map open read };
+allow hal_fingerprint_default vendor_fpsensor_prop:property_service set;
+allow hal_fingerprint_default vendor_sys_prop:file { getattr map open read };
+allow hal_fingerprint_default vendor_userdir_file:dir { create getattr open read search };
+allow hal_fingerprint_default vendor_userdir_file:file { getattr read write };

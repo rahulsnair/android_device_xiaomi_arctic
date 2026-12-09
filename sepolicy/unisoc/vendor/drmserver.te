@@ -1,0 +1,18 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow drmserver coredump_file:dir { add_name getattr open read remove_name search write };
+allow drmserver coredump_file:file { create getattr open read setattr unlink write };
+allow drmserver fuse:file open;
+allow drmserver media_rw_data_file:file write;
+allow drmserver media_userdir_file:file write;
+allow drmserver mmcblk_device:file { create open read write };
+allow drmserver prod_file:dir { add_name open read search write };
+allow drmserver prod_file:file { create getattr open read write };
+allow drmserver sdcardfs:file { getattr ioctl lock map open read watch watch_reads };
+allow drmserver security_service:service_manager find;
+allow drmserver storage_file:dir search;
+allow drmserver storage_file:lnk_file read;
+allow drmserver vfat:file { getattr ioctl lock map open read watch watch_reads };

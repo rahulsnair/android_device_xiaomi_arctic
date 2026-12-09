@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_usb_default sysfs_power:dir { read search };
+allow hal_usb_default sysfs_power:file { getattr open read write };

@@ -1,0 +1,6 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow atrace debugfs_tracing:file { append getattr ioctl lock map open read watch watch_reads write };

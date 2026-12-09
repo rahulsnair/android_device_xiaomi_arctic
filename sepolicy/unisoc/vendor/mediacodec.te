@@ -1,0 +1,19 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow mediacodec debugfs_binder:file { open read };
+allow mediacodec hal_trustyclientaidl_default:binder { call transfer };
+allow mediacodec hal_trustyclientaidl_default:fd use;
+allow mediacodec hal_trustyclientaidl_service:service_manager find;
+allow mediacodec init:unix_stream_socket connectto;
+allow mediacodec property_socket:sock_file write;
+allow mediacodec system_file:dir { open read };
+allow mediacodec vendor_audio_prop:file { getattr open read };
+allow mediacodec vendor_data_file:dir { add_name create getattr open remove_name search write };
+allow mediacodec vendor_data_file:file { create getattr open read write };
+allow mediacodec vendor_userdir_file:dir { create getattr open search };
+allow mediacodec vendor_userdir_file:file { getattr read write };
+allow mediacodec vendor_video_prop:file { getattr map open read };
+allow mediacodec vendor_video_prop:property_service set;

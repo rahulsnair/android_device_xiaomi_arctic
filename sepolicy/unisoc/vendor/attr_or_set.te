@@ -1,0 +1,13 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow { hal_face -coredomain } init:unix_stream_socket connectto;
+allow { hal_face -coredomain } map_device:chr_file { ioctl map open read write };
+allow { hal_face -coredomain } property_socket:sock_file write;
+allow { hal_face -coredomain } teetz_device:chr_file { ioctl open read write };
+allow { hal_face -coredomain } vendor_camera_prop:file { getattr map open read };
+allow { hal_face -coredomain } vendor_faceid_prop:file { getattr map open read };
+allow { hal_face -coredomain } vendor_faceid_prop:property_service set;
+allow { hal_graphics_allocator_client -isolated_app_all } hal_graphics_allocator_default_tmpfs:file { getattr map read write };

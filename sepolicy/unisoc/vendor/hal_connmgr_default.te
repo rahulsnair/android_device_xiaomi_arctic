@@ -1,0 +1,15 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_connmgr_default, domain;
+type hal_connmgr_default_exec, exec_type, file_type, vendor_file_type;
+
+allow hal_connmgr_default hal_connmgr_default_exec:file { entrypoint execute getattr map open read };
+allow hal_connmgr_default hal_connmgr_hwservice:hwservice_manager { add find };
+allow hal_connmgr_default hidl_base_hwservice:hwservice_manager add;
+allow hal_connmgr_default hwservicemanager:binder { call transfer };
+allow hal_connmgr_default hwservicemanager_prop:file { getattr map open read };
+allow hal_connmgr_default system_app:binder transfer;
+allow hal_connmgr_default wcnd:unix_stream_socket { connectto getattr read sendto write };

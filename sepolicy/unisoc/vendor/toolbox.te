@@ -1,0 +1,12 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow toolbox coredump_file:dir { getattr open read relabelfrom relabelto search };
+allow toolbox coredump_file:file { getattr open read };
+allow toolbox prod_file:dir { getattr relabelfrom relabelto };
+allow toolbox self:capability fowner;
+allow toolbox system_data_file:dir relabelfrom;
+allow toolbox system_userdir_file:dir relabelfrom;
+allow toolbox zram_block_device:blk_file { getattr ioctl open read write };

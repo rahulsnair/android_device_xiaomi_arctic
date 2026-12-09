@@ -1,0 +1,29 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_tui_hwservice, hwservice_manager_type, protected_hwservice;
+type hal_ifaa_hwservice, hwservice_manager_type;
+type hal_soter_hwservice, hwservice_manager_type;
+type hal_extRadio_hwservice, hwservice_manager_type;
+type hal_hostapd_hwservice, hwservice_manager_type;
+type hal_extthermal_hwservice, hwservice_manager_type;
+type hal_extGnss_hwservice, hwservice_manager_type;
+type hal_log_hwservice, hwservice_manager_type;
+type hal_aprd_hwservice, hwservice_manager_type;
+type hal_extbroadcastradio_hwservice, hwservice_manager_type;
+type hal_network_hwservice, hwservice_manager_type;
+type hal_default_vdsp_hwservice, hwservice_manager_type;
+type hal_default_hdcp_hwservice, hwservice_manager_type;
+type hal_default_algo_hwservice, hwservice_manager_type;
+type hal_trustyclient_hwservice, hwservice_manager_type;
+type hal_connmgr_hwservice, hwservice_manager_type;
+type hal_wcn_hwservice, hwservice_manager_type;
+type hal_production_hwservice, hwservice_manager_type;
+type hal_extGnss_service, hwservice_manager_type, service_manager_type, vendor_service;
+type tmsnfc_hwservice, hwservice_manager_type;
+type nxpnfc_hwservice, hwservice_manager_type;
+type hal_trusted_se_hwservice, hwservice_manager_type;
+type hal_wired_se_hwservice, hwservice_manager_type;
+type hal_cld_hwservice, hwservice_manager_type;

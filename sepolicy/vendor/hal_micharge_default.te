@@ -1,0 +1,25 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_micharge_default, domain, hal_micharge, hal_micharge_server, halserverdomain;
+type hal_micharge_default_exec, exec_type, file_type, vendor_file_type;
+
+allow hal_micharge_default hal_micharge_default_exec:file { entrypoint execute getattr map open read };
+allow hal_micharge_default hwservicemanager:binder { call transfer };
+allow hal_micharge_default sysfs:dir { getattr open read search };
+allow hal_micharge_default sysfs:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_micharge_default sysfs_battery_supply:dir { getattr ioctl lock open read search watch watch_reads };
+allow hal_micharge_default sysfs_battery_supply:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_micharge_default sysfs_battery_supply:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_micharge_default sysfs_batteryinfo:dir { getattr ioctl lock open read search watch watch_reads };
+allow hal_micharge_default sysfs_batteryinfo:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_micharge_default sysfs_batteryinfo:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_micharge_default sysfs_power:dir { getattr ioctl lock open read search watch watch_reads };
+allow hal_micharge_default sysfs_power:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_micharge_default sysfs_power:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_micharge_default sysfs_usb_supply:dir { getattr ioctl lock open read search watch watch_reads };
+allow hal_micharge_default sysfs_usb_supply:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_micharge_default sysfs_usb_supply:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_micharge_default system_server:binder call;

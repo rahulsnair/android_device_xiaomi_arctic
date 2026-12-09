@@ -1,0 +1,11 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow vendor_hal_displayfeature_xiaomi graphics_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow vendor_hal_displayfeature_xiaomi graphics_device:dir { getattr ioctl lock open read search watch watch_reads };
+allow vendor_hal_displayfeature_xiaomi hal_graphics_composer:binder { call transfer };
+allow vendor_hal_displayfeature_xiaomi hal_graphics_composer:fd use;
+allow vendor_hal_displayfeature_xiaomi vndbinder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow vendor_hal_displayfeature_xiaomi vndservicemanager:binder { call transfer };

@@ -1,0 +1,12 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow installd asec_apk_file:dir { getattr open read search };
+allow installd asec_public_file:dir { getattr open read };
+allow installd asec_public_file:file getattr;
+allow installd sysfs_devices_block:dir search;
+allow installd sysfs_devices_block:file { getattr open read };
+allow installd sysfs_memory:dir search;
+allow installd sysfs_memory:file { getattr open read };

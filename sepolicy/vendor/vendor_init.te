@@ -1,0 +1,27 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow vendor_init proc_touchpad:file { getattr open read setattr write };
+allow vendor_init vendor_displayfeature_prop:file { getattr map open read };
+allow vendor_init vendor_displayfeature_prop:property_service set;
+allow vendor_init vendor_fp_prop:file { getattr map open read };
+allow vendor_init vendor_fp_prop:property_service set;
+allow vendor_init vendor_fps_prop:file { getattr map open read };
+allow vendor_init vendor_fps_prop:property_service set;
+allow vendor_init vendor_mi_ic_prop:property_service set;
+allow vendor_init vendor_mi_ric_prop:property_service set;
+allow vendor_init vendor_mischeck_prop:file { getattr map open read };
+allow vendor_init vendor_mischeck_prop:property_service set;
+allow vendor_init vendor_nfc_mi_prop:file { getattr map open read };
+allow vendor_init vendor_nfc_mi_prop:property_service set;
+allow vendor_init vendor_systemdebuggerd_prop:file { getattr map open read };
+allow vendor_init vendor_systemdebuggerd_prop:property_service set;
+allow vendor_init vendor_thermald_prop:file { getattr map open read };
+allow vendor_init vendor_thermald_prop:property_service set;
+
+# A16 (not granted by stock):
+# vendor init.md.rc triggers on persist.audio.headset.plug.status (touch panel earphone mode);
+# A16 init rejects the trigger ("unexported property") unless vendor_init can read audio_prop.
+get_prop(vendor_init, audio_prop)

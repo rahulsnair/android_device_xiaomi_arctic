@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_dumpstate_impl thermal_data_file:dir { getattr search };
+allow hal_dumpstate_impl thermal_data_file:file { getattr open read setattr };

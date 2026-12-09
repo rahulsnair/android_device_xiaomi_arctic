@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow dumpstate blackbox_file:dir { add_name create getattr open read remove_name rmdir search setattr write };
+allow dumpstate blackbox_file:file { append create getattr open read rename setattr unlink write };

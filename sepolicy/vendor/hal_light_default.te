@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_light_default vendor_displayfeature_device:chr_file { ioctl open read write };
+allow hal_light_default vendor_displayfeature_prop:file { getattr map open read };
+allow hal_light_default vendor_sysfs_displayfeature:dir { getattr ioctl lock open read search watch watch_reads };
+allow hal_light_default vendor_sysfs_displayfeature:file { append getattr ioctl lock map open read watch watch_reads write };

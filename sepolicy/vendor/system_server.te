@@ -1,0 +1,25 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow system_server blackbox_file:dir { add_name create getattr ioctl open read remove_name rmdir search setattr write };
+allow system_server blackbox_file:file { append create getattr open read rename setattr unlink write };
+allow system_server hal_fingerprint_service:service_manager find;
+allow system_server hal_fingerprintmmiaidl_default:binder transfer;
+allow system_server hal_micharge_default:binder { call transfer };
+allow system_server hal_micharge_hwservice:hwservice_manager find;
+allow system_server hal_misys_default:binder call;
+allow system_server hal_misys_hwservice:hwservice_manager find;
+allow system_server hal_miweaver_default:binder { call transfer };
+allow system_server hal_miweaver_default:fd use;
+allow system_server hal_miweaver_default:process signal;
+allow system_server lightsensor:binder { call transfer };
+allow system_server sys_thermal_wifi_limit:file { getattr open read watch watch_reads };
+allow system_server vendor_displayfeature:binder { call transfer };
+allow system_server vendor_displayfeature:fd use;
+allow system_server vendor_displayfeature_prop:file { getattr map open read };
+allow system_server vendor_fp_prop:file { getattr map open read };
+allow system_server vendor_fpsensor_prop:file { getattr map open read };
+allow system_server vendor_hal_citsensorservice_xiaomi_default:binder { call transfer };
+allow system_server vendor_thermald_prop:file { getattr map open read };

@@ -1,0 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_mtdservice_client hal_mtdservice_server:binder { call transfer };
+allow hal_mtdservice_client hal_mtdservice_server:fd use;
+allow hal_mtdservice_client hal_mtdservice_service:service_manager find;

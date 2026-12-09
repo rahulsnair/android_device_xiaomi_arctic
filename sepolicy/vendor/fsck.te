@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# A16 (not granted by stock):
+# fstab `check` on the Xiaomi blackbox (f2fs) and rescue (ext4) partitions: stock never granted
+# fsck these labels (fsck failed, the mount went on).
+allow fsck { blackbox_block_device rescue_block_device }:blk_file rw_file_perms;

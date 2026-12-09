@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow priv_app vendor_hal_displayfeature_xiaomi_default:binder call;
+allow priv_app vendor_hal_displayfeature_xiaomi_service:service_manager find;

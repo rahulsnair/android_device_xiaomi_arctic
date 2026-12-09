@@ -1,0 +1,20 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow mediaserver auto_test_file:file { getattr read write };
+allow mediaserver bootanim:binder { call transfer };
+allow mediaserver bootanim:fd use;
+allow mediaserver coredump_file:dir { add_name getattr open read remove_name search write };
+allow mediaserver coredump_file:file { create getattr open read setattr unlink write };
+allow mediaserver debugfs_binder:file { open read };
+allow mediaserver display_service:service_manager find;
+allow mediaserver hal_default_hdcp_hwservice:hwservice_manager find;
+allow mediaserver hal_hdcp_default:binder { call transfer };
+allow mediaserver media_prop:file { getattr map open read };
+allow mediaserver security_service:service_manager find;
+allow mediaserver ssense_service:service_manager find;
+allow mediaserver system_app_data_file:file { getattr read write };
+allow mediaserver vendor_audio_prop:file read;
+allow mediaserver vendor_codec_prop:file { getattr map open read };

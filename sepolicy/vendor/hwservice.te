@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type android_fp_hwservice, hwservice_manager_type;
+type hal_mimd_hwservice, hwservice_manager_type;
+type hal_micharge_hwservice, hwservice_manager_type;
+type hal_misys_hwservice, hwservice_manager_type;

@@ -1,0 +1,37 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow kernel battery_file:dir { add_name create getattr open read search write };
+allow kernel battery_file:file { create getattr open read setattr write };
+allow kernel block_device:blk_file { read write };
+allow kernel block_device:dir search;
+allow kernel cali_save_file:dir { add_name create getattr open read search write };
+allow kernel cali_save_file:file { create getattr open read setattr write };
+allow kernel device:chr_file { create getattr setattr unlink };
+allow kernel device:dir { add_name create remove_name rmdir write };
+allow kernel insmod-sh:key search;
+allow kernel kernel:capability net_admin;
+allow kernel kernel:key search;
+allow kernel mmcblk_device:blk_file { open read relabelto write };
+allow kernel prod_file:dir { add_name search write };
+allow kernel prod_file:file { create getattr open read write };
+allow kernel self:capability mknod;
+allow kernel self:system module_request;
+allow kernel sensorhub_data_file:dir { getattr open read search };
+allow kernel sensorhub_data_file:file { getattr open read };
+allow kernel super_block_device:lnk_file relabelto;
+allow kernel sysfs_wake_lock:file { getattr open read };
+allow kernel system_data_file:file read;
+allow kernel system_userdir_file:file read;
+allow kernel tmpfs:dir { add_name create open read search write };
+allow kernel tmpfs:file { create open read write };
+allow kernel ufs_device:blk_file { open read relabelto };
+allow kernel unlabeled:file { open read write };
+allow kernel userdata_block_device:blk_file { open read write };
+allow kernel vendor_file:dir { open read };
+allow kernel vendor_file:file { getattr open read };
+allow kernel vendor_init:fd use;
+allow kernel vold_data_file:file write;
+allow kernel vold_device:blk_file { read write };

@@ -1,0 +1,20 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_wifi_supplicant_default exported_default_prop:file { getattr open read };
+allow hal_wifi_supplicant_default exported_overlay_prop:file { getattr open read };
+allow hal_wifi_supplicant_default exported_system_prop:file { getattr open read };
+allow hal_wifi_supplicant_default init:unix_stream_socket connectto;
+allow hal_wifi_supplicant_default locale_prop:file { getattr open read };
+allow hal_wifi_supplicant_default property_socket:sock_file write;
+allow hal_wifi_supplicant_default timezone_prop:file { getattr open read };
+allow hal_wifi_supplicant_default vendor_data_file:dir { add_name create getattr open read search write };
+allow hal_wifi_supplicant_default vendor_data_file:file { create getattr open read write };
+allow hal_wifi_supplicant_default vendor_default_prop:file { getattr open read };
+allow hal_wifi_supplicant_default vendor_userdir_file:dir { create getattr open read search };
+allow hal_wifi_supplicant_default vendor_userdir_file:file { getattr read write };
+allow hal_wifi_supplicant_default vendor_wifi_prop:file { getattr map open read };
+allow hal_wifi_supplicant_default vendor_wifi_prop:property_service set;
+allow hal_wifi_supplicant_default wifi_hal_prop:file { getattr map open read };

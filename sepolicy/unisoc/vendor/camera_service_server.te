@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow camera_service_server hal_face_default:binder { call transfer };
+allow camera_service_server hal_face_default:fd use;
+allow camera_service_server hal_sensors_default:binder { call transfer };
+allow camera_service_server hal_sensors_default:fd use;

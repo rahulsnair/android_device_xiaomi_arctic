@@ -1,0 +1,27 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow vndservicemanager hal_armnn-gpu_default:dir search;
+allow vndservicemanager hal_armnn-gpu_default:file { open read };
+allow vndservicemanager hal_armnn-gpu_default:process getattr;
+allow vndservicemanager hal_camera_default:dir search;
+allow vndservicemanager hal_camera_default:file { map open read };
+allow vndservicemanager hal_camera_default:process getattr;
+allow vndservicemanager hal_cas_default:dir search;
+allow vndservicemanager hal_cas_default:file { map open read };
+allow vndservicemanager hal_cas_default:process getattr;
+allow vndservicemanager hal_codec2_unisoc:dir search;
+allow vndservicemanager hal_codec2_unisoc:file { map open read };
+allow vndservicemanager hal_codec2_unisoc:process getattr;
+allow vndservicemanager hal_drm_default:dir search;
+allow vndservicemanager hal_drm_default:file { map open read };
+allow vndservicemanager hal_drm_default:process getattr;
+allow vndservicemanager hal_drm_widevine:dir search;
+allow vndservicemanager hal_drm_widevine:file { map open read };
+allow vndservicemanager hal_drm_widevine:process getattr;
+allow vndservicemanager mediacodec:dir search;
+allow vndservicemanager mediacodec:file { map open read };
+allow vndservicemanager mediacodec:process getattr;
+allow vndservicemanager runtime_event_log_tags_file:file map;

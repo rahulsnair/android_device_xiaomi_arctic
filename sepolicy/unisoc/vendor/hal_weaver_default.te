@@ -1,0 +1,15 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+typeattribute hal_weaver_default hal_secure_element;
+typeattribute hal_weaver_default hal_secure_element_client;
+typeattribute hal_weaver_default hal_secure_element_server;
+typeattribute hal_weaver_default halclientdomain;
+
+allow hal_weaver_default boot_status_prop:file { getattr map open read };
+allow hal_weaver_default hal_secure_element_default:binder call;
+allow hal_weaver_default secure_element:binder { call transfer };
+allow hal_weaver_default secure_element_service:service_manager find;
+allow hal_weaver_default self:capability2 wake_alarm;

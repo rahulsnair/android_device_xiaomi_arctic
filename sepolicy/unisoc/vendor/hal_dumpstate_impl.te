@@ -1,0 +1,16 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_dumpstate_impl, domain, hal_dumpstate, hal_dumpstate_server, halserverdomain;
+type hal_dumpstate_impl_exec, exec_type, file_type, vendor_file_type;
+
+allow hal_dumpstate_impl device:dir search;
+allow hal_dumpstate_impl dumpstate:fifo_file write;
+allow hal_dumpstate_impl hal_dumpstate_impl_exec:file { entrypoint execute getattr map open read };
+allow hal_dumpstate_impl minidump_data_file:dir { getattr search };
+allow hal_dumpstate_impl minidump_data_file:file { getattr open read setattr };
+allow hal_dumpstate_impl shell_data_file:file getattr;
+allow hal_dumpstate_impl vfat:dir { getattr search };
+allow hal_dumpstate_impl vfat:file { getattr open read setattr };

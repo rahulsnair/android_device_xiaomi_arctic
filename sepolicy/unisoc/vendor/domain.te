@@ -1,0 +1,10 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow domain debugfs_binder:dir search;
+allow domain qemu_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow domain qemu_prop:file { getattr map open read };
+allow domain sprd_core_property_type:file { getattr map open read };
+allow domain vendor_arm_prop:file { getattr map open read };

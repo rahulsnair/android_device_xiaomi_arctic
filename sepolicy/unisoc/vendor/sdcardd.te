@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow sdcardd storage_file:dir mounton;
+allow sdcardd system_data_file:dir { add_name open read remove_name write };
+allow sdcardd system_userdir_file:dir { open read };
+allow sdcardd tmpfs:dir mounton;

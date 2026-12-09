@@ -1,0 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow mediametrics media_prop:file { getattr map open read };
+allow mediametrics security_service:service_manager find;
+allow mediametrics vendor_audio_prop:file read;

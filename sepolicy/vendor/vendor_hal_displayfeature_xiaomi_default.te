@@ -1,0 +1,24 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type vendor_hal_displayfeature_xiaomi_default, domain, hal_allocator_client, halclientdomain, halserverdomain, vendor_hal_displayfeature_xiaomi, vendor_hal_displayfeature_xiaomi_server;
+type vendor_hal_displayfeature_xiaomi_default_exec, exec_type, file_type, vendor_file_type;
+
+allow vendor_hal_displayfeature_xiaomi_default boot_status_prop:file read;
+allow vendor_hal_displayfeature_xiaomi_default fwk_sensor_hwservice:hwservice_manager find;
+allow vendor_hal_displayfeature_xiaomi_default hal_enhanceaidl_default:binder call;
+allow vendor_hal_displayfeature_xiaomi_default hal_enhanceaidl_service:service_manager find;
+allow vendor_hal_displayfeature_xiaomi_default init:unix_stream_socket connectto;
+allow vendor_hal_displayfeature_xiaomi_default mnt_vendor_file:dir { getattr open read search };
+allow vendor_hal_displayfeature_xiaomi_default property_socket:sock_file write;
+allow vendor_hal_displayfeature_xiaomi_default sensors_device:chr_file { getattr ioctl lock map open read watch watch_reads };
+allow vendor_hal_displayfeature_xiaomi_default servicemanager:binder { call transfer };
+allow vendor_hal_displayfeature_xiaomi_default system_server:binder call;
+allow vendor_hal_displayfeature_xiaomi_default vendor_displayfeature_device:chr_file { ioctl open read write };
+allow vendor_hal_displayfeature_xiaomi_default vendor_displayfeature_prop:file { getattr map open read };
+allow vendor_hal_displayfeature_xiaomi_default vendor_displayfeature_prop:property_service set;
+allow vendor_hal_displayfeature_xiaomi_default vendor_hal_displayfeature_xiaomi_default_exec:file { entrypoint execute getattr map open read };
+allow vendor_hal_displayfeature_xiaomi_default vendor_sysfs_displayfeature:dir { getattr ioctl lock open read search watch watch_reads };
+allow vendor_hal_displayfeature_xiaomi_default vendor_sysfs_displayfeature:file { append getattr ioctl lock map open read watch watch_reads write };

@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_misys_client hal_misys_server:binder { call transfer };
+allow hal_misys_client hal_misys_server:fd use;

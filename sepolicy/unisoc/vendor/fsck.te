@@ -1,0 +1,20 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow fsck block_device:blk_file getattr;
+allow fsck device:dir write;
+allow fsck kmsg_device:chr_file { open write };
+allow fsck mmcblk_device:blk_file { getattr ioctl open read write };
+allow fsck mmcblk_device:chr_file { read write };
+allow fsck sysfs_power:dir search;
+allow fsck ufs_device:blk_file { getattr ioctl open read write };
+allow fsck userdata_block_device:blk_file { getattr ioctl open read write };
+
+# A16 (not granted by stock):
+# fsck stats the partition's sysfs node, and fsck.f2fs reads the disk queue limits
+# (sysfs_devices_block relabel).
+allow fsck sysfs:file getattr;
+allow fsck sysfs_devices_block:dir search;
+allow fsck sysfs_devices_block:file r_file_perms;

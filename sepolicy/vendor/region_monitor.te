@@ -1,0 +1,16 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type region_monitor, domain;
+type region_monitor_exec, exec_type, file_type, vendor_file_type;
+
+allow region_monitor init:unix_stream_socket connectto;
+allow region_monitor kmsg_device:chr_file { getattr open read write };
+allow region_monitor property_socket:sock_file write;
+allow region_monitor region_monitor_exec:file { entrypoint execute getattr map open read };
+allow region_monitor vendor_camera_prop:file { getattr map open read };
+allow region_monitor vendor_camera_prop:property_service set;
+allow region_monitor vendor_shell_exec:file { execute execute_no_trans open read };
+allow region_monitor vendor_toolbox_exec:file { execute execute_no_trans open read };

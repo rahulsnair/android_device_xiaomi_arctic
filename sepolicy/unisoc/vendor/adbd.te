@@ -1,0 +1,23 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow adbd coredump_file:dir { getattr open read search };
+allow adbd coredump_file:file { getattr open read };
+allow adbd ctl_mdnsd_prop:file { getattr map };
+allow adbd ctl_mdnsd_prop:property_service set;
+allow adbd init:unix_stream_socket connectto;
+allow adbd oemfs:dir search;
+allow adbd property_socket:sock_file write;
+allow adbd slogmodem_vendor_data:file { getattr read };
+allow adbd system_data_file:dir { open read };
+allow adbd system_data_file:file open;
+allow adbd system_userdir_file:dir { open read };
+allow adbd system_userdir_file:file open;
+allow adbd tmpfs:dir read;
+allow adbd uniview_file:dir { getattr open read search };
+allow adbd uniview_file:file { getattr open read };
+allow adbd vendor_file:dir read;
+allow adbd ylog_file:dir { getattr open read search };
+allow adbd ylog_file:file { getattr open read };

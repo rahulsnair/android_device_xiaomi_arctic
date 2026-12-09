@@ -1,0 +1,13 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_thermal_ext, domain, hal_thermal, hal_thermal_server, halserverdomain;
+type hal_thermal_ext_exec, exec_type, file_type, vendor_file_type;
+
+allow hal_thermal_ext hal_extthermal_hwservice:hwservice_manager { add find };
+allow hal_thermal_ext hal_thermal_ext_exec:file { entrypoint execute getattr map open read };
+allow hal_thermal_ext proc_stat:file { getattr open read };
+allow hal_thermal_ext sysfs:dir { open read };
+allow hal_thermal_ext sysfs:file { getattr open read };

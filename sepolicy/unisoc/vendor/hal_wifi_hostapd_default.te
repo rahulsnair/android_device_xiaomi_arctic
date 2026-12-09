@@ -1,0 +1,12 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_wifi_hostapd_default hal_hostapd_hwservice:hwservice_manager add;
+allow hal_wifi_hostapd_default mnt_vendor_file:dir search;
+allow hal_wifi_hostapd_default prod_file:dir search;
+allow hal_wifi_hostapd_default vendor_data_file:dir search;
+allow hal_wifi_hostapd_default vendor_data_file:file { open read write };
+allow hal_wifi_hostapd_default vendor_userdir_file:dir search;
+allow hal_wifi_hostapd_default vendor_userdir_file:file { read write };

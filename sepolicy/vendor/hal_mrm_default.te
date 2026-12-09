@@ -1,0 +1,35 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_mrm_default, domain, hal_mrm, hal_mrm_server, halserverdomain;
+type hal_mrm_default_exec, exec_type, file_type, vendor_file_type;
+
+allow hal_mrm_default boot_status_prop:file read;
+allow hal_mrm_default ctl_start_prop:property_service set;
+allow hal_mrm_default ctl_stop_prop:property_service set;
+allow hal_mrm_default hal_mrm_default_exec:file { entrypoint execute getattr map open read };
+allow hal_mrm_default hal_trustyclientaidl_default:binder { call transfer };
+allow hal_mrm_default hal_trustyclientaidl_default:fd use;
+allow hal_mrm_default hal_trustyclientaidl_service:service_manager find;
+allow hal_mrm_default init:unix_stream_socket connectto;
+allow hal_mrm_default ion_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_mrm_default mnt_vendor_file:dir { add_name create getattr ioctl lock open read relabelfrom remove_name rename reparent rmdir search setattr watch watch_reads write };
+allow hal_mrm_default persist_data_file:dir { add_name create getattr ioctl lock open read relabelto remove_name rename reparent rmdir search setattr watch watch_reads write };
+allow hal_mrm_default persist_data_file:file { append create getattr ioctl lock map open read relabelto rename setattr unlink watch watch_reads write };
+allow hal_mrm_default platform_app:binder transfer;
+allow hal_mrm_default prod_file:dir search;
+allow hal_mrm_default property_socket:sock_file write;
+allow hal_mrm_default rootfs:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_mrm_default selinuxfs:file { open read };
+allow hal_mrm_default servicemanager:binder { call transfer };
+allow hal_mrm_default system_boot_reason_prop:file { getattr map open read };
+allow hal_mrm_default ta_data_file:dir { add_name getattr ioctl lock open read remove_name search watch watch_reads write };
+allow hal_mrm_default ta_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow hal_mrm_default tee:unix_stream_socket connectto;
+allow hal_mrm_default tee_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_mrm_default teetz_device:chr_file { ioctl open read write };
+allow hal_mrm_default vendor_initprop_prop:file { getattr map open read };
+allow hal_mrm_default vendor_payment_security_prop:file { getattr map open read };
+allow hal_mrm_default vendor_payment_security_prop:property_service set;

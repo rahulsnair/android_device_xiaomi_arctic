@@ -418,12 +418,10 @@ BOARD_AVB_DTBO_ROLLBACK_INDEX_LOCATION := 6
 VENDOR_SECURITY_PATCH := 2026-03-05
 BOOT_SECURITY_PATCH := 2026-03-05
 
-# SELinux vendor + odm policy: generated from the stock vendor/odm_sepolicy.cil (platform 33.0 references translated with the 33.0 compat mapping;
-# BOARD_SEPOLICY_VERS is fixed to the platform version in A16). rules/ = one file per source domain.
-BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor $(DEVICE_PATH)/sepolicy/vendor/rules
-BOARD_ODM_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/odm $(DEVICE_PATH)/sepolicy/odm/rules
-# Hand-written fixes on top of the generated policy (A16 denials, see sepolicy/vendor-fixes/README.txt).
-BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor-fixes
+# SELinux vendor + odm policy (sepolicy/README.md): unisoc/vendor = Unisoc-generic part (kept free of
+# arctic types so it can become a shared repo, PLAN D50), vendor = arctic (Xiaomi/Longcheer) part.
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/vendor $(DEVICE_PATH)/sepolicy/vendor
+BOARD_ODM_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/odm
 
 # SELinux system_ext policy.
 # Unisoc/Xiaomi system_ext public types the stock vendor policy expects (generated, see

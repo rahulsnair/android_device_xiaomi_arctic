@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow app_zygote proc_uptime:sock_file write;
+allow app_zygote tombstoned_crash_socket:sock_file write;
+allow app_zygote zygote_exec:file read;
+allow app_zygote zygote_tmpfs:file getattr;

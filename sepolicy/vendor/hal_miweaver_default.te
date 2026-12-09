@@ -1,0 +1,21 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_miweaver_default, domain, hal_miweaver, hal_miweaver_server, hal_weaver, hal_weaver_server, halserverdomain;
+type hal_miweaver_default_exec, exec_type, file_type, vendor_file_type;
+
+allow hal_miweaver_default boot_status_prop:file { getattr map open read };
+allow hal_miweaver_default hal_miweaver_default_exec:file { entrypoint execute getattr map open read };
+allow hal_miweaver_default hal_trustyclientaidl_default:binder { call transfer };
+allow hal_miweaver_default hal_trustyclientaidl_default:fd use;
+allow hal_miweaver_default hal_trustyclientaidl_service:service_manager find;
+allow hal_miweaver_default hal_weaver_service:service_manager { add find };
+allow hal_miweaver_default self:capability2 wake_alarm;
+allow hal_miweaver_default servicemanager:binder { call transfer };
+allow hal_miweaver_default system_app:binder { call transfer };
+allow hal_miweaver_default system_app:fd use;
+allow hal_miweaver_default system_server:binder { call transfer };
+allow hal_miweaver_default system_server:fd use;
+allow hal_miweaver_default tee_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };

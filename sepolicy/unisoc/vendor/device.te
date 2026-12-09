@@ -1,0 +1,49 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type imgnna_device, dev_type;
+type logo_block_device, dev_type;
+type ufs_device, dev_type;
+type sprd_img_device, dev_type, mlstrustedobject;
+type wcn_device, dev_type;
+type slog_device, dev_type;
+type spipe_device, dev_type;
+type sipc_debug_device, dev_type;
+type sprd_time_sync_device, dev_type;
+type loader_device, dev_type;
+type mmcblk_device, dev_type;
+type efuse_device, dev_type;
+type ap_efuse_device, dev_type;
+type mpu_device, dev_type;
+type bm_device, dev_type;
+type refnotify_device, dev_type;
+type sipc_device, dev_type;
+type fm_device, dev_type, mlstrustedobject;
+type etb_device, dev_type;
+type volte_vtsp_device, dev_type;
+type zram_block_device, dev_type;
+type autotest_device, dev_type;
+type autotest0_device, dev_type;
+type log_device, dev_type, mlstrustedobject;
+type power_device, dev_type;
+type systemheap_device, dev_type, mlstrustedobject;
+type userlog_device, dev_type;
+type map_device, dev_type;
+type sdcard_device, dev_type;
+type ylogbuffer_device, dev_type;
+type dev_vdsp, dev_type;
+type xtensa_device, dev_type;
+type armnn-gpu_device, dev_type;
+type ubootlog_block_device, bdev_type, dev_type;
+type qemu_device, dev_type, mlstrustedobject;
+type teetz_device, dev_type;
+type device_emmc_powp, dev_type;
+type oops_block_device, dev_type;
+type cust_block_device, dev_type;
+type expdb_block_device, dev_type;
+type vendor_displaylog_device, dev_type;
+type ir_spi_device, dev_type;
+type gsort_block_device, dev_type;
+type widevine_drv_device, dev_type;

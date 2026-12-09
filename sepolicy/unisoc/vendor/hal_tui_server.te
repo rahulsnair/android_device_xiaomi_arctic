@@ -1,0 +1,12 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_tui_server hal_tui_client:binder { call transfer };
+allow hal_tui_server hal_tui_client:fd use;
+allow hal_tui_server hal_tui_hwservice:hwservice_manager { add find };
+allow hal_tui_server hal_tui_service:service_manager { add find };
+allow hal_tui_server hidl_base_hwservice:hwservice_manager add;
+allow hal_tui_server servicemanager:binder { call transfer };
+allow hal_tui_server servicemanager:fd use;

@@ -1,0 +1,43 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_mtdservice_default, domain, hal_keymaster_client, hal_keymint_client, hal_mtdservice, hal_mtdservice_server, hal_secure_element_client, halclientdomain, halserverdomain;
+type hal_mtdservice_default_exec, exec_type, file_type, vendor_file_type;
+
+allow hal_mtdservice_default ctl_start_prop:property_service set;
+allow hal_mtdservice_default ctl_stop_prop:property_service set;
+allow hal_mtdservice_default dmabuf_system_heap_device:chr_file { ioctl open read };
+allow hal_mtdservice_default hal_mlipay_default:binder { call transfer };
+allow hal_mtdservice_default hal_mlipay_default:fd use;
+allow hal_mtdservice_default hal_mlipay_service:service_manager find;
+allow hal_mtdservice_default hal_mtdservice_default_exec:file { entrypoint execute getattr map open read };
+allow hal_mtdservice_default init:unix_stream_socket connectto;
+allow hal_mtdservice_default ion_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_mtdservice_default mediadrm_vendor_data_file:dir { append create getattr ioctl lock map open read relabelto rename setattr unlink watch watch_reads write };
+allow hal_mtdservice_default mediadrm_vendor_data_file:file { append create getattr ioctl lock map open read relabelto rename setattr unlink watch watch_reads write };
+allow hal_mtdservice_default mnt_vendor_file:dir { add_name create getattr ioctl lock open read relabelfrom remove_name rename reparent rmdir search setattr watch watch_reads write };
+allow hal_mtdservice_default mnt_vendor_file:file { append create getattr ioctl lock map open read relabelto rename setattr unlink watch watch_reads write };
+allow hal_mtdservice_default persist_data_file:dir { getattr ioctl lock open read search watch watch_reads };
+allow hal_mtdservice_default persist_data_file:file { append create getattr ioctl lock map open read relabelto rename setattr unlink watch watch_reads write };
+allow hal_mtdservice_default platform_app:binder transfer;
+allow hal_mtdservice_default prod_file:dir search;
+allow hal_mtdservice_default property_socket:sock_file write;
+allow hal_mtdservice_default servicemanager:binder { call transfer };
+allow hal_mtdservice_default ta_data_file:dir { add_name getattr ioctl lock open read remove_name search watch watch_reads write };
+allow hal_mtdservice_default ta_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow hal_mtdservice_default tee:unix_stream_socket connectto;
+allow hal_mtdservice_default tee_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_mtdservice_default teetz_device:chr_file { ioctl open read write };
+allow hal_mtdservice_default vendor_chipid_prop:file { getattr map open read };
+allow hal_mtdservice_default vendor_cpuid_prop:file { getattr map open read };
+allow hal_mtdservice_default vendor_deviceid_prop:file { getattr map open read };
+allow hal_mtdservice_default vendor_initprop_prop:file { getattr map open read };
+allow hal_mtdservice_default vendor_payment_security_prop:file { getattr map open read };
+allow hal_mtdservice_default vendor_payment_security_prop:property_service set;
+allow hal_mtdservice_default vendor_persist_drm_file:dir { add_name create getattr ioctl lock open read relabelto remove_name rename reparent rmdir search setattr watch watch_reads write };
+allow hal_mtdservice_default vendor_persist_drm_file:file { append create getattr ioctl lock map open read relabelto rename setattr unlink watch watch_reads write };
+allow hal_mtdservice_default vendor_security_rpmb_sync_prop:file { getattr map open read };
+allow hal_mtdservice_default vendor_security_rpmb_sync_prop:property_service set;
+allow hal_mtdservice_default widevine_drv_device:chr_file { getattr ioctl open read write };

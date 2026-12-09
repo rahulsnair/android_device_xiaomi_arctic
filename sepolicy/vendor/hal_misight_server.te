@@ -1,0 +1,12 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_misight_server dumpstate:fd use;
+allow hal_misight_server dumpstate:fifo_file write;
+allow hal_misight_server hal_misight_client:binder { call transfer };
+allow hal_misight_server hal_misight_client:fd use;
+allow hal_misight_server hal_misight_service:service_manager { add find };
+allow hal_misight_server servicemanager:binder { call transfer };
+allow hal_misight_server servicemanager:fd use;

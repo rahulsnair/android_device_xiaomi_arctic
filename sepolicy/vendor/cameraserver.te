@@ -1,0 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow cameraserver hal_miface_default:binder transfer;
+allow cameraserver hal_miface_default:dir search;
+allow cameraserver hal_miface_default:file { getattr map open read };

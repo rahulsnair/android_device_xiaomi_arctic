@@ -1,0 +1,17 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow uncrypt media_rw_data_file:dir { getattr open read search };
+allow uncrypt media_rw_data_file:file { getattr ioctl open read write };
+allow uncrypt media_userdir_file:dir { getattr open read search };
+allow uncrypt media_userdir_file:file { getattr ioctl open read write };
+allow uncrypt mmcblk_device:blk_file { open write };
+allow uncrypt ota_package_file:file write;
+allow uncrypt self:capability { fowner sys_admin };
+allow uncrypt system_app_data_file:dir read;
+allow uncrypt system_app_data_file:file read;
+allow uncrypt ufs_device:blk_file { open write };
+allow uncrypt uncrypt:capability sys_admin;
+allow uncrypt userdata_block_device:blk_file { open write };

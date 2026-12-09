@@ -1,0 +1,20 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_drm_widevine, domain, hal_drm, hal_drm_server, hal_graphics_composer_client, halclientdomain, halserverdomain;
+type hal_drm_widevine_exec, exec_type, file_type, vendor_file_type;
+
+allow hal_drm_widevine dmabuf_system_heap_device:chr_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_drm_widevine hal_allocator:fd use;
+allow hal_drm_widevine hal_allocator_server:fd use;
+allow hal_drm_widevine hal_drm_widevine_exec:file { entrypoint execute getattr map open read };
+allow hal_drm_widevine map_device:chr_file { ioctl map open read write };
+allow hal_drm_widevine mediadrm_vendor_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
+allow hal_drm_widevine mediadrm_vendor_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow hal_drm_widevine persist_data_file:dir { add_name getattr ioctl lock open read remove_name search watch watch_reads write };
+allow hal_drm_widevine persist_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow hal_drm_widevine teetz_device:chr_file { ioctl open read write };
+allow hal_drm_widevine vndbinder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_drm_widevine vndservicemanager:binder { call transfer };

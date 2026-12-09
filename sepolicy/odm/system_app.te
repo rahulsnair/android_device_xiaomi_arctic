@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow system_app hal_fingerprint_default:binder transfer;
+allow system_app hal_fingerprint_default:fd use;

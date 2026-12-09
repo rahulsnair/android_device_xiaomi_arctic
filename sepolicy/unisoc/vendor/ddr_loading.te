@@ -1,0 +1,11 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type ddr_loading, domain;
+type ddr_loading_exec, exec_type, file_type, vendor_file_type;
+
+allow ddr_loading ddr_loading_exec:file { entrypoint execute getattr map open read };
+allow ddr_loading proc_sprd_dmc:dir { getattr open read search };
+allow ddr_loading proc_sprd_dmc:file { append getattr ioctl lock map open read watch watch_reads write };

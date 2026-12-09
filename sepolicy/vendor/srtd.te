@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow srtd vendor_systemdebuggerd_prop:file { getattr map open read };
+allow srtd vendor_systemdebuggerd_prop:property_service set;

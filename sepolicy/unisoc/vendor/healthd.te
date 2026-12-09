@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow healthd self:capability2 wake_alarm;
+allow healthd sysfs:dir { getattr ioctl lock open read search watch watch_reads };

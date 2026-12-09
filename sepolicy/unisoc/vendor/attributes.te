@@ -1,0 +1,29 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+attribute sprd_core_property_type;
+attribute hal_wired_se_client;
+attribute hal_wired_se_server;
+attribute hal_wired_se;
+attribute hal_trusted_se_client;
+attribute hal_trusted_se_server;
+attribute hal_trusted_se;
+attribute hal_cld;
+attribute hal_cld_server;
+attribute hal_cld_client;
+attribute hal_tui;
+attribute hal_tui_client;
+attribute hal_tui_server;
+attribute hal_soter;
+attribute hal_soter_client;
+attribute hal_soter_server;
+attribute hwfeaturedomain;
+attribute bdev_type;
+attribute hal_dice;
+attribute hal_dice_server;
+attribute vendor_service;
+expandattribute hal_tui true;
+expandattribute hal_tui_client true;
+expandattribute hal_tui_server false;

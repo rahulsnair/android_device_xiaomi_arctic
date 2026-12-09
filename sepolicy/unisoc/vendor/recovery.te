@@ -1,0 +1,29 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow recovery cache_file:dir search;
+allow recovery devpts:chr_file { open read write };
+allow recovery exfat:dir { add_name create open read remove_name search write };
+allow recovery exfat:file { create getattr map open read rename setattr unlink write };
+allow recovery gpu_device:chr_file { ioctl map open read write };
+allow recovery kernel:system module_request;
+allow recovery kmsg_device:chr_file { getattr write };
+allow recovery mmcblk_device:blk_file ioctl;
+allow recovery rootfs:file { getattr open read };
+allow recovery self:capability sys_rawio;
+allow recovery storage_file:dir { getattr mounton };
+allow recovery sysfs_emmcboot_forcero:file { open read write };
+allow recovery sysfs_fs_ext4_features:dir search;
+allow recovery sysfs_fs_ext4_features:file read;
+allow recovery sysfs_power:dir { open read search };
+allow recovery sysfs_power:file { getattr open read };
+allow recovery tmpfs:dir search;
+allow recovery ubootlog_block_device:blk_file { getattr ioctl open read write };
+allow recovery userdata_block_device:blk_file ioctl;
+allow recovery vfat:dir { add_name create open read remove_name search write };
+allow recovery vfat:file { create getattr map open read rename setattr unlink write };
+allowxperm recovery mmcblk_device:blk_file ioctl { 0x1278 0x127a 0x127b };
+allowxperm recovery ubootlog_block_device:blk_file ioctl { 0x125d-0x125e 0x1272 0x1277 0x127c-0x127d 0x127f };
+allowxperm recovery userdata_block_device:blk_file ioctl { 0x1278 0x127a };

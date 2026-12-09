@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# A16 (not granted by stock):
+# App domains not listed by stock allocate from /dev/systemheap (permissioncontroller_app is
+# private platform policy, so the grant uses appdomain).
+allow { appdomain -isolated_app_all -ephemeral_app } systemheap_device:chr_file rw_file_perms;

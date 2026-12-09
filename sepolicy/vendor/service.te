@@ -1,0 +1,22 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type hal_fingerprintmmi_service, hal_service_type, service_manager_type, vendor_service;
+type vendor_hal_displayfeature_xiaomi_service, protected_service, service_manager_type, vendor_service;
+type vendor_hal_hwcextension_xiaomi_service, hal_service_type, protected_service, service_manager_type;
+type vendor_DisplayFeatureControl_service, vndservice_manager_type;
+type miui_process_service, app_api_service, service_manager_type, system_server_service;
+type miui_force_vk_service, app_api_service, service_manager_type, system_server_service;
+type camera_covered_service, app_api_service, service_manager_type, system_server_service;
+type miui_mirror_service, app_api_service, service_manager_type, system_server_service;
+type miui_font_service, app_api_service, service_manager_type, system_server_service;
+type silead_fp_service, protected_service, service_manager_type;
+type hal_misight_service, service_manager_type, vendor_service;
+type vendor_hal_citsensorservice_xiaomi_service, hal_service_type, protected_service, service_manager_type, vendor_service;
+type hal_mtdservice_service, hal_service_type, protected_service, service_manager_type, vendor_service;
+type hal_mlipay_service, hal_service_type, service_manager_type, vendor_service;
+type hal_mrm_service, hal_service_type, service_manager_type, vendor_service;
+type hal_miface_service, hal_service_type, protected_service, service_manager_type, vendor_service;
+type hal_miweaver_service, hal_service_type, service_manager_type, vendor_service;

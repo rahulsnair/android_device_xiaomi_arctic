@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow mediaswcodec gpu_device:chr_file { ioctl map open read write };
+allow mediaswcodec vendor_pvr_prop:file { getattr map open read };

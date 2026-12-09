@@ -1,0 +1,11 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow vndservicemanager vendor_displayfeature:dir search;
+allow vndservicemanager vendor_displayfeature:file { map open read };
+allow vndservicemanager vendor_displayfeature:process getattr;
+allow vndservicemanager vendor_hal_displayfeature_xiaomi:dir search;
+allow vndservicemanager vendor_hal_displayfeature_xiaomi:file { map open read };
+allow vndservicemanager vendor_hal_displayfeature_xiaomi:process getattr;

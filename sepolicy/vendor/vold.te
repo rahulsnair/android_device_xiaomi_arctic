@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow vold blackbox_file:dir { add_name create getattr ioctl open read remove_name search write };
+allow vold blackbox_file:file { append create open read rename unlink write };

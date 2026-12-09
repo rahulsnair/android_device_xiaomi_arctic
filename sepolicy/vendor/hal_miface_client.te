@@ -1,0 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_miface_client hal_miface_server:binder { call transfer };
+allow hal_miface_client hal_miface_server:fd use;
+allow hal_miface_client hal_miface_service:service_manager find;

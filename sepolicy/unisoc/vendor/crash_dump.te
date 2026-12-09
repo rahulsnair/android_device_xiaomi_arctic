@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow crash_dump kmsg_debug_device:chr_file append;
+allow crash_dump ringtone_file:file { getattr read };

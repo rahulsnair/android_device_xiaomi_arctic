@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow hal_keymint_default servicemanager:binder { call transfer };
+allow hal_keymint_default teetz_device:chr_file { ioctl open read write };

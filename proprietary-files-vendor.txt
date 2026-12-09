@@ -82,7 +82,6 @@ vendor/bin/hw/android.hardware.biometrics.fingerprint-service;DISABLE_DEPS;MODUL
 vendor/bin/hw/android.hardware.bluetooth@1.1-service.unisoc;DISABLE_DEPS;MODULE_SUFFIX=_arctic|5df1ec040a13c229ed1b62d4533bd8c657df5062
 vendor/bin/hw/android.hardware.camera.provider@2.7-service_64;DISABLE_DEPS;MODULE_SUFFIX=_arctic|37ed6b836cd6a0d3dc428ab8d88e0828152e0fbe
 vendor/bin/hw/android.hardware.cas@1.2-service;DISABLE_DEPS;MODULE=android.hardware.cas@1.2-service|4fca8e24081e56477d995bec0737ff735fad968d
-vendor/bin/hw/android.hardware.drm-service.clearkey;DISABLE_DEPS;MODULE=android.hardware.drm-service.clearkey|b9f18f9d4be66783741877ec6ba1f745e5ab8441
 vendor/bin/hw/android.hardware.drm-service.widevine;DISABLE_DEPS;MODULE_SUFFIX=_arctic|fdbfdd174617e352615a545a3176e4cc3f8a7588
 vendor/bin/hw/android.hardware.dumpstate-service.xiaomi;DISABLE_DEPS;MODULE_SUFFIX=_arctic|bc9caba662cd8ede35c5fa9e31c1b63d06b342ea
 vendor/bin/hw/android.hardware.gatekeeper@1.0-service.trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic|57ddd1b0014ebe0f35a246f10b9c2e8d755d62ce
@@ -476,7 +475,6 @@ vendor/etc/init/android.hardware.audio.service.rc;EXTRACT_ONLY|b5b280576bb2fdeaa
 vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc|690878c85ae20d4ed7cf9b4693c5790e53136859
 vendor/etc/init/android.hardware.camera.provider@2.7-service_64.rc|f65e989d1877fb045c798e51a5ee59fc2934ff29
 vendor/etc/init/android.hardware.cas@1.2-service.rc;EXTRACT_ONLY|fa8586669ba6a851688607ddb9660f9c523c135e
-vendor/etc/init/android.hardware.drm-service.clearkey.rc;EXTRACT_ONLY|c0465ba6570a1d84f65548ec9a9354a76bf3166c
 vendor/etc/init/android.hardware.drm-service.widevine.rc|54c79ef531c9c135fa234a8515b3d37f0e1ccc4d
 vendor/etc/init/android.hardware.gatekeeper@1.0-service.trusty.rc|24bf239f09757c08ba5079bfe78e2fd982cbc80c
 vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc|0417d92e52088b42081845eddd3eecdba4213370
@@ -1119,7 +1117,6 @@ vendor/etc/vintf/manifest/ai_engine-default.xml;EXTRACT_ONLY|c3390fbce6542e622da
 vendor/etc/vintf/manifest/android.hardware.biometrics.face-v2.xml;EXTRACT_ONLY|be80841356492f7b2464559c12de77e9ea77a10c
 vendor/etc/vintf/manifest/android.hardware.camera.provider@2.7-service.xml;EXTRACT_ONLY|cd8aa2b4c15abb80458f095e062dd0f4dcdc7e2f
 vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml;EXTRACT_ONLY|fb087cd01fd270e53e4ea916b9da8d2f6c73b896
-vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml;EXTRACT_ONLY|5153699452bf52188dd89276db5f7cb2715d9f67
 vendor/etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml;EXTRACT_ONLY|66312ec44944613ffd6badcde15bc78096fe36bd
 vendor/etc/vintf/manifest/android.hardware.security.keymint@2.0-unisoc.service.trusty.xml;EXTRACT_ONLY|60468db5ff54f3a9d9aedc6ba2bc3b7c13375147
 vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml;EXTRACT_ONLY|bc63aab099e1b92ac9b50b9a9b935990bc224de0

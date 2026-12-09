@@ -1,7 +1,7 @@
 # Bring-up: verbose first boot, adb without auth on userdebug comes from the build variant.
 
 # Stock vendor build.prop values outside the vendor namespace (vendor_init may not set them on A16):
-# set here with the stock values instead (Workdir tools/gen-vendor-props.py NOT_VENDOR).
+# set here with the stock values instead.
 ro.netflix.bsp_rev=UMS9230-40120-1
 persist.audio.bigvolume.enabled=false
 persist.audio.bigvolume.switch=false

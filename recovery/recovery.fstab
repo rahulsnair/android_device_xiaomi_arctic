@@ -1,6 +1,6 @@
-# Lineage recovery fstab for arctic (Workdir PLAN.md D44). Built from the stock vendor_boot
+# Lineage recovery fstab for arctic. Built from the stock vendor_boot
 # recovery.fstab, keeping only what Lineage recovery mounts, formats or reads:
-# - no /cache: stock maps it to the "rescue" partition (Workdir docs/SAFETY.md never-write list);
+# - no /cache: stock maps it to the "rescue" partition, which must never be formatted;
 # - no firmware (spl/uboot/sml/trustos/teecfg/modem/NV), prodnv, persist, logo, mi_ext (deleted).
 # <src>                     <mnt_point>   <type>  <mnt_flags>   <fs_mgr_flags>
 system                      /system       erofs   ro            wait,logical,first_stage_mount,slotselect

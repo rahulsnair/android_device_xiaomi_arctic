@@ -5,12 +5,11 @@
 soong_namespace {
 }
 
-// D5=B (Workdir PLAN.md D26): not installed; only drops the AOSP/Lineage base vendor modules
+// Not installed; only drops the AOSP/Lineage base vendor modules
 // below from the product (make honours LOCAL_OVERRIDES_MODULES of ETC modules). The stock vendor
 // has its own A13 build of each of these (or nothing at that path); built from source they would
 // put A16 vendor variants of libutils/libbase/libc++/libhidlbase/... into /vendor/lib*.
-// Found with the D5=B probe build (Workdir LOG.md 2026-12-08). Modules whose stock file the blobs
-// replace under the AOSP name ("prefer" in Workdir tools/aosp-collisions.txt) are not listed:
+// Modules whose stock file the blobs replace under the AOSP name are not listed:
 // overriding them would drop the stock file. "overlay" ones stay listed: their stock file is copied
 // by build/tasks/arctic-stock-overlay.mk and the AOSP module must not be built.
 prebuilt_etc {

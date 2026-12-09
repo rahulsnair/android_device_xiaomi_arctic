@@ -1,6 +1,6 @@
 # Stock system-side property labels (OS3.0.5.0.WBVINXM plat/system_ext property_contexts) for names
 # Lineage would otherwise label default_prop, which the stock vendor domains can't read.
-# Generated 2026-12-07 from Workdir docs/stock-index/live/lineage-3/sel (tools/propctx-diff.py).
+# From the stock property_contexts: the entries Lineage 23.2 lacks.
 ro.product.marketname                              u:object_r:build_prop:s0 exact string
 ro.product.cert                                    u:object_r:build_prop:s0 exact string
 remote_provisioning.hostname.cn                    u:object_r:exported_system_prop:s0 exact string

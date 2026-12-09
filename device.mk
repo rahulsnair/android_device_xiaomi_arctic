@@ -2,9 +2,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 # Redmi A7 Pro / POCO C81 (Pro): arctic, Unisoc T7250 (ums9230 / qogirl6).
-# Layout (Workdir PLAN.md): vendor/odm from stock OS3.0.5.0.WBVINXM blobs (D5=B); kernel, modules,
-# dtbo, vendor_dlkm and system_dlkm built from source (D34, D38); vendor_boot built with Lineage
-# recovery (D44). Built: boot, init_boot, vendor_boot, dtbo, system, system_ext, product, vendor,
+# Layout: vendor/odm from stock OS3.0.5.0.WBVINXM blobs; kernel, modules, dtbo, vendor_dlkm and
+# system_dlkm built from source; vendor_boot built with Lineage recovery. Built: boot, init_boot, vendor_boot, dtbo, system, system_ext, product, vendor,
 # odm, vendor_dlkm, system_dlkm, vbmeta and our chained vbmeta_* images (all in the OTA).
 
 DEVICE_PATH := device/xiaomi/arctic
@@ -14,7 +13,7 @@ DEVICE_PATH := device/xiaomi/arctic
 PRODUCT_SHIPPING_API_LEVEL := 36
 
 # VNDK v33 apex for the A13 vendor (stock vendor ro.vndk.version=33). Without it no vendor HAL can
-# load its VNDK libs: lineage-1 hung at the boot control HAL (vold waiting forever, no adb).
+# load its VNDK libs: boot hangs at the boot control HAL (vold waiting forever, no adb).
 # Stock system ships com.android.vndk.v30-v34; AOSP's gsi_release.mk does the same (31-34).
 PRODUCT_EXTRA_VNDK_VERSIONS := 33
 
@@ -59,7 +58,7 @@ PRODUCT_PACKAGES += \
     update_engine_sideload \
     update_verifier
 
-# vendor_boot with Lineage recovery (D44, see BoardConfig.mk). Vendor ramdisk = stock's first-stage
+# vendor_boot with Lineage recovery (see BoardConfig.mk). Vendor ramdisk = stock's first-stage
 # fstab + first-stage modules (kernel.mk, BOOT_KERNEL_MODULES) + modules.load.recovery; the recovery
 # files are merged into the same ramdisk. No debug variants (stock ships vendor_boot-debug, unused).
 PRODUCT_BUILD_VENDOR_BOOT_IMAGE := true
@@ -88,8 +87,8 @@ PRODUCT_COPY_FILES += \
 
 # Recovery HALs (AOSP): boot control on misc via libboot_control. The phone's misc uses the AOSP
 # bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
-# libboot_control too (Workdir docs/LOG.md 2026-12-08), so both sides read/write the same slot data.
-# Android keeps the stock vendor HIDL boot HAL. Health: fastbootd waits for it (OrangeFox finding).
+# libboot_control too, so both sides read/write the same slot data.
+# Android keeps the stock vendor HIDL boot HAL. Health: fastbootd waits for it.
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.default_recovery \
     android.hardware.fastboot-service.example_recovery \
@@ -124,10 +123,11 @@ PRODUCT_SOONG_NAMESPACES += \
 # Characteristics (stock ro.build.characteristics)
 PRODUCT_CHARACTERISTICS := nosdcard
 
-# IMS (VoLTE/VoWiFi): stock Unisoc IMS stack as prebuilts (vendor/xiaomi/arctic, Workdir
-# docs/IMS-PLAN.md) + shim classes Lineage's boot classpath lacks. The vendor half (IMS radio
-# AIDL HAL, overlays setting config_ims_mmtel_package=com.spreadtrum.ims) is the stock vendor.
-# Needs the build/soong boot-jar allowlist patch (Workdir D18).
+# IMS (VoLTE/VoWiFi): stock Unisoc IMS stack as prebuilts (vendor/xiaomi/arctic) + shim classes
+# Lineage's boot classpath lacks. The vendor half (IMS radio AIDL HAL, overlays setting
+# config_ims_mmtel_package=com.spreadtrum.ims) is the stock vendor.
+# Needs com.unisoc.ims, com.spreadtrum.ims.srmi and vendor.unisoc.hardware.radio.ims in
+# build/soong scripts/check_boot_jars/package_allowed_list.txt.
 PRODUCT_PACKAGES += \
     arctic-ims-shim
 
@@ -136,7 +136,7 @@ PRODUCT_BOOT_JARS += \
 
 $(call inherit-product, vendor/xiaomi/arctic/arctic-vendor.mk)
 
-# D5=B (Workdir PLAN.md D26): vendor + odm = every stock file (vendor/xiaomi/arctic). The repo's
+# vendor + odm = every stock file (vendor/xiaomi/arctic). The repo's
 # extra-*/ adds the stock symlinks and the files installed by prebuilt_any (apk, jar, vintf, odex).
 $(call inherit-product, vendor/xiaomi/arctic/extra-vendor/extra.mk)
 $(call inherit-product, vendor/xiaomi/arctic/extra-odm/extra.mk)

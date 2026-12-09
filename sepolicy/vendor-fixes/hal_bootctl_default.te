@@ -1,6 +1,5 @@
-# Lineage recovery's AOSP boot control HAL (android.hardware.boot-service.default_recovery, D44)
+# Lineage recovery's AOSP boot control HAL (android.hardware.boot-service.default_recovery)
 # reads/writes the slot data in misc. Unisoc labels every UFS partition ufs_device (misc too,
 # /dev/block/sda4), and the stock vendor policy grants its own boot HAL (hal_bootctrl_default)
-# the same access. Without it the HAL loops on getattr and fastbootd waits for it forever
-# (2026-12-09, Workdir docs/LOG.md).
+# the same access. Without it the HAL loops on getattr and fastbootd waits for it forever.
 allow hal_bootctl_default ufs_device:blk_file { getattr open read write ioctl };

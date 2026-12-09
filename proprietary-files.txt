@@ -1,5 +1,5 @@
-# Unisoc IMS stack (VoLTE / VoWiFi), from stock OS3.0.5.0.WBVINXM (Workdir docs/IMS-PLAN.md).
-# The vendor side (IMS radio AIDL HAL, vowifi, overlays) is in the stock vendor image (D5=A).
+# Unisoc IMS stack (VoLTE / VoWiFi), from stock OS3.0.5.0.WBVINXM.
+# The vendor side (IMS radio AIDL HAL, vowifi, overlays) comes with the vendor blobs.
 # Extract with: ./extract-files.py <dir holding system/ system_ext/ product/ trees>
 
 # IMS boot jars (stock: /system/framework, on BOOTCLASSPATH). Installed to system_ext here.

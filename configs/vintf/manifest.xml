@@ -1,6 +1,6 @@
 <!--
     Stock OS3.0.5.0.WBVINXM /vendor/etc/vintf/manifest.xml (assembled), minus <sepolicy>:
-    our vendor policy is built at the platform version (D5=B). Original inputs:
+    our vendor policy is built at the platform version. Original inputs:
         manifest.xml
         manifest_boot.xml
         manifest_network.xml

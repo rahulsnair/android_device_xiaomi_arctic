@@ -1,2 +1,10 @@
 [
+  {
+    "repository": "android_kernel_xiaomi_arctic",
+    "target_path": "kernel/xiaomi/arctic"
+  },
+  {
+    "repository": "android_kernel_xiaomi_arctic-modules",
+    "target_path": "kernel/xiaomi/arctic-modules"
+  }
 ]

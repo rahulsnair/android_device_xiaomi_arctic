@@ -1074,11 +1074,6 @@ odm/lib/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic
 # odm/lib/libvcm_zc524.so
 odm/lib/libvcm_zc524.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|40be41421be90e5e4721f14384bf876fb5b879c7
 
-# odm/lib/npidevice
-odm/lib/npidevice/autotestfm.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|21b37fa8b7f10c876a9c9e99b528f19268fd427b
-odm/lib/npidevice/libfm-sprd_eut.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|725616ed4f7af78f7e39bab8cd28fbc03f93a0fd
-odm/lib/npidevice/libunisoccamcalitest.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ed0c837c5de084021d8695b2ca5510740cc2c19e
-
 # odm/lib64/hw
 odm/lib64/hw/sensors.unisoc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|665148b6ec321d1c68163dcf5d3d6cb77ee567d7
 
@@ -1270,11 +1265,6 @@ odm/lib64/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so;DISABLE_DEPS;MODULE_SUFFIX=_arct
 
 # odm/lib64/libvcm_zc524.so
 odm/lib64/libvcm_zc524.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|2636abf767a5252e18ac7dbc45804594b7dd2ec6
-
-# odm/lib64/npidevice
-odm/lib64/npidevice/autotestfm.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|bbcb005f315bd8fa7359ff5c718bf56f116d572e
-odm/lib64/npidevice/libfm-sprd_eut.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|f751747142678dfeb877b13622daab0dddde8477
-odm/lib64/npidevice/libunisoccamcalitest.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|529459830ffb0dcc6c8fac128a2831f3d1a408f1
 
 # odm/lib64/vendor.xiaomi.hardware.misauth-V1-ndk.so
 odm/lib64/vendor.xiaomi.hardware.misauth-V1-ndk.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic_odm|ece8cbc240a42a3aaee49e1836ad06884f8e5145

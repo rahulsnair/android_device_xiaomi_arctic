@@ -70,12 +70,6 @@ vendor/bin/displayfeature;DISABLE_DEPS;MODULE_SUFFIX=_arctic|cea70c099109b185a2a
 # vendor/bin/dumpsys
 vendor/bin/dumpsys;DISABLE_DEPS;MODULE=dumpsys_vendor|77f096a8af754a3b14b90d340125cb6f226afe00
 
-# vendor/bin/engpc
-vendor/bin/engpc;DISABLE_DEPS;MODULE_SUFFIX=_arctic|aeafe0ba93fea8f19e592cdad4d7dc306fd691b4
-
-# vendor/bin/engpcctl
-vendor/bin/engpcctl;DISABLE_DEPS;MODULE_SUFFIX=_arctic|38da8d6ab526b5e2e20d1f6f3cf3d21c0d949cfd
-
 # vendor/bin/ffu
 vendor/bin/ffu;DISABLE_DEPS;MODULE_SUFFIX=_arctic|474a630f3fa671196a8578cf4820a41dabcb0090
 
@@ -149,9 +143,6 @@ vendor/bin/iperf;DISABLE_DEPS;MODULE_SUFFIX=_arctic|33e969c3c96f4ee14b8f037b4407
 # vendor/bin/iwlist
 vendor/bin/iwlist;DISABLE_DEPS;MODULE_SUFFIX=_arctic|eb1bdef15819c3adbb3923c729fba8a06ab4d760
 
-# vendor/bin/iwnpi
-vendor/bin/iwnpi;DISABLE_DEPS;MODULE_SUFFIX=_arctic|3315964c4d38fcf89cfcfb5dab58efdc5ea9b67a
-
 # vendor/bin/iwpriv
 vendor/bin/iwpriv;DISABLE_DEPS;MODULE_SUFFIX=_arctic|a1d7674205574ff47cfc75de37838700d546911d
 
@@ -178,9 +169,6 @@ vendor/bin/mtd_trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic|b1090a33b812829bd3b8260
 
 # vendor/bin/nvmerge
 vendor/bin/nvmerge;DISABLE_DEPS;MODULE_SUFFIX=_arctic|6327f5ae886ec22d0dbe29d9b2f278f4cdcf4d16
-
-# vendor/bin/phasecheckserver
-vendor/bin/phasecheckserver;DISABLE_DEPS;MODULE_SUFFIX=_arctic|083df69d398074dc9ba726b3f29727faeac0ebf5
 
 # vendor/bin/pnscr
 vendor/bin/pnscr;DISABLE_DEPS;MODULE_SUFFIX=_arctic|96451d45d683ee9a959cf66b2c1d8e3b67bb9bba
@@ -240,9 +228,6 @@ vendor/bin/rpmbserver;DISABLE_DEPS;MODULE_SUFFIX=_arctic|2845fc11d3a28ddfc754e2a
 # vendor/bin/sh
 vendor/bin/sh;DISABLE_DEPS;MODULE=sh_vendor|cbcdfe17914a324d6ad1e08641af8c49f14d89d8
 
-# vendor/bin/slogmodem_vendor
-vendor/bin/slogmodem_vendor;DISABLE_DEPS;MODULE_SUFFIX=_arctic|36ce817061174255836a053017bd2bc2d9290d78
-
 # vendor/bin/speedrestrictor.sh
 vendor/bin/speedrestrictor.sh;EXTRACT_ONLY|401f0b838c8788213ae52be09e5aa75ff24fa4bb
 
@@ -296,15 +281,6 @@ vendor/bin/wcn_chr;DISABLE_DEPS;MODULE_SUFFIX=_arctic|800d041386c9cecfc33a4a90f7
 
 # vendor/bin/wifiSarTool
 vendor/bin/wifiSarTool;DISABLE_DEPS;MODULE_SUFFIX=_arctic|9c89dbdc7341b701003b2e616afad00a34744aad
-
-# vendor/bin/yloglite
-vendor/bin/yloglite;DISABLE_DEPS;MODULE_SUFFIX=_arctic|0cbb162848edeef47d57330e45d3e3ab1c315254
-
-# vendor/bin/yloglitectl
-vendor/bin/yloglitectl;DISABLE_DEPS;MODULE_SUFFIX=_arctic|c6bf8f2578509e9b540e650be0249508800a2ef2
-
-# vendor/bin/yloglitekat
-vendor/bin/yloglitekat;DISABLE_DEPS;MODULE_SUFFIX=_arctic|d69e8befbc7a04396d548c2f475cd5320811ab46
 
 # vendor/etc/BBAT.conf
 vendor/etc/BBAT.conf|f318082b6ed4219d9a52172c068f82925c478161
@@ -423,19 +399,6 @@ vendor/etc/dsi_panel_somaliaa_46_0f_0d_hdp_vdo_mi.xml|c2d57eaaa1a5ed45088f9b9333
 # vendor/etc/dynamic_debug_config.xml
 vendor/etc/dynamic_debug_config.xml|238d2d6edffa505bea8cf53e70f247cc2eed21e2
 
-# vendor/etc/engpc
-vendor/etc/engpc/chnl/autotest.conf|ff3edf3404c3a0f7b246f5cd2a37db41af72bbc7
-vendor/etc/engpc/chnl/cali.conf|c1133b4773710f5e1c90148e647b5153ea41f006
-vendor/etc/engpc/chnl/normal.conf|413c2f123f5090bb94136a76ecf3c715ad590a6e
-vendor/etc/engpc/chnl/normal_lite.conf|eeb092a86efe25d9166dea2f698c50057a0510ea
-vendor/etc/engpc/dev/agdsp.conf|9734579e86424d9da17458e148450caf37cb3a57
-vendor/etc/engpc/dev/ap.conf|6416235dd1f1cc8158af3b359e8b0696f69cbe3c
-vendor/etc/engpc/dev/cp.conf|1bcd61b5f33cbe352a1da49b671e8cb7eb39903a
-vendor/etc/engpc/dev/pc.conf|a4ecc0fd2aa13aa1eb9c876a027eb8dbdb9fdcdc
-vendor/etc/engpc/dev/sensorhub.conf|385b6138a64b18751977a206aa8d0d89c9345c24
-vendor/etc/engpc/dev/wcn.conf|0f1cf28a5005d31837acd40a3ec45b01588c3896
-vendor/etc/engpc/engpc.cfg|094ceb143ce52129fbafff6cb2da45d7fec9c367
-
 # vendor/etc/engtest_sample.pcm
 vendor/etc/engtest_sample.pcm|56bf699a54b545190061808d017334ae2730ed2a
 
@@ -550,7 +513,6 @@ vendor/etc/init/dcxsrv.rc|c1b2ecac8954d9e7861fdc5bff9b584cbb168b26
 vendor/etc/init/ddr_training.rc|936f0140979b144192d7791ee8907ae4d47353ba
 vendor/etc/init/display.rc|687674c2ea420b67b867c9bd661e9e52a71917ab
 vendor/etc/init/dumpstate-xiaomi.rc|5bb8bb7ccc1c351c075963dbeb05fba9c1dee0ae
-vendor/etc/init/engpc.rc|6f3ff540fef89764d5f321df2c2fd18027e9da24
 vendor/etc/init/enhance-default.rc|c09bcb42008a22cd990d7b5a0d924aea7d1d6b02
 vendor/etc/init/ffu.rc|4c8c108d0be2e90ec49c1a22111b3d8d7fea3444
 vendor/etc/init/fingerprint-default1.rc|6c6ea3a7afc383ec6f1ceaf16d51dacea151814a
@@ -579,12 +541,10 @@ vendor/etc/init/miface.rc|9d9e17e4bc2a8c0165d06951b910c77417512c71
 vendor/etc/init/modem_control.rc|ff319da6d4af0150d54598f94699877c59908d9b
 vendor/etc/init/network-default.rc|17898215f40149b0b4e5a94cd4b46d14c8bbbf51
 vendor/etc/init/nfc-service-nxp.rc;EXTRACT_ONLY|0610ab2b285e94feadee820fe79e1e468445dc05
-vendor/etc/init/phasecheckserver.rc|838b34580cad5942557b9f8e998d1651b9a6295d
 vendor/etc/init/power.stats-default.rc;EXTRACT_ONLY|9704bdd7ea15d6aab55c426c22c847fcb0e764c5
 vendor/etc/init/rebootescrow-default.rc|9b96e1cf958e8ae6ac2cd2d7c2f198df73c91cc4
 vendor/etc/init/refnotify.rc|4b696681025bca7c60d7945d4a31ad0a21e18b07
 vendor/etc/init/rpmbserver.rc;EXTRACT_ONLY|f1bd5346c9449bd55296137c502f00c0ecfe9d00
-vendor/etc/init/slogmodem_vendor.rc|6418029e33a080873272be32520ac49f20f8509b
 vendor/etc/init/srtd.rc|f36273ac99733bf123dd79736b4d28b1749a2a1a
 vendor/etc/init/storageproxyd_android.rc;EXTRACT_ONLY|893bc997d8583319d9caacea98fa7be4b914c662
 vendor/etc/init/systemDebuggerd.rc|9bb162cd40506cb4586645e1c4457d6c45c71936
@@ -616,7 +576,6 @@ vendor/etc/init/vibrator.rc|48b0d755a5d935de2880fb92fd472b15716b4dd9
 vendor/etc/init/vndservicemanager.rc;EXTRACT_ONLY|fd8dced0d9066349fcb677e89d625a705738c3de
 vendor/etc/init/vowifi.rc|864987440bb4e30a1ace75eaabf9ffd89c7e9302
 vendor/etc/init/wcn_chr.rc|f44a7536d5c4cc4e243aa470140ba55a3becfa68
-vendor/etc/init/yloglite.rc|6b611afb4b0e1eb88ce561887bc10553929eca78
 
 # vendor/etc/libnfc-nci.conf
 vendor/etc/libnfc-nci.conf|4acbbb4249483b4a8af97fac8ca292b3ea02f4ff
@@ -1227,12 +1186,6 @@ vendor/etc/wifi/p2p_supplicant_overlay.conf|7a5a423b30f0e244addd50fbdfb673130756
 vendor/etc/wifi/vendor_hals/unisoc_wifi_hal_arm64.xml|f07f5ea5662f1a611a901773f5edc29d9e224adb
 vendor/etc/wifi/wpa_supplicant.conf|4cdd0cac55b0965a1f4d6b5e022ed0a37eec8d54
 vendor/etc/wifi/wpa_supplicant_overlay.conf|4836a8a3bca6d68ee4b9dd9185ce83000509c4da
-
-# vendor/etc/yloglite.conf
-vendor/etc/yloglite.conf|9221b2041d092ed811466a3f167765f4fe466cbc
-
-# vendor/etc/yloglitesource.conf
-vendor/etc/yloglitesource.conf|7bed4ab1808c7a570e620c8e0f05152b85385831
 
 # vendor/firmware/MonoDepthC30.mnn
 vendor/firmware/MonoDepthC30.mnn|d55b5c6751663e0479ff166c27a27d21f0a2483f
@@ -7577,12 +7530,6 @@ vendor/lib/libeffectsconfig.so;EXTRACT_ONLY|ded0c4f316a212e24cd127d0861b0bfa8393
 # vendor/lib/libeng_tok.so
 vendor/lib/libeng_tok.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|6952e79a1683cbd173f151c67bc4f5f57268abb4
 
-# vendor/lib/libengpc_adapt.so
-vendor/lib/libengpc_adapt.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|2b532ecd3f4e16764aa3a040112a8dad732e3b12
-
-# vendor/lib/libengpcctl.so
-vendor/lib/libengpcctl.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|c58e0d1ef7447454727d65c6d63d5ae1c22a47fe
-
 # vendor/lib/libeyecare.so
 vendor/lib/libeyecare.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|249c400b551905ed6c52b8f3d9cdf292b0820a29
 
@@ -8226,50 +8173,6 @@ vendor/lib/mediacas/libclearkeycasplugin.so;DISABLE_DEPS;MODULE=libclearkeycaspl
 
 # vendor/lib/mediadrm
 vendor/lib/mediadrm/libdrmclearkeyplugin.so;DISABLE_DEPS;MODULE=libdrmclearkeyplugin|e1aedcb36dfd17b7eb9b2803e68bba0649ae08a8
-
-# vendor/lib/npidevice
-vendor/lib/npidevice/PQTune.unisoc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|f8396a0874da051b9ca47befe6cdcb78cdc58e30
-vendor/lib/npidevice/autotestfinger.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|14e72e255b7e9d6a8fdbcb191ff9909527ddbb17
-vendor/lib/npidevice/autotestsim.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|e4dd5023c8d3f2788dd438e232241773538806b3
-vendor/lib/npidevice/autotesttcard.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|35a9fc188275ddf6b43110fb1bc2e592d6834cb3
-vendor/lib/npidevice/libSensorsMMI.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|1ee7e91e28f56bb0219d9abc6a5cb3d8b26b279d
-vendor/lib/npidevice/libTPrawdata.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|b415664bfc2ba1680e5fd0075a4024be3f75ac52
-vendor/lib/npidevice/libap_opt.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|b2f1330616e9b960744907377a3c1762979b68f4
-vendor/lib/npidevice/libapcomm.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|4f025c8b3f0d9c44a05f87b2024f318e94209243
-vendor/lib/npidevice/libapdeepsleep.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|31375200e8083a00b031b8c8827541e0f6952d66
-vendor/lib/npidevice/libaudionpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|62ca323d2665d5e19382b638be2b9f805b9afb98
-vendor/lib/npidevice/libbt-sprd_eut.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|25ad55f28978dba4c553cff386fb4f46dea5e52c
-vendor/lib/npidevice/libcalinv.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|c7e5fe31fb039420cffffc2f1f4be5e0327fd349
-vendor/lib/npidevice/libcharge.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|1249d36c9dcc9b6b5fc7b8640569f6795a1866f4
-vendor/lib/npidevice/libcheckkeybox.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|b24afaa6b6067abccec73346d3688b0abeb1da8c
-vendor/lib/npidevice/libchipid.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|a55d0147362241615949ef8981c43e91a0a0871d
-vendor/lib/npidevice/libcomcontrol.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|630ad325fd4d23b2dccc993c1050668cd515f8ca
-vendor/lib/npidevice/libdcxcali.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|7f42ae2692f8ece546f14e3cbebab3e05e98fe42
-vendor/lib/npidevice/libdynamicproduction.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|7e7f07bfbe00de44564c070f1e34399b9d882a0f
-vendor/lib/npidevice/libftmode.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|63a698fea1a2e4ff856ba801f8dcae47fbebc52b
-vendor/lib/npidevice/libgetcalispd.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|10f75ad851b2947309288101310a632632a76498
-vendor/lib/npidevice/libgetswpac.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|a93a9518a7ae05e8e0ea933462a836824372b59e
-vendor/lib/npidevice/libgetuid.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|7facfeb99615084ad554a0f798c4afbdedbe97f5
-vendor/lib/npidevice/libgpio.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|d251991528c84687bd2868049715625157ca1adc
-vendor/lib/npidevice/libgpspc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|6ee9641226b1a10d0a9e6effeea4de4bfeab7261
-vendor/lib/npidevice/libkeypadnpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|412e75f87b96c6e5d8bcf565fab737a209ab7923
-vendor/lib/npidevice/liblcdnpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|d3f718b021ea998dcc7521b9560f194ea55b98a7
-vendor/lib/npidevice/liblkvnpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|87d2f721a1bbacdc9f370a740f4c5294f8bda1cf
-vendor/lib/npidevice/libmiscdata.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|e3c77fae53efb8949822f5397500e606c240f937
-vendor/lib/npidevice/libnefuse.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|88eb5fea1634d52bee40cafaea8aa65f2221b2fe
-vendor/lib/npidevice/libnpi_rtc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|d68beb1878aef80189e5522758b45a9d660d7418
-vendor/lib/npidevice/libpartinfo.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|242766437e484f3b9f1a14bca0ec4b3b9684ba52
-vendor/lib/npidevice/libreadfixednv.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|fd73a07d9b4380fa85ee7f71da606581477b8ac5
-vendor/lib/npidevice/librebootcmd.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|3eb96f65294f239d888d08a2847d79989808bb66
-vendor/lib/npidevice/libsensornpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|6a60b099b499824e5654b5d7812d245ecc8a6baa
-vendor/lib/npidevice/libtsensor.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|6f3b7c6b8676ef8054a45334d72cbfff0300e491
-vendor/lib/npidevice/libtsxrawdata.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|1c764446e00848df20b7cecec8f0a819bd77af58
-vendor/lib/npidevice/libucpubench.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|cd3cf73f61b5be81f1af9e36ac6a2a2eab1d1267
-vendor/lib/npidevice/libufspwm.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|c5f0f2b7b0aa75435a3c25e4d1052e36f151413b
-vendor/lib/npidevice/libusbtypec.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|ad0f887df59a3475465305d6435a06bd7dbc7dc1
-vendor/lib/npidevice/libwifieut.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|1c1423038020cff7fb5327c4976d53d693ade78a
-vendor/lib/npidevice/libylogtopc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|cfe5c109d512e1e8e5edfbd2546fc9d14d4a7206
-vendor/lib/npidevice/nativemmifinger.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|ca77762397604f648618fd52d3f7d73cb3d75cac
 
 # vendor/lib/oemlock_ca.so
 vendor/lib/oemlock_ca.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|9493cf1ea4f17aa70c668b980fecd704f3e9a0ed
@@ -9113,12 +9016,6 @@ vendor/lib64/libeng_tok.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|417bf7aec74a6ed909
 # vendor/lib64/libengbt.so
 vendor/lib64/libengbt.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|c9be964475c2ae3e92f5f4c63333f9d34114a34b
 
-# vendor/lib64/libengpc_adapt.so
-vendor/lib64/libengpc_adapt.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|90f6d200ee34479fde9d479087a80e4728e23329
-
-# vendor/lib64/libengpcctl.so
-vendor/lib64/libengpcctl.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|3f1fd23cef317305c320a7157ed8131d119dd2ee
-
 # vendor/lib64/libeyecare.so
 vendor/lib64/libeyecare.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|56dfb91538da97181fad65bcf80137fbd7341604
 
@@ -9785,9 +9682,6 @@ vendor/lib64/libxtm1.5.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|283b6f2eb9d78fa4e3e
 # vendor/lib64/libxtm2.5.so
 vendor/lib64/libxtm2.5.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|d164a35a975becec06d50dc23a609bb1464dfe77
 
-# vendor/lib64/libylog.so
-vendor/lib64/libylog.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|c7a3336b188a3b01a5a3ed9a11fed34eeadefead
-
 # vendor/lib64/libyuv420_scaler.so
 vendor/lib64/libyuv420_scaler.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|8f45b1042a62073bf5e9c4da67e974680976a22a
 
@@ -9810,51 +9704,6 @@ vendor/lib64/mediadrm/libdrmclearkeyplugin.so;DISABLE_DEPS;MODULE=libdrmclearkey
 
 # vendor/lib64/nfc_nci_nxp_snxxx.so
 vendor/lib64/nfc_nci_nxp_snxxx.so;EXTRACT_ONLY|8a2933b50bb5162914fe94e0fc798235a125e53d
-
-# vendor/lib64/npidevice
-vendor/lib64/npidevice/PQTune.unisoc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|ea4e5bae4c4860c55b17575b149e847e662d7195
-vendor/lib64/npidevice/autotestfinger.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|734627727dee15bf61811291950b657548a64d62
-vendor/lib64/npidevice/autotestsim.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|81bf8205e42f02be111edde28cfb133589dc4c53
-vendor/lib64/npidevice/autotesttcard.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|f7e406d9a5317a3b6c7740cc4270ac545df82592
-vendor/lib64/npidevice/autotestwifi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|6e06e7b521a45dc330cd685de118090fe55edaa2
-vendor/lib64/npidevice/libSensorsMMI.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|adac2e8a69bf77feee9b4e98bb2b3a7f0af4e332
-vendor/lib64/npidevice/libTPrawdata.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|a0d423d2d62e8f41e4cc2fe5b3a182965c6e7a22
-vendor/lib64/npidevice/libap_opt.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|0f4b0d139b266a48e110b045afb4d25e2da28f93
-vendor/lib64/npidevice/libapcomm.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|00a5f8b4d069190106ff5d99a9da1e7f93e67c8d
-vendor/lib64/npidevice/libapdeepsleep.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|03c7dec7a018133043f904507dede7544bcd66a9
-vendor/lib64/npidevice/libaudionpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|2b829e25615d3b014c76d4c791db52ecc3ae98bb
-vendor/lib64/npidevice/libbt-sprd_eut.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|3993e8c0a4483acde8ddd7ee9d5f43f705c9e38e
-vendor/lib64/npidevice/libcalinv.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|1450e0b2e1956a84f85c1294a604d446b701e4a2
-vendor/lib64/npidevice/libcharge.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|4549207795c07b8bdd13d7f1cdf0ec21eafe9a89
-vendor/lib64/npidevice/libcheckkeybox.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|c9e6e9813e2c7940d7beddf053e268af46dc7645
-vendor/lib64/npidevice/libchipid.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|f8a236b246879914bd1bfabb8b6c794160b79139
-vendor/lib64/npidevice/libcomcontrol.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|39d5ebdf086298d2cbc11d6f9ab54085d3993f8f
-vendor/lib64/npidevice/libdcxcali.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|b88a50c170fd7b2265a80e9cf3af4386c1e0b32e
-vendor/lib64/npidevice/libdynamicproduction.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|f11cf55f9b956cad05651adfb9590fa4d1441fe5
-vendor/lib64/npidevice/libftmode.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|9452ee0d6dbb5cb2ce0062e628e15d70cdfcc2fe
-vendor/lib64/npidevice/libgetcalispd.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|de1efe96ee3811e359945157d285aa1ba2e4b77d
-vendor/lib64/npidevice/libgetswpac.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|d00208a8fe0f445b6ad15ff60645d3f89fbfd755
-vendor/lib64/npidevice/libgetuid.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|110bbdfddb5df4ed7261bc6daa4c2897a71dc0e0
-vendor/lib64/npidevice/libgpio.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|9b5de20547364adf5e8b5c3316cedd6050a80381
-vendor/lib64/npidevice/libgpspc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|393480223d1b765a741a5c3e15b627a04b655b66
-vendor/lib64/npidevice/libkeypadnpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|4e67b438277869555d5a2dc548317a36bc422d4e
-vendor/lib64/npidevice/liblcdnpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|ec1725e61775452009d229590d9941473ddabeec
-vendor/lib64/npidevice/liblkvnpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|74909c1e207ae26f4ea4360c6951e381c5fc6e3c
-vendor/lib64/npidevice/libmiscdata.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|53954b90da35ee4c4a2ff91bf42d56533ede13bc
-vendor/lib64/npidevice/libnefuse.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|117a910ecc49ed747dcfac738cda22cd0afe57bd
-vendor/lib64/npidevice/libnpi_rtc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|0826fd47395a81dbccf42208bbf855a7528ffd40
-vendor/lib64/npidevice/libpartinfo.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|dd188079288e71f06c42e9fa88f8f23f876fd9b6
-vendor/lib64/npidevice/libreadfixednv.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|34b2453b5f77d32f8c04ef92ef8a0e4b054a14d8
-vendor/lib64/npidevice/librebootcmd.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|045b0a7336c7313236ecc1441d74c824ac0e7f4b
-vendor/lib64/npidevice/libsensornpi.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|9ec05626adba79927f52a242920d769e73d60b4b
-vendor/lib64/npidevice/libtsensor.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|634273d68d843e808c4bdee2098f3a6f843cdbc1
-vendor/lib64/npidevice/libtsxrawdata.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|447e1645f4153aaa527ea1e1b80cee7b2c1f58e7
-vendor/lib64/npidevice/libucpubench.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|bcd5364aaf036b8b59d1a5ed61052e4fc0b141bf
-vendor/lib64/npidevice/libufspwm.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|95728494a05840fcf443b0ed7091acf96ebd1884
-vendor/lib64/npidevice/libusbtypec.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|1ed0af504e57cd4f1ebf9d62d1901db3245623a2
-vendor/lib64/npidevice/libwifieut.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|ef7c7aa93f8d0aa2c9adf278287ba0d54e283e02
-vendor/lib64/npidevice/libylogtopc.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|3de3cf7c06dd036480c3b7a66faf2a91ecf39d5a
-vendor/lib64/npidevice/nativemmifinger.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|7d1af5d5638f76feff489651bf6df82f1cf231ce
 
 # vendor/lib64/oemlock_ca.so
 vendor/lib64/oemlock_ca.so;DISABLE_DEPS;MODULE_SUFFIX=_arctic|5ff420e284c7eeca0842718349df354134235e9e

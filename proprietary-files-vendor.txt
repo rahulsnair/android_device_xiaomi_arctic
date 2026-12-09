@@ -20,7 +20,7 @@ vendor/bin/MI_IC;MODULE_SUFFIX=_arctic|7244f717dc25758f75f3699e9230e5176ce4d0dc
 vendor/bin/MI_RIC;MODULE_SUFFIX=_arctic|3171c64840bd67c50b94e92b0afa93fbde7cc560
 
 # vendor/bin/awk
-vendor/bin/awk;MODULE=awk_vendor|ee76200c1ea189c7cd987033d2ec01991aa62674
+vendor/bin/awk;DISABLE_DEPS;MODULE=awk_vendor|ee76200c1ea189c7cd987033d2ec01991aa62674
 
 # vendor/bin/boringssl_self_test32
 vendor/bin/boringssl_self_test32;EXTRACT_ONLY|74db2d2eddbc2e1d3644507f11086e9ba05627da
@@ -74,7 +74,7 @@ vendor/bin/ffu;MODULE_SUFFIX=_arctic|474a630f3fa671196a8578cf4820a41dabcb0090
 vendor/bin/gpsd;MODULE_SUFFIX=_arctic|8ffbd00b693f68ac340f7f0b1bf0f6f7d00a54d2
 
 # vendor/bin/hw
-vendor/bin/hw/android.hardware.audio.service;MODULE=android.hardware.audio.service|7064293f1d05cf60d2fbe9190b9e47ede5a8dce8
+vendor/bin/hw/android.hardware.audio.service;DISABLE_DEPS;MODULE=android.hardware.audio.service|7064293f1d05cf60d2fbe9190b9e47ede5a8dce8
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|7c01a2d9a986e4c3329f53c3e82839602be8223b
 vendor/bin/hw/android.hardware.bluetooth@1.1-service.unisoc;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|5df1ec040a13c229ed1b62d4533bd8c657df5062
 vendor/bin/hw/android.hardware.camera.provider@2.7-service_64;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|37ed6b836cd6a0d3dc428ab8d88e0828152e0fbe
@@ -82,13 +82,13 @@ vendor/bin/hw/android.hardware.drm-service.widevine;MODULE_SUFFIX=_arctic|fdbfdd
 vendor/bin/hw/android.hardware.dumpstate-service.xiaomi;MODULE_SUFFIX=_arctic|bc9caba662cd8ede35c5fa9e31c1b63d06b342ea
 vendor/bin/hw/android.hardware.gatekeeper@1.0-service.trusty;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|57ddd1b0014ebe0f35a246f10b9c2e8d755d62ce
 vendor/bin/hw/android.hardware.graphics.allocator@4.0-service;MODULE_SUFFIX=_arctic|e53c6ea74e92da7dbe8fcf54a39b16546f7ba123
-vendor/bin/hw/android.hardware.graphics.composer@2.4-service;MODULE=android.hardware.graphics.composer@2.4-service;DISABLE_CHECKELF|67e8a57e46fbae3f767b6bcb5c2419cc715661e1
+vendor/bin/hw/android.hardware.graphics.composer@2.4-service;DISABLE_DEPS;MODULE=android.hardware.graphics.composer@2.4-service;DISABLE_CHECKELF|67e8a57e46fbae3f767b6bcb5c2419cc715661e1
 vendor/bin/hw/android.hardware.media.c2@1.1-unisoc-service;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|35cde6d55d588d2118c1cec982eff9ab44b207f2
-vendor/bin/hw/android.hardware.media.omx@1.0-service;MODULE=android.hardware.media.omx@1.0-service;DISABLE_CHECKELF|339f4ed8e11b6670e10d38072c04b91562254bdd
+vendor/bin/hw/android.hardware.media.omx@1.0-service;DISABLE_DEPS;MODULE=android.hardware.media.omx@1.0-service;DISABLE_CHECKELF|339f4ed8e11b6670e10d38072c04b91562254bdd
 vendor/bin/hw/android.hardware.neuralnetworks@aidl-service-armnn-gpu;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|7859ff799da429038c93f338416ddda03259b6d1
-vendor/bin/hw/android.hardware.nfc-service.nxp;MODULE=android.hardware.nfc-service.nxp;DISABLE_CHECKELF|b488e5d0d8080771ba50c1fbacd6e276b787cabf
+vendor/bin/hw/android.hardware.nfc-service.nxp;DISABLE_DEPS;MODULE=android.hardware.nfc-service.nxp;DISABLE_CHECKELF|b488e5d0d8080771ba50c1fbacd6e276b787cabf
 vendor/bin/hw/android.hardware.security.keymint@2.0-unisoc.service.trusty;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|04631464b2feb18beb04ff491e97446a26623329
-vendor/bin/hw/android.hardware.sensors-service.multihal;MODULE=android.hardware.sensors-service.multihal;DISABLE_CHECKELF|1995513901fd47f67587128689dc35d92fc7622b
+vendor/bin/hw/android.hardware.sensors-service.multihal;DISABLE_DEPS;MODULE=android.hardware.sensors-service.multihal;DISABLE_CHECKELF|1995513901fd47f67587128689dc35d92fc7622b
 vendor/bin/hw/android.hardware.wifi@1.0-service;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|34ba1e8c1ba7f13dfec943afffd2af850ddab283
 vendor/bin/hw/hostapd;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|653a6da8813a7bfad24f14ae19695fa7da7cf338
 vendor/bin/hw/lc_lockant;MODULE_SUFFIX=_arctic|31fe98127749999536c361e8e2a2c8b3671cc607
@@ -121,7 +121,7 @@ vendor/bin/hw/vendor.xiaomi.hardware.misys@1.0-service;MODULE_SUFFIX=_arctic|6e5
 vendor/bin/hw/vendor.xiaomi.hardware.misys@2.0-service;MODULE_SUFFIX=_arctic|b5e6ebd1b5d0cacc2e63e21f68bf369c76907513
 vendor/bin/hw/vendor.xiaomi.hardware.misys@3.0-service;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|88e377b2bb5d92be1cb40eef7061776b7c28bd0a
 vendor/bin/hw/vendor.xiaomi.hardware.misys@4.0-service;MODULE_SUFFIX=_arctic|2d79edcbd61016f981cba0ca927969934c71b434
-vendor/bin/hw/wpa_supplicant;MODULE=wpa_supplicant;DISABLE_CHECKELF|fcde8cae5e465c0c5c3a28cc6c74186afb957959
+vendor/bin/hw/wpa_supplicant;DISABLE_DEPS;MODULE=wpa_supplicant;DISABLE_CHECKELF|fcde8cae5e465c0c5c3a28cc6c74186afb957959
 
 # vendor/bin/init.insmod.sh
 vendor/bin/init.insmod.sh;EXTRACT_ONLY|7ae787be99238cf1353475582a30322cf01d0890
@@ -139,7 +139,7 @@ vendor/bin/iwpriv;MODULE_SUFFIX=_arctic|a1d7674205574ff47cfc75de37838700d546911d
 vendor/bin/lightsensor;MODULE_SUFFIX=_arctic|d75443493a6fc27d5e3ad13612a6ffe977b6cf47
 
 # vendor/bin/logwrapper
-vendor/bin/logwrapper;MODULE=logwrapper_vendor|2f695ec860af0944e0a303d18e2ceadd71ff4afb
+vendor/bin/logwrapper;DISABLE_DEPS;MODULE=logwrapper_vendor|2f695ec860af0944e0a303d18e2ceadd71ff4afb
 
 # vendor/bin/lwpsimulationdemo64
 vendor/bin/lwpsimulationdemo64;MODULE_SUFFIX=_arctic|7f25210f27bc4d0e37d2769ed6d88257cc964402
@@ -212,7 +212,7 @@ vendor/bin/region_monitor.sh;EXTRACT_ONLY|c89a3cae971563baa5d9a18497781b887071a4
 vendor/bin/rpmbserver;MODULE_SUFFIX=_arctic|2845fc11d3a28ddfc754e2a33fce7040f7d16337
 
 # vendor/bin/sh
-vendor/bin/sh;MODULE=sh_vendor|cbcdfe17914a324d6ad1e08641af8c49f14d89d8
+vendor/bin/sh;DISABLE_DEPS;MODULE=sh_vendor|cbcdfe17914a324d6ad1e08641af8c49f14d89d8
 
 # vendor/bin/speedrestrictor.sh
 vendor/bin/speedrestrictor.sh;EXTRACT_ONLY|401f0b838c8788213ae52be09e5aa75ff24fa4bb
@@ -236,10 +236,10 @@ vendor/bin/tee_rpc;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|412b104a17ef2d7e26a62b
 vendor/bin/test_ufs_swp_config;MODULE_SUFFIX=_arctic|1277ff90fbec41f2df2f032b75c3a69753e894ef
 
 # vendor/bin/toolbox
-vendor/bin/toolbox;MODULE=toolbox_vendor|5243eac1754a170b54daa27c1460806573029ad0
+vendor/bin/toolbox;DISABLE_DEPS;MODULE=toolbox_vendor|5243eac1754a170b54daa27c1460806573029ad0
 
 # vendor/bin/toybox_vendor
-vendor/bin/toybox_vendor;MODULE=toybox_vendor|dc88c375753cee897a1da660f94d5e22d387b433
+vendor/bin/toybox_vendor;DISABLE_DEPS;MODULE=toybox_vendor|dc88c375753cee897a1da660f94d5e22d387b433
 
 # vendor/bin/trafficshow.sh
 vendor/bin/trafficshow.sh;EXTRACT_ONLY|8d9b66d098d7e477923ee370cae6aba6252e6d16
@@ -257,7 +257,7 @@ vendor/bin/ufs_ffu;MODULE_SUFFIX=_arctic|5a457e5f06c07d307884ad0b4bfca6aaebfd864
 vendor/bin/uniber;MODULE_SUFFIX=_arctic|390575048aa597425f34640772a32a557fe7d976
 
 # vendor/bin/vndservicemanager
-vendor/bin/vndservicemanager;MODULE=vndservicemanager|a7d6b34ff173ba4e944cf34539d158f703084ffe
+vendor/bin/vndservicemanager;DISABLE_DEPS;MODULE=vndservicemanager|a7d6b34ff173ba4e944cf34539d158f703084ffe
 
 # vendor/bin/wcn_chr
 vendor/bin/wcn_chr;MODULE_SUFFIX=_arctic|800d041386c9cecfc33a4a90f71cb9bd1a1a1911
@@ -6932,7 +6932,7 @@ vendor/lib/android.hardware.audio@7.1-util.so;EXTRACT_ONLY|a110ee40ef4581fae43fc
 vendor/lib/android.hardware.audio@7.1.so;EXTRACT_ONLY|0d4198745e95db305af1d480619e4ce5864c01a5
 
 # vendor/lib/android.hardware.bluetooth.audio-impl.so
-vendor/lib/android.hardware.bluetooth.audio-impl.so;MODULE=android.hardware.bluetooth.audio-impl;DISABLE_CHECKELF|128d9b38408ecc2d5c660c0041b1a8f9a8891208
+vendor/lib/android.hardware.bluetooth.audio-impl.so;DISABLE_DEPS;MODULE=android.hardware.bluetooth.audio-impl;DISABLE_CHECKELF|128d9b38408ecc2d5c660c0041b1a8f9a8891208
 
 # vendor/lib/android.hardware.bluetooth.audio@2.0.so
 vendor/lib/android.hardware.bluetooth.audio@2.0.so;EXTRACT_ONLY|2b51d5fd2d31c118cedaa37c8939fc5d46ede3b7
@@ -7085,7 +7085,7 @@ vendor/lib/av-types-aidl-cpp.so;EXTRACT_ONLY|f3d19c0badece5514e31887d903ce1fdd88
 vendor/lib/btaudio_offload_if.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|7e61e0c37f4e1df6754e9d9de6cc812ae871a2eb
 
 # vendor/lib/camera.device@1.0-impl.so
-vendor/lib/camera.device@1.0-impl.so;MODULE=camera.device@1.0-impl;DISABLE_CHECKELF|ceb992782bff41a34f5c987ddf87e37bdfe8bcd0
+vendor/lib/camera.device@1.0-impl.so;DISABLE_DEPS;MODULE=camera.device@1.0-impl;DISABLE_CHECKELF|ceb992782bff41a34f5c987ddf87e37bdfe8bcd0
 
 # vendor/lib/camera.device@3.2-impl-sprd.so
 vendor/lib/camera.device@3.2-impl-sprd.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|59953af322736eeb4c24921cb4d0484126c8a87d
@@ -7115,20 +7115,20 @@ vendor/lib/egl/libGLES_mali.so;MODULE=egl_libGLES_mali_arctic;DISABLE_CHECKELF|e
 vendor/lib/framework-permission-aidl-cpp.so;EXTRACT_ONLY|bb729aa89ac540a8219775c53151c67f789416e3
 
 # vendor/lib/hw
-vendor/lib/hw/android.hardware.audio.effect@7.0-impl.so;MODULE=android.hardware.audio.effect@7.0-impl;DISABLE_CHECKELF|a28b98354ab6559d40d8eae282565a6c2ae25c72
-vendor/lib/hw/android.hardware.audio@7.1-impl.so;MODULE=android.hardware.audio@7.1-impl;DISABLE_CHECKELF|7970e7f478865506d60c2eb83efe4407a140940e
-vendor/lib/hw/android.hardware.boot@1.0-impl-1.2.so;MODULE=android.hardware.boot@1.2-impl;DISABLE_CHECKELF|4a0a8ad733e3113a8ebcaca0e30cb07f5e67b3b0
-vendor/lib/hw/android.hardware.broadcastradio@1.0-impl.so;MODULE=android.hardware.broadcastradio@1.0-impl;DISABLE_CHECKELF|7511f72c682ff305b25871790dca4c2fb2a1538c
+vendor/lib/hw/android.hardware.audio.effect@7.0-impl.so;DISABLE_DEPS;MODULE=android.hardware.audio.effect@7.0-impl;DISABLE_CHECKELF|a28b98354ab6559d40d8eae282565a6c2ae25c72
+vendor/lib/hw/android.hardware.audio@7.1-impl.so;DISABLE_DEPS;MODULE=android.hardware.audio@7.1-impl;DISABLE_CHECKELF|7970e7f478865506d60c2eb83efe4407a140940e
+vendor/lib/hw/android.hardware.boot@1.0-impl-1.2.so;DISABLE_DEPS;MODULE=android.hardware.boot@1.2-impl;DISABLE_CHECKELF|4a0a8ad733e3113a8ebcaca0e30cb07f5e67b3b0
+vendor/lib/hw/android.hardware.broadcastradio@1.0-impl.so;DISABLE_DEPS;MODULE=android.hardware.broadcastradio@1.0-impl;DISABLE_CHECKELF|7511f72c682ff305b25871790dca4c2fb2a1538c
 vendor/lib/hw/android.hardware.camera.provider@2.4-impl-sprd.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|a7146382c1f83ca0ed4eb54b4086c081ae64f602
 vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|791b9a342b8b4261cdc4eea3966fe15fbf8dcdb7
 vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|dd59073efa7e6f085f9d80362b17cd7489fe54bc
-vendor/lib/hw/android.hardware.renderscript@1.0-impl.so;MODULE=android.hardware.renderscript@1.0-impl|a7e9d5e14cf6f8cf0a480fdb9f6b986b1dec9243
-vendor/lib/hw/audio.bluetooth.default.so;MODULE=audio.bluetooth.default;DISABLE_CHECKELF|a1debe23965b7003c4d77f2b7a8a61a86e6e9577
+vendor/lib/hw/android.hardware.renderscript@1.0-impl.so;DISABLE_DEPS;MODULE=android.hardware.renderscript@1.0-impl|a7e9d5e14cf6f8cf0a480fdb9f6b986b1dec9243
+vendor/lib/hw/audio.bluetooth.default.so;DISABLE_DEPS;MODULE=audio.bluetooth.default;DISABLE_CHECKELF|a1debe23965b7003c4d77f2b7a8a61a86e6e9577
 vendor/lib/hw/audio.bluetooth.ums9230.so;MODULE_SUFFIX=_arctic|03ce7c39680f37b0db5b47e94bb4a70e0fe28e7f
-vendor/lib/hw/audio.primary.default.so;MODULE=audio.primary.default|7d584d4eca4a44cd7375c5300b07d13e29d03e5a
+vendor/lib/hw/audio.primary.default.so;DISABLE_DEPS;MODULE=audio.primary.default|7d584d4eca4a44cd7375c5300b07d13e29d03e5a
 vendor/lib/hw/audio.primary.ums9230.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|5979652dcfa3aa137a3567c42562938508154e7b
-vendor/lib/hw/audio.r_submix.default.so;MODULE=audio.r_submix.default|8ca0ac87df0cc0bf93c0638e18b0bd8511a10e6c
-vendor/lib/hw/audio.usb.default.so;MODULE=audio.usb.default;DISABLE_CHECKELF|30186e4e2bc516d1aa3c0b840231a999ef778f1d
+vendor/lib/hw/audio.r_submix.default.so;DISABLE_DEPS;MODULE=audio.r_submix.default|8ca0ac87df0cc0bf93c0638e18b0bd8511a10e6c
+vendor/lib/hw/audio.usb.default.so;DISABLE_DEPS;MODULE=audio.usb.default;DISABLE_CHECKELF|30186e4e2bc516d1aa3c0b840231a999ef778f1d
 vendor/lib/hw/bootctrl.default.so;EXTRACT_ONLY|19ce381fa180430574a8f7bc95da0f03ee73c7f4
 vendor/lib/hw/camera.unisoc.so;MODULE_SUFFIX=_arctic|8ade96affc66b9787d8d912b8dc8d0cb041feb17
 vendor/lib/hw/displayfeature.default.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|63a99bdd8cc83a58a47c7915d820ef04946f1b28
@@ -7140,8 +7140,8 @@ vendor/lib/hw/hwcomposer.unisoc.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|b4919d
 vendor/lib/hw/libfsm_sdg_hal.so;MODULE_SUFFIX=_arctic|0f06f9ea51f7a46947186e3d3041c5997732148f
 vendor/lib/hw/liblowi_wifihal.so;MODULE_SUFFIX=_arctic|a6a436740067855340aa16b0309dbc825335239e
 vendor/lib/hw/libwifi-hal-unisoc.so;MODULE_SUFFIX=_arctic|70d2cae4f4925d4ba3000da2772f90681ea51578
-vendor/lib/hw/local_time.default.so;MODULE=local_time.default|e79b0c3ed8a2da94e533d375ac2634c16efc9a35
-vendor/lib/hw/power.default.so;MODULE=power.default|450a318db4a5b2dc88141347c9397e16c82e295a
+vendor/lib/hw/local_time.default.so;DISABLE_DEPS;MODULE=local_time.default|e79b0c3ed8a2da94e533d375ac2634c16efc9a35
+vendor/lib/hw/power.default.so;DISABLE_DEPS;MODULE=power.default|450a318db4a5b2dc88141347c9397e16c82e295a
 vendor/lib/hw/unisoc.bootctrl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|189382138446ac19016dae0b567937357c00a5bc
 vendor/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so;MODULE_SUFFIX=_arctic|cc395e64d5aa02859543a4a5fdf7b644a10a2412
 vendor/lib/hw/vendor.sprd.hardware.thermal@2.0-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|e254c060d5c2eabc15496bca9ad9eadbd7de2ef5
@@ -7152,7 +7152,7 @@ vendor/lib/hw/vendor.xiaomi.hardware.misys@1.0-impl.so;MODULE_SUFFIX=_arctic|671
 vendor/lib/hw/vendor.xiaomi.hardware.misys@2.0-impl.so;MODULE_SUFFIX=_arctic|aedaab1a86aaccc44706593c1b112866c502f86a
 vendor/lib/hw/vendor.xiaomi.hardware.misys@3.0-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|d8138db6c3ef090a0296b752a4c878cd7212352b
 vendor/lib/hw/vendor.xiaomi.hardware.misys@4.0-impl.so;MODULE_SUFFIX=_arctic|adece753d9d5e18d154aafe12e08c5fb5d21c178
-vendor/lib/hw/vibrator.default.so;MODULE=vibrator.default|aa302c5f8add51ead97d37b8140ca0317f951ffa
+vendor/lib/hw/vibrator.default.so;DISABLE_DEPS;MODULE=vibrator.default|aa302c5f8add51ead97d37b8140ca0317f951ffa
 
 # vendor/lib/lib3axmltobin.so
 vendor/lib/lib3axmltobin.so;MODULE_SUFFIX=_arctic|9d9c5f195af0592a5d507653d6ac0c6a62e08f8b
@@ -7263,7 +7263,7 @@ vendor/lib/libavservices_minijail.so;EXTRACT_ONLY|95621c4fa0a4a705d3ed5267ba232d
 vendor/lib/libavutil-57.so;MODULE_SUFFIX=_arctic|302b0c6949284c89505062104dc090c97346d95a
 
 # vendor/lib/libbluetooth_audio_session.so
-vendor/lib/libbluetooth_audio_session.so;MODULE=libbluetooth_audio_session;DISABLE_CHECKELF|d230757ecb76906407135d359b79a208f74dbd59
+vendor/lib/libbluetooth_audio_session.so;DISABLE_DEPS;MODULE=libbluetooth_audio_session;DISABLE_CHECKELF|d230757ecb76906407135d359b79a208f74dbd59
 
 # vendor/lib/libbluetooth_audio_session_aidl.so
 vendor/lib/libbluetooth_audio_session_aidl.so;EXTRACT_ONLY|7f63e18a0c4d005d3db85afc0d8b8a396e566201
@@ -7347,7 +7347,7 @@ vendor/lib/libcamcommon.so;MODULE_SUFFIX=_arctic|26a60294a1beafa4058b1dce293f2e0
 vendor/lib/libcamdfa.so;MODULE_SUFFIX=_arctic|f84dbacd96f4deff8e953a8302db02fb6b3fdafa
 
 # vendor/lib/libcamera2ndk_vendor.so
-vendor/lib/libcamera2ndk_vendor.so;MODULE=libcamera2ndk_vendor;DISABLE_CHECKELF|823cc56c0f8eb2a5153161cc109fa73098a6d55e
+vendor/lib/libcamera2ndk_vendor.so;DISABLE_DEPS;MODULE=libcamera2ndk_vendor;DISABLE_CHECKELF|823cc56c0f8eb2a5153161cc109fa73098a6d55e
 
 # vendor/lib/libcamevent.so
 vendor/lib/libcamevent.so;MODULE_SUFFIX=_arctic|efa7ff8caed0cef69f477601c9c1f52a7dc727fb
@@ -7485,7 +7485,7 @@ vendor/lib/libdisplayfeatureservice.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|7b
 vendor/lib/libdrm.so;EXTRACT_ONLY|f456afce6ffce43f2a325a57610d1b3c7eb17cd7
 
 # vendor/lib/libeffects.so
-vendor/lib/libeffects.so;MODULE=libeffects;DISABLE_CHECKELF|0a0e3912f1d45154f65353677ccc059be959b85b
+vendor/lib/libeffects.so;DISABLE_DEPS;MODULE=libeffects;DISABLE_CHECKELF|0a0e3912f1d45154f65353677ccc059be959b85b
 
 # vendor/lib/libeffectsconfig.so
 vendor/lib/libeffectsconfig.so;EXTRACT_ONLY|ded0c4f316a212e24cd127d0861b0bfa8393c51a
@@ -7536,7 +7536,7 @@ vendor/lib/libhidparser_sensor.so;MODULE_SUFFIX=_arctic|73ffb7828c21581c3ceb970f
 vendor/lib/libhwbinder.so;EXTRACT_ONLY|80a3a51d9716cf1a5952fbc1984264a034fd195b
 
 # vendor/lib/libhwc2on1adapter.so
-vendor/lib/libhwc2on1adapter.so;MODULE=libhwc2on1adapter|821afd968a855cef54f07189d2a11b68eeae862a
+vendor/lib/libhwc2on1adapter.so;DISABLE_DEPS;MODULE=libhwc2on1adapter|821afd968a855cef54f07189d2a11b68eeae862a
 
 # vendor/lib/libidispatch.so
 vendor/lib/libidispatch.so;MODULE_SUFFIX=_arctic|fd866ac4fa3ff36deb0c6113645f82ceb8c217d2
@@ -7671,7 +7671,7 @@ vendor/lib/libmotiondetect.so;MODULE_SUFFIX=_arctic|710792131e6abb22efd3e458121d
 vendor/lib/libmulticam.so;MODULE_SUFFIX=_arctic|65eae785466970ccddfae024adeb50a80cbf8947
 
 # vendor/lib/libnbaio_mono.so
-vendor/lib/libnbaio_mono.so;MODULE=libnbaio_mono|33b25c5af74a2f5f5441ce2cec68a335fd6026b1
+vendor/lib/libnbaio_mono.so;DISABLE_DEPS;MODULE=libnbaio_mono|33b25c5af74a2f5f5441ce2cec68a335fd6026b1
 
 # vendor/lib/libomx_MF2SF_sw_sprd.so
 vendor/lib/libomx_MF2SF_sw_sprd.so;MODULE_SUFFIX=_arctic|c33d65a62e60ca901837ba4bff60ceb1f209eed2
@@ -7773,7 +7773,7 @@ vendor/lib/libril-private.so;MODULE_SUFFIX=_arctic|c77a7428410a8826726f11e4c93a9
 vendor/lib/librilcore.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|daadb8359b885d87816dc29a7d6e0c76f7bcfd45
 
 # vendor/lib/librilutils.so
-vendor/lib/librilutils.so;MODULE=librilutils|bda2351ce20b9dae83cd94f50158185caac87bd0
+vendor/lib/librilutils.so;DISABLE_DEPS;MODULE=librilutils|bda2351ce20b9dae83cd94f50158185caac87bd0
 
 # vendor/lib/librpmbclient.so
 vendor/lib/librpmbclient.so;MODULE_SUFFIX=_arctic|8a163c02d2d4abc2464b43ecb2963170f1317488
@@ -7788,7 +7788,7 @@ vendor/lib/libsecrpmbdata_platform.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|ba3
 vendor/lib/libsecure_backup_ca.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|dcd856c7ac1933481231ad8e50026cfc1853ab99
 
 # vendor/lib/libsensorndkbridge.so
-vendor/lib/libsensorndkbridge.so;MODULE=libsensorndkbridge;DISABLE_CHECKELF|4e5c374efc30dbf3c291ba2e4785060fdde1f3b6
+vendor/lib/libsensorndkbridge.so;DISABLE_DEPS;MODULE=libsensorndkbridge;DISABLE_CHECKELF|4e5c374efc30dbf3c291ba2e4785060fdde1f3b6
 
 # vendor/lib/libsfplugin_ccodec_utils.so
 vendor/lib/libsfplugin_ccodec_utils.so;EXTRACT_ONLY|ed1788571c3c88a617782956eede763a7e2eba28
@@ -8025,13 +8025,13 @@ vendor/lib/libtensorflowlite_c.so;EXTRACT_ONLY|ace26eb6b5de5644c0bf72d1061b58dfa
 vendor/lib/libtinyalsa.so;EXTRACT_ONLY|f2300e87337ef926f3bbb90b9269d4dd3e45ed96
 
 # vendor/lib/libtinycompress.so
-vendor/lib/libtinycompress.so;MODULE=libtinycompress|86b2b3bf6a1300bad716bfb5aec0c0153d75273d
+vendor/lib/libtinycompress.so;DISABLE_DEPS;MODULE=libtinycompress|86b2b3bf6a1300bad716bfb5aec0c0153d75273d
 
 # vendor/lib/libtinycompress_unisoc.so
 vendor/lib/libtinycompress_unisoc.so;MODULE_SUFFIX=_arctic|0a1acbd108230b8d95f8f6fc2d9c067e8a9637da
 
 # vendor/lib/libtinyxml.so
-vendor/lib/libtinyxml.so;MODULE=libtinyxml|8a249ad5bde442ebc06c6e5e551c3f56ddf96593
+vendor/lib/libtinyxml.so;DISABLE_DEPS;MODULE=libtinyxml|8a249ad5bde442ebc06c6e5e551c3f56ddf96593
 
 # vendor/lib/libtrusty.so
 vendor/lib/libtrusty.so;EXTRACT_ONLY|d00f9be1823018ca66d78a2bcfdaaf1d812d91df
@@ -8100,7 +8100,7 @@ vendor/lib/libvsp_ca.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|eabebc210ee475117
 vendor/lib/libwcn-vendor.so;MODULE_SUFFIX=_arctic|741b59246529762eb484ab8648dafb0937f01d41
 
 # vendor/lib/libwpa_client.so
-vendor/lib/libwpa_client.so;MODULE=libwpa_client|a4aef747e3250295d68474621ef6c65598a4931a
+vendor/lib/libwpa_client.so;DISABLE_DEPS;MODULE=libwpa_client|a4aef747e3250295d68474621ef6c65598a4931a
 
 # vendor/lib/libwvaidl.so
 vendor/lib/libwvaidl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|056dea43ddf6cb557f92737a8b1d9214bb60ee74
@@ -8132,10 +8132,10 @@ vendor/lib/lwpPolicy/libcamSRSP.so;MODULE_SUFFIX=_arctic|9d53828dc07667e7cf67ee9
 vendor/lib/lwpPolicy/libcamVMRPP.so;MODULE_SUFFIX=_arctic|cf0a6d3a5125dce6a3113c8b1b627cc5b3a28a90
 
 # vendor/lib/mediacas
-vendor/lib/mediacas/libclearkeycasplugin.so;MODULE=libclearkeycasplugin;DISABLE_CHECKELF|7255fa854ada0e1aa51df3979efd28e730c53bb3
+vendor/lib/mediacas/libclearkeycasplugin.so;DISABLE_DEPS;MODULE=libclearkeycasplugin;DISABLE_CHECKELF|7255fa854ada0e1aa51df3979efd28e730c53bb3
 
 # vendor/lib/mediadrm
-vendor/lib/mediadrm/libdrmclearkeyplugin.so;MODULE=libdrmclearkeyplugin|e1aedcb36dfd17b7eb9b2803e68bba0649ae08a8
+vendor/lib/mediadrm/libdrmclearkeyplugin.so;DISABLE_DEPS;MODULE=libdrmclearkeyplugin|e1aedcb36dfd17b7eb9b2803e68bba0649ae08a8
 
 # vendor/lib/oemlock_ca.so
 vendor/lib/oemlock_ca.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|9493cf1ea4f17aa70c668b980fecd704f3e9a0ed
@@ -8157,14 +8157,14 @@ vendor/lib/soundfx/libaudiopreprocessing.so;EXTRACT_ONLY|3903a6193d1a9a6777b5ffc
 vendor/lib/soundfx/libbundlewrapper.so;EXTRACT_ONLY|17d3a7aeb2578fc7f32201e6935211df78fd3935
 vendor/lib/soundfx/libbundlewrapper2.so;MODULE_SUFFIX=_arctic|7a759d240e1be9b2127616874c8833104d62dcab
 vendor/lib/soundfx/libdownmix.so;EXTRACT_ONLY|1b2255a1855a590133457946a650c53207d895bc
-vendor/lib/soundfx/libdynproc.so;MODULE=libdynproc|58f5fc91c041bd5a483c948b70d9a7ce9aa17116
-vendor/lib/soundfx/libeffectproxy.so;MODULE=libeffectproxy|4a643741ca40c2037927910bb43f87035cd1cb26
-vendor/lib/soundfx/libhapticgenerator.so;MODULE=libhapticgenerator|e005cc59df7a9f1cbfa7abc04472b98ed54d279b
-vendor/lib/soundfx/libldnhncr.so;MODULE=libldnhncr|7829e160b8a607953a8e9a512123b185f7f05132
+vendor/lib/soundfx/libdynproc.so;DISABLE_DEPS;MODULE=libdynproc|58f5fc91c041bd5a483c948b70d9a7ce9aa17116
+vendor/lib/soundfx/libeffectproxy.so;DISABLE_DEPS;MODULE=libeffectproxy|4a643741ca40c2037927910bb43f87035cd1cb26
+vendor/lib/soundfx/libhapticgenerator.so;DISABLE_DEPS;MODULE=libhapticgenerator|e005cc59df7a9f1cbfa7abc04472b98ed54d279b
+vendor/lib/soundfx/libldnhncr.so;DISABLE_DEPS;MODULE=libldnhncr|7829e160b8a607953a8e9a512123b185f7f05132
 vendor/lib/soundfx/libreverbwrapper.so;EXTRACT_ONLY|138c3daf457e760cdc9a141024de34f338c7e1aa
 vendor/lib/soundfx/libunisocspatialaudio.so;MODULE_SUFFIX=_arctic|ddec3a9630d54022d8356a3dddceca780a351979
 vendor/lib/soundfx/libunisocvoiceprocessing.so;MODULE_SUFFIX=_arctic|4395279f7d3b9f4c39b8a4acbbe9feef79be70f8
-vendor/lib/soundfx/libvisualizer.so;MODULE=libvisualizer|3701edc8400f486e3ac8fe3823dcaa72f78bc439
+vendor/lib/soundfx/libvisualizer.so;DISABLE_DEPS;MODULE=libvisualizer|3701edc8400f486e3ac8fe3823dcaa72f78bc439
 
 # vendor/lib/vendor.sprd.algoservice@1.0.so
 vendor/lib/vendor.sprd.algoservice@1.0.so;MODULE_SUFFIX=_arctic|b43fc005403875b5a86f31d0b94f3296db49a585
@@ -8323,7 +8323,7 @@ vendor/lib64/android.hardware.biometrics.face-V2-ndk.so;EXTRACT_ONLY|f54d4f5fffc
 vendor/lib64/android.hardware.biometrics.fingerprint-V2-ndk.so;EXTRACT_ONLY|9d08164217f001c77d5f6e590b40c8385a639c59
 
 # vendor/lib64/android.hardware.bluetooth.audio-impl.so
-vendor/lib64/android.hardware.bluetooth.audio-impl.so;MODULE=android.hardware.bluetooth.audio-impl;DISABLE_CHECKELF|d951e9fff87f280049d6deaa67edfea91f8e64ca
+vendor/lib64/android.hardware.bluetooth.audio-impl.so;DISABLE_DEPS;MODULE=android.hardware.bluetooth.audio-impl;DISABLE_CHECKELF|d951e9fff87f280049d6deaa67edfea91f8e64ca
 
 # vendor/lib64/android.hardware.bluetooth.audio@2.0.so
 vendor/lib64/android.hardware.bluetooth.audio@2.0.so;EXTRACT_ONLY|064ceb567cea4c5ed217c63745b01cd58e3d1962
@@ -8590,7 +8590,7 @@ vendor/lib64/av-types-aidl-cpp.so;EXTRACT_ONLY|1936b38171ef3ad074c2090c9ea7d7450
 vendor/lib64/btaudio_offload_if.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|093eddd26503b67bbd837eb5d50344a4c82f0314
 
 # vendor/lib64/camera.device@1.0-impl.so
-vendor/lib64/camera.device@1.0-impl.so;MODULE=camera.device@1.0-impl;DISABLE_CHECKELF|01686a18508e3037cc430f89d1ccb686586e1857
+vendor/lib64/camera.device@1.0-impl.so;DISABLE_DEPS;MODULE=camera.device@1.0-impl;DISABLE_CHECKELF|01686a18508e3037cc430f89d1ccb686586e1857
 
 # vendor/lib64/camera.device@3.2-impl-sprd.so
 vendor/lib64/camera.device@3.2-impl-sprd.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|8c16f0a6c79f914592f32746371fcb90f627e7ea
@@ -8644,19 +8644,19 @@ vendor/lib64/egl/libGLES_mali.so;MODULE=egl_libGLES_mali_arctic;DISABLE_CHECKELF
 vendor/lib64/framework-permission-aidl-cpp.so;EXTRACT_ONLY|d9d26cb498e5058ecf72b9e16ee1140b4064d9a2
 
 # vendor/lib64/hw
-vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so;MODULE=android.hardware.audio.effect@7.0-impl;DISABLE_CHECKELF|ff487ff5fb5ac73c1640a43484ab1beb4684647e
-vendor/lib64/hw/android.hardware.audio@7.1-impl.so;MODULE=android.hardware.audio@7.1-impl;DISABLE_CHECKELF|3cb5241476d6ae2901214adde66f3b735378ea25
-vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2.so;MODULE=android.hardware.boot@1.2-impl;DISABLE_CHECKELF|946094c85940b660edfc17df419f3b1c7666deea
-vendor/lib64/hw/android.hardware.broadcastradio@1.0-impl.so;MODULE=android.hardware.broadcastradio@1.0-impl;DISABLE_CHECKELF|0b4efa427aee52260c88e0886fa00f584e7cdfd3
+vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so;DISABLE_DEPS;MODULE=android.hardware.audio.effect@7.0-impl;DISABLE_CHECKELF|ff487ff5fb5ac73c1640a43484ab1beb4684647e
+vendor/lib64/hw/android.hardware.audio@7.1-impl.so;DISABLE_DEPS;MODULE=android.hardware.audio@7.1-impl;DISABLE_CHECKELF|3cb5241476d6ae2901214adde66f3b735378ea25
+vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2.so;DISABLE_DEPS;MODULE=android.hardware.boot@1.2-impl;DISABLE_CHECKELF|946094c85940b660edfc17df419f3b1c7666deea
+vendor/lib64/hw/android.hardware.broadcastradio@1.0-impl.so;DISABLE_DEPS;MODULE=android.hardware.broadcastradio@1.0-impl;DISABLE_CHECKELF|0b4efa427aee52260c88e0886fa00f584e7cdfd3
 vendor/lib64/hw/android.hardware.camera.provider@2.4-impl-sprd.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|cadcac3163162f5f88886e569a61e8c23598f289
 vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl-arm.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|2130164a71ebc3d6feb99cbdb6946fff5da03724
 vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-arm.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|89c25de27e89bc4ec1a5d70caf7803b0df69f400
-vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so;MODULE=android.hardware.renderscript@1.0-impl|60aaea725d44ca99329784f1c9f5b2194c9e185c
-vendor/lib64/hw/audio.bluetooth.default.so;MODULE=audio.bluetooth.default;DISABLE_CHECKELF|a5223d673223b3cccabf1d5382fe6f215f38960d
+vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so;DISABLE_DEPS;MODULE=android.hardware.renderscript@1.0-impl|60aaea725d44ca99329784f1c9f5b2194c9e185c
+vendor/lib64/hw/audio.bluetooth.default.so;DISABLE_DEPS;MODULE=audio.bluetooth.default;DISABLE_CHECKELF|a5223d673223b3cccabf1d5382fe6f215f38960d
 vendor/lib64/hw/audio.bluetooth.ums9230.so;MODULE_SUFFIX=_arctic|654e687aa4b820a29c3f14d8cf28e88a83364ae7
-vendor/lib64/hw/audio.primary.default.so;MODULE=audio.primary.default|82bae5068c7dc1b88bca9a14550920fe5ea41468
-vendor/lib64/hw/audio.r_submix.default.so;MODULE=audio.r_submix.default|c3ef4d469fd0ae8dfb5114be58324a40fd0c2e11
-vendor/lib64/hw/audio.usb.default.so;MODULE=audio.usb.default;DISABLE_CHECKELF|4a02b169364b37fbaa7afc33d38a14247997a9a9
+vendor/lib64/hw/audio.primary.default.so;DISABLE_DEPS;MODULE=audio.primary.default|82bae5068c7dc1b88bca9a14550920fe5ea41468
+vendor/lib64/hw/audio.r_submix.default.so;DISABLE_DEPS;MODULE=audio.r_submix.default|c3ef4d469fd0ae8dfb5114be58324a40fd0c2e11
+vendor/lib64/hw/audio.usb.default.so;DISABLE_DEPS;MODULE=audio.usb.default;DISABLE_CHECKELF|4a02b169364b37fbaa7afc33d38a14247997a9a9
 vendor/lib64/hw/bootctrl.default.so;EXTRACT_ONLY|1ef8864099d4df839888c656fef80a8abe073449
 vendor/lib64/hw/camera.unisoc.so;MODULE_SUFFIX=_arctic|c212c18092f3959e10273cd12b5d454e9eb11a49
 vendor/lib64/hw/displayfeature.default.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|3e9bd50178a8433693c1964785406c81f5e0c38b
@@ -8671,8 +8671,8 @@ vendor/lib64/hw/hwcomposer.unisoc.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|9d47
 vendor/lib64/hw/libfsm_sdg_hal.so;MODULE_SUFFIX=_arctic|5fa60782cf1413d1ab3171dbfc63ffec15822991
 vendor/lib64/hw/liblowi_wifihal.so;MODULE_SUFFIX=_arctic|2a074200362791260a1a171f12ce537da8cd3d2c
 vendor/lib64/hw/libwifi-hal-unisoc.so;MODULE_SUFFIX=_arctic|61d8a4dc56e2974f4aa0ed5846b60dd6014b111e
-vendor/lib64/hw/local_time.default.so;MODULE=local_time.default|3f8ccb78d6b8d8b1c4ed4ee132877a0ad575a87a
-vendor/lib64/hw/power.default.so;MODULE=power.default|981c0111206b141c1ebc13434436f718ef8a95d4
+vendor/lib64/hw/local_time.default.so;DISABLE_DEPS;MODULE=local_time.default|3f8ccb78d6b8d8b1c4ed4ee132877a0ad575a87a
+vendor/lib64/hw/power.default.so;DISABLE_DEPS;MODULE=power.default|981c0111206b141c1ebc13434436f718ef8a95d4
 vendor/lib64/hw/unisoc.bootctrl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|a948cf1f76af321537e0ea62acc3ce22cb1ad697
 vendor/lib64/hw/vendor.sprd.hardware.connmgr@1.0-impl.so;MODULE_SUFFIX=_arctic|c43773d90b96346e7bb55bc74bfe1f5158a2e0d7
 vendor/lib64/hw/vendor.sprd.hardware.thermal@2.0-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|2503de732d9d4ea1b29c34d51df4f4587c6e318a
@@ -8683,7 +8683,7 @@ vendor/lib64/hw/vendor.xiaomi.hardware.misys@1.0-impl.so;MODULE_SUFFIX=_arctic|5
 vendor/lib64/hw/vendor.xiaomi.hardware.misys@2.0-impl.so;MODULE_SUFFIX=_arctic|24490c4cfff6f0129315edb3e9639dec7621beca
 vendor/lib64/hw/vendor.xiaomi.hardware.misys@3.0-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|6133aba4c4127b162f159a3a76c24012f5899c69
 vendor/lib64/hw/vendor.xiaomi.hardware.misys@4.0-impl.so;MODULE_SUFFIX=_arctic|be899fe88f4d4d4656edabee8c6011a735dfbb8d
-vendor/lib64/hw/vibrator.default.so;MODULE=vibrator.default|2ff8d8239e75c366348871bfad22a985ae7b5447
+vendor/lib64/hw/vibrator.default.so;DISABLE_DEPS;MODULE=vibrator.default|2ff8d8239e75c366348871bfad22a985ae7b5447
 
 # vendor/lib64/lib3axmltobin.so
 vendor/lib64/lib3axmltobin.so;MODULE_SUFFIX=_arctic|51352c5dc86b9e8a0c205531c148f5092df03981
@@ -8800,7 +8800,7 @@ vendor/lib64/libavutil-57.so;MODULE_SUFFIX=_arctic|619f498f96460deec87eb0a95a0bb
 vendor/lib64/libbinderdebug.so;EXTRACT_ONLY|40ed2d82ae4b195457c4f1b77d068bcd9e6a9811
 
 # vendor/lib64/libbluetooth_audio_session.so
-vendor/lib64/libbluetooth_audio_session.so;MODULE=libbluetooth_audio_session;DISABLE_CHECKELF|af83109b539175e42177c0c6a6a0a740121d7edb
+vendor/lib64/libbluetooth_audio_session.so;DISABLE_DEPS;MODULE=libbluetooth_audio_session;DISABLE_CHECKELF|af83109b539175e42177c0c6a6a0a740121d7edb
 
 # vendor/lib64/libbluetooth_audio_session_aidl.so
 vendor/lib64/libbluetooth_audio_session_aidl.so;EXTRACT_ONLY|f4f12318534c02d6d869c30929e02308fbf85d42
@@ -8881,7 +8881,7 @@ vendor/lib64/libcamcommon.so;MODULE_SUFFIX=_arctic|a6966277a832f38c7d830ebb4bce0
 vendor/lib64/libcamdfa.so;MODULE_SUFFIX=_arctic|dfa87b23b7119ab7ee9d47cd31d6d964de7b15f2
 
 # vendor/lib64/libcamera2ndk_vendor.so
-vendor/lib64/libcamera2ndk_vendor.so;MODULE=libcamera2ndk_vendor;DISABLE_CHECKELF|574130febc48cb51ebcc5e8641d764161464338f
+vendor/lib64/libcamera2ndk_vendor.so;DISABLE_DEPS;MODULE=libcamera2ndk_vendor;DISABLE_CHECKELF|574130febc48cb51ebcc5e8641d764161464338f
 
 # vendor/lib64/libcamevent.so
 vendor/lib64/libcamevent.so;MODULE_SUFFIX=_arctic|33189329c6dcbefea0d501481686ed51fa3145b7
@@ -8968,7 +8968,7 @@ vendor/lib64/libdisplayfeatureservice.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|
 vendor/lib64/libdrm.so;EXTRACT_ONLY|5972647349c2d4c200d6caa810b24c99c200820a
 
 # vendor/lib64/libeffects.so
-vendor/lib64/libeffects.so;MODULE=libeffects;DISABLE_CHECKELF|a731c3a3f9f7eff162db912bcb9a6e28d486a0b9
+vendor/lib64/libeffects.so;DISABLE_DEPS;MODULE=libeffects;DISABLE_CHECKELF|a731c3a3f9f7eff162db912bcb9a6e28d486a0b9
 
 # vendor/lib64/libeffectsconfig.so
 vendor/lib64/libeffectsconfig.so;EXTRACT_ONLY|fe2852dcf05a68a6cec49268ba64a34862685fb6
@@ -9031,7 +9031,7 @@ vendor/lib64/libhidparser_sensor.so;MODULE_SUFFIX=_arctic|57baa6494ab3ff7bb5b61a
 vendor/lib64/libhwbinder.so;EXTRACT_ONLY|1badf809d6c26053335fc65bdb3b431df522b05f
 
 # vendor/lib64/libhwc2on1adapter.so
-vendor/lib64/libhwc2on1adapter.so;MODULE=libhwc2on1adapter|4d287dde51739262570641bf13518d5c28f790e8
+vendor/lib64/libhwc2on1adapter.so;DISABLE_DEPS;MODULE=libhwc2on1adapter|4d287dde51739262570641bf13518d5c28f790e8
 
 # vendor/lib64/libhwc2onfbadapter.so
 vendor/lib64/libhwc2onfbadapter.so;EXTRACT_ONLY|c764a797c72276195f06da1f248b23497c6fc52f
@@ -9208,7 +9208,7 @@ vendor/lib64/libmt_trusty.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|c58260bceaa2
 vendor/lib64/libmulticam.so;MODULE_SUFFIX=_arctic|4dc97628a5e202797564c8c17a77800f64634655
 
 # vendor/lib64/libnbaio_mono.so
-vendor/lib64/libnbaio_mono.so;MODULE=libnbaio_mono|d12f46ff44fb7730d0945a55b6c262936dbd0fa2
+vendor/lib64/libnbaio_mono.so;DISABLE_DEPS;MODULE=libnbaio_mono|d12f46ff44fb7730d0945a55b6c262936dbd0fa2
 
 # vendor/lib64/libomx_MF2SF_sw_sprd.so
 vendor/lib64/libomx_MF2SF_sw_sprd.so;MODULE_SUFFIX=_arctic|be8b9706f58d7db41c2da9d363cfac9822ef678a
@@ -9313,7 +9313,7 @@ vendor/lib64/libril-private.so;MODULE_SUFFIX=_arctic|1f2a141c0485dbd4a741bebfd72
 vendor/lib64/librilcore.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|501b84ca5c9a6e6933d012af8d8b3b5186ec325a
 
 # vendor/lib64/librilutils.so
-vendor/lib64/librilutils.so;MODULE=librilutils|b3c33d4db8bafc057322f74f1f0cca9437a6a8a0
+vendor/lib64/librilutils.so;DISABLE_DEPS;MODULE=librilutils|b3c33d4db8bafc057322f74f1f0cca9437a6a8a0
 
 # vendor/lib64/librpmbclient.so
 vendor/lib64/librpmbclient.so;MODULE_SUFFIX=_arctic|e83318d5289663d8dc9e63125e186163f9428be0
@@ -9328,7 +9328,7 @@ vendor/lib64/libsecrpmbdata_platform.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|a
 vendor/lib64/libsecure_backup_ca.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|67afe62ca3173825c32852e08df48192f3ccacd8
 
 # vendor/lib64/libsensorndkbridge.so
-vendor/lib64/libsensorndkbridge.so;MODULE=libsensorndkbridge;DISABLE_CHECKELF|850979012af3ab3984fa7e026ba078ef19f87db3
+vendor/lib64/libsensorndkbridge.so;DISABLE_DEPS;MODULE=libsensorndkbridge;DISABLE_CHECKELF|850979012af3ab3984fa7e026ba078ef19f87db3
 
 # vendor/lib64/libsfplugin_ccodec_utils.so
 vendor/lib64/libsfplugin_ccodec_utils.so;EXTRACT_ONLY|2822eb8455c5f399004e1f5ddd747120561e219c
@@ -9577,13 +9577,13 @@ vendor/lib64/libtextclassifier_hash.so;EXTRACT_ONLY|f33587066510a0291fcc8a0af6e6
 vendor/lib64/libtinyalsa.so;EXTRACT_ONLY|ad7735e9ef386ee056f05be6f2a994268c6bc5da
 
 # vendor/lib64/libtinycompress.so
-vendor/lib64/libtinycompress.so;MODULE=libtinycompress|d96a3c0e91e270d3196d7582a31ed2d1df4c2bd4
+vendor/lib64/libtinycompress.so;DISABLE_DEPS;MODULE=libtinycompress|d96a3c0e91e270d3196d7582a31ed2d1df4c2bd4
 
 # vendor/lib64/libtinycompress_unisoc.so
 vendor/lib64/libtinycompress_unisoc.so;MODULE_SUFFIX=_arctic|4e3f53ceef955eec69782c6ea156740f75d4085a
 
 # vendor/lib64/libtinyxml.so
-vendor/lib64/libtinyxml.so;MODULE=libtinyxml|d7cf6f50b462a9f9dec3b914dfe508c813094daf
+vendor/lib64/libtinyxml.so;DISABLE_DEPS;MODULE=libtinyxml|d7cf6f50b462a9f9dec3b914dfe508c813094daf
 
 # vendor/lib64/libtrusty.so
 vendor/lib64/libtrusty.so;EXTRACT_ONLY|2b8a6c0052c229642d2fc14942ea04a20aabe7bc
@@ -9628,10 +9628,10 @@ vendor/lib64/libvsp_ca.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|1016a0d3c022cb8
 vendor/lib64/libwcn-vendor.so;MODULE_SUFFIX=_arctic|341069537f1e6b83752059ba86fff53e83ab7127
 
 # vendor/lib64/libwifi-hal.so
-vendor/lib64/libwifi-hal.so;MODULE=libwifi-hal|dff8f40dd2a37fd065572df27f8c3964a25bbbc9
+vendor/lib64/libwifi-hal.so;DISABLE_DEPS;MODULE=libwifi-hal|dff8f40dd2a37fd065572df27f8c3964a25bbbc9
 
 # vendor/lib64/libwpa_client.so
-vendor/lib64/libwpa_client.so;MODULE=libwpa_client|cf9d2ee9bfc92842fbf50901460564c6b172920c
+vendor/lib64/libwpa_client.so;DISABLE_DEPS;MODULE=libwpa_client|cf9d2ee9bfc92842fbf50901460564c6b172920c
 
 # vendor/lib64/libwvkeybox.so
 vendor/lib64/libwvkeybox.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|56837e42e5199d0022d2124a942a262bf8cced1a
@@ -9660,10 +9660,10 @@ vendor/lib64/lwpPolicy/libcamSRSP.so;MODULE_SUFFIX=_arctic|3a9ae81f0ac49426ffdee
 vendor/lib64/lwpPolicy/libcamVMRPP.so;MODULE_SUFFIX=_arctic|b3fbfe6d32c0100a76402db64c1d47327d3094c8
 
 # vendor/lib64/mediacas
-vendor/lib64/mediacas/libclearkeycasplugin.so;MODULE=libclearkeycasplugin;DISABLE_CHECKELF|b3e8002c0e7983c144c3c55d63c8529476b37300
+vendor/lib64/mediacas/libclearkeycasplugin.so;DISABLE_DEPS;MODULE=libclearkeycasplugin;DISABLE_CHECKELF|b3e8002c0e7983c144c3c55d63c8529476b37300
 
 # vendor/lib64/mediadrm
-vendor/lib64/mediadrm/libdrmclearkeyplugin.so;MODULE=libdrmclearkeyplugin|53b76d4d9f99c3bdbb9869231ff8bdc8ac6156ff
+vendor/lib64/mediadrm/libdrmclearkeyplugin.so;DISABLE_DEPS;MODULE=libdrmclearkeyplugin|53b76d4d9f99c3bdbb9869231ff8bdc8ac6156ff
 
 # vendor/lib64/nfc_nci_nxp_snxxx.so
 vendor/lib64/nfc_nci_nxp_snxxx.so;EXTRACT_ONLY|8a2933b50bb5162914fe94e0fc798235a125e53d
@@ -9691,13 +9691,13 @@ vendor/lib64/soundfx/libaudiopreprocessing.so;EXTRACT_ONLY|421d47468c325a8c10e28
 vendor/lib64/soundfx/libbundlewrapper.so;EXTRACT_ONLY|36c2dee2038e3371f3e331a9f1e5324cf6ee68bb
 vendor/lib64/soundfx/libbundlewrapper2.so;MODULE_SUFFIX=_arctic|ee1c78688909c7a8b3eb1e732a5df27eaf8e2697
 vendor/lib64/soundfx/libdownmix.so;EXTRACT_ONLY|6140f6a493c851ed250978dce96063a5054a43c5
-vendor/lib64/soundfx/libdynproc.so;MODULE=libdynproc|79ec4a510e5e34b02f92ef294aa179e686327207
-vendor/lib64/soundfx/libeffectproxy.so;MODULE=libeffectproxy|7a22a7bd3d33e7a2ccb078d6da8ae0dcd0c7bedd
-vendor/lib64/soundfx/libhapticgenerator.so;MODULE=libhapticgenerator|8c54fbe34781a8e940364b9f0205a63ed26882c4
-vendor/lib64/soundfx/libldnhncr.so;MODULE=libldnhncr|e7f70ec0b8c6de1ff242054b1b5de4279dcf4952
+vendor/lib64/soundfx/libdynproc.so;DISABLE_DEPS;MODULE=libdynproc|79ec4a510e5e34b02f92ef294aa179e686327207
+vendor/lib64/soundfx/libeffectproxy.so;DISABLE_DEPS;MODULE=libeffectproxy|7a22a7bd3d33e7a2ccb078d6da8ae0dcd0c7bedd
+vendor/lib64/soundfx/libhapticgenerator.so;DISABLE_DEPS;MODULE=libhapticgenerator|8c54fbe34781a8e940364b9f0205a63ed26882c4
+vendor/lib64/soundfx/libldnhncr.so;DISABLE_DEPS;MODULE=libldnhncr|e7f70ec0b8c6de1ff242054b1b5de4279dcf4952
 vendor/lib64/soundfx/libreverbwrapper.so;EXTRACT_ONLY|7aa125cd8dc2fde6a8ac97acb1fe758ebccd711a
 vendor/lib64/soundfx/libunisocspatialaudio.so;MODULE_SUFFIX=_arctic|5db9b454df2eef1411ef8e4583764dc9beaa79d9
-vendor/lib64/soundfx/libvisualizer.so;MODULE=libvisualizer|689c41bf8c67907e2c9ee847af51582f71ecafba
+vendor/lib64/soundfx/libvisualizer.so;DISABLE_DEPS;MODULE=libvisualizer|689c41bf8c67907e2c9ee847af51582f71ecafba
 
 # vendor/lib64/vendor.nxp.nxpese@1.0.so
 vendor/lib64/vendor.nxp.nxpese@1.0.so;EXTRACT_ONLY|6844d05a895978e50cc52ba9a1915ed2596ce4b9

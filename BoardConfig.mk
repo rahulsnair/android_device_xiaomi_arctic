@@ -6,7 +6,6 @@
 # "stock:" values are verified from the stock firmware OS3.0.5.0.WBVINXM.
 
 DEVICE_PATH := device/xiaomi/arctic
-PREBUILT_PATH := device/xiaomi/arctic-prebuilts/images
 
 # Architecture (stock: 2x Cortex-A75 + 6x Cortex-A55, zygote64_32)
 TARGET_ARCH := arm64
@@ -330,9 +329,9 @@ TARGET_SCREEN_DENSITY := 320
 #   mismatch under the stock vbmeta (verified with a testkey vbmeta_system and with our own key).
 # - rollback index locations match the stock chain descriptors.
 BOARD_AVB_ENABLE := true
-# Soong only accepts in-tree key paths: keys is a git-ignored symlink to ~/.android-certs/arctic
-# (create it with: ln -s ~/.android-certs/arctic device/xiaomi/arctic-prebuilts/keys).
-ARCTIC_AVB_KEY := device/xiaomi/arctic-prebuilts/keys/avb/avb_arctic_rsa4096.pem
+# One key for every image we sign. Release builds set ARCTIC_AVB_KEY in their private signing
+# config (vendor/lineage-priv/keys/keys.mk); otherwise external/avb's test key.
+ARCTIC_AVB_KEY ?= external/avb/test/data/testkey_rsa4096.pem
 BOARD_AVB_KEY_PATH := $(ARCTIC_AVB_KEY)
 BOARD_AVB_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_ROLLBACK_INDEX := 0

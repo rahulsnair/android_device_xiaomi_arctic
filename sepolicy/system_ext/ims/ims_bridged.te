@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Unisoc IMS bridge daemon (vendor/xiaomi/arctic, /system_ext/bin/ims_bridged).
 # The type is declared in ../public (stock system_ext public type). Its runtime rules live in the
 # stock vendor policy (ims_bridged_33_0, mapped by private/compat/33.0); only the init

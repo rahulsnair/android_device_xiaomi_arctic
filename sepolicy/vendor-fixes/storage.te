@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # init: block queue tuning (AOSP init.rc discard_max_bytes, stock init.md.rc iosched writes)
 # and blk-mq nr_tags reads, on the sysfs_devices_block label of genfs_contexts.
 allow init sysfs_devices_block:dir r_dir_perms;

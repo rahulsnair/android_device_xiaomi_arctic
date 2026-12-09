@@ -1,4 +1,5 @@
 #
+# SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
 # D5=B (Workdir PLAN.md D26): stock vendor/odm files whose path is also the install path of an

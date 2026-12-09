@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # /dev/systemheap (Unisoc dma-buf system heap): stock grants it to hal_camera, surfaceflinger,
 # system_server and the app domains one by one. On A16 the camera clients below allocate from it
 # too: cameraserver (C3Dev request queue), the camera light sensor sub-HAL in hal_sensors

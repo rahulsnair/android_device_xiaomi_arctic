@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Lineage recovery's AOSP boot control HAL (android.hardware.boot-service.default_recovery)
 # reads/writes the slot data in misc. Unisoc labels every UFS partition ufs_device (misc too,
 # /dev/block/sda4), and the stock vendor policy grants its own boot HAL (hal_bootctrl_default)

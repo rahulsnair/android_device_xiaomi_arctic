@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Vendor domains vs A16 platform policy / labels (none of these were granted by stock).
 
 # Composer (OverlayComposer) reads the A16 graphics config props.

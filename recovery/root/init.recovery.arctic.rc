@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Lineage recovery on arctic, imported by the recovery init.rc as
 # /init.recovery.${ro.hardware}.rc. First-stage init has already loaded modules.load.recovery
 # (display, touch, UFS, USB, ...) from the vendor ramdisk.

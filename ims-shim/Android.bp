@@ -1,4 +1,5 @@
 //
+// SPDX-FileCopyrightText: The LineageOS Project
 // SPDX-License-Identifier: Apache-2.0
 //
 // Stand-ins for the Unisoc/AOSP-15 classes the stock IMS stack (vendor/xiaomi/arctic:

@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Lineage recovery fstab for arctic. Built from the stock vendor_boot
 # recovery.fstab, keeping only what Lineage recovery mounts, formats or reads:
 # - no /cache: stock maps it to the "rescue" partition, which must never be formatted;

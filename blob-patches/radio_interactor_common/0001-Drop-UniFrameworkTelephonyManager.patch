@@ -1,0 +1,59 @@
+SPDX-FileCopyrightText: The LineageOS Project
+SPDX-License-Identifier: Apache-2.0
+
+com.android.internal.telephony.UniFrameworkTelephonyManager is a Unisoc framework addition that
+Lineage does not have: make RadioInteractorUtils.startUpdateState a no-op.
+minSdkVersion 29: the jar has no manifest, and smali needs API >= 29 to keep the dex's
+hidden API flags.
+
+diff --git a/apktool.yml b/apktool.yml
+index c1a384b..87fd233 100644
+--- a/apktool.yml
++++ b/apktool.yml
+@@ -5,7 +5,7 @@ usesFramework:
+   ids:
+   tag: null
+ sdkInfo:
+-  minSdkVersion: 28
++  minSdkVersion: 29
+ packageInfo:
+   forcedPackageId: null
+   renameManifestPackage: null
+diff --git a/smali/com/android/unisoc/telephony/RadioInteractorUtils.smali b/smali/com/android/unisoc/telephony/RadioInteractorUtils.smali
+index 3ddbb3b..970f4dd 100644
+--- a/smali/com/android/unisoc/telephony/RadioInteractorUtils.smali
++++ b/smali/com/android/unisoc/telephony/RadioInteractorUtils.smali
+@@ -59,33 +59,6 @@
+     .param p3, "psRegState"    # I
+     .param p4, "psRegType"    # I
+ 
+-    .line 52
+-    invoke-static {}, Lcom/android/internal/telephony/UniFrameworkTelephonyManager;->getInstance()Lcom/android/internal/telephony/UniFrameworkTelephonyManager;
+-
+-    move-result-object v0
+-
+-    move v1, p0
+-
+-    move v2, p1
+-
+-    move v3, p2
+-
+-    move v4, p3
+-
+-    move v5, p4
+-
+-    .end local p0    # "phoneId":I
+-    .end local p1    # "csRegState":I
+-    .end local p2    # "csRegType":I
+-    .end local p3    # "psRegState":I
+-    .end local p4    # "psRegType":I
+-    .local v1, "phoneId":I
+-    .local v2, "csRegState":I
+-    .local v3, "csRegType":I
+-    .local v4, "psRegState":I
+-    .local v5, "psRegType":I
+-    invoke-virtual/range {v0 .. v5}, Lcom/android/internal/telephony/UniFrameworkTelephonyManager;->startUpdateState(IIIII)V
+-
+     .line 54
+     return-void
+ .end method

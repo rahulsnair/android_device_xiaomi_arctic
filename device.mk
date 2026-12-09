@@ -153,16 +153,13 @@ PRODUCT_PACKAGES += \
 # Characteristics (stock ro.build.characteristics)
 PRODUCT_CHARACTERISTICS := nosdcard
 
-# IMS (VoLTE/VoWiFi): stock Unisoc IMS stack as prebuilts (vendor/xiaomi/arctic) + shim classes
-# Lineage's boot classpath lacks. The vendor half (IMS radio AIDL HAL, overlays setting
-# config_ims_mmtel_package=com.spreadtrum.ims) is the stock vendor.
+# IMS (VoLTE/VoWiFi): stock Unisoc IMS stack as prebuilts (vendor/xiaomi/arctic; Unisoc
+# framework calls patched out in extract-files.py). The vendor half (IMS radio AIDL HAL, overlays
+# setting config_ims_mmtel_package=com.spreadtrum.ims) is the stock vendor.
 # Needs com.unisoc.ims, com.spreadtrum.ims.srmi and vendor.unisoc.hardware.radio.ims in
 # build/soong scripts/check_boot_jars/package_allowed_list.txt.
-PRODUCT_PACKAGES += \
-    arctic-ims-shim
-
-PRODUCT_BOOT_JARS += \
-    system_ext:arctic-ims-shim
+# unisoc_ims_common calls TelephonyMetrics (gone in Android 16) on every IMS RIL response.
+$(call inherit-product, hardware/lineage/compat/frameworks/compat.mk)
 
 $(call inherit-product, vendor/xiaomi/arctic/arctic-vendor.mk)
 

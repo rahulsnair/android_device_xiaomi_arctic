@@ -1,0 +1,99 @@
+SPDX-FileCopyrightText: The LineageOS Project
+SPDX-License-Identifier: Apache-2.0
+
+android.os.UnisocServiceManager.{getService,waitForDeclaredService} is a plain pass-through in
+the stock Unisoc framework: call android.os.ServiceManager directly (the app is platform-signed).
+
+diff --git a/smali/com/android/unisoc/telephony/server/ExtRadioNetworkIndication.smali b/smali/com/android/unisoc/telephony/server/ExtRadioNetworkIndication.smali
+index 0c16ddf..b518cd4 100644
+--- a/smali/com/android/unisoc/telephony/server/ExtRadioNetworkIndication.smali
++++ b/smali/com/android/unisoc/telephony/server/ExtRadioNetworkIndication.smali
+@@ -30,7 +30,7 @@
+     .line 210
+     const-string p0, "ions_ex"
+ 
+-    invoke-static {p0}, Landroid/os/UnisocServiceManager;->getService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {p0}, Landroid/os/ServiceManager;->getService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object p0
+ 
+diff --git a/smali/com/android/unisoc/telephony/server/RadioIndication.smali b/smali/com/android/unisoc/telephony/server/RadioIndication.smali
+index 2c4b48a..d8d66c9 100644
+--- a/smali/com/android/unisoc/telephony/server/RadioIndication.smali
++++ b/smali/com/android/unisoc/telephony/server/RadioIndication.smali
+@@ -133,7 +133,7 @@
+     .line 456
+     const-string p0, "ions_ex"
+ 
+-    invoke-static {p0}, Landroid/os/UnisocServiceManager;->getService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {p0}, Landroid/os/ServiceManager;->getService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object p0
+ 
+diff --git a/smali/com/android/unisoc/telephony/server/RadioInteractorCore.smali b/smali/com/android/unisoc/telephony/server/RadioInteractorCore.smali
+index f20a7f5..03d434d 100644
+--- a/smali/com/android/unisoc/telephony/server/RadioInteractorCore.smali
++++ b/smali/com/android/unisoc/telephony/server/RadioInteractorCore.smali
+@@ -7800,7 +7800,7 @@
+     move-result-object v3
+ 
+     .line 901
+-    invoke-static {v3}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v3}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v3
+ 
+@@ -7876,7 +7876,7 @@
+     move-result-object v3
+ 
+     .line 890
+-    invoke-static {v3}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v3}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v3
+ 
+@@ -7952,7 +7952,7 @@
+     move-result-object v3
+ 
+     .line 879
+-    invoke-static {v3}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v3}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v3
+ 
+@@ -8028,7 +8028,7 @@
+     move-result-object v3
+ 
+     .line 868
+-    invoke-static {v3}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v3}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v3
+ 
+@@ -8104,7 +8104,7 @@
+     move-result-object v3
+ 
+     .line 857
+-    invoke-static {v3}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v3}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v3
+ 
+@@ -8180,7 +8180,7 @@
+     move-result-object v3
+ 
+     .line 846
+-    invoke-static {v3}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v3}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v3
+ 
+@@ -8256,7 +8256,7 @@
+     move-result-object v3
+ 
+     .line 835
+-    invoke-static {v3}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v3}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v3
+ 

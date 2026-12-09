@@ -1,0 +1,97 @@
+SPDX-FileCopyrightText: The LineageOS Project
+SPDX-License-Identifier: Apache-2.0
+
+Unisoc framework classes the stock ImsService calls but Lineage does not have:
+- android.os.UnisocServiceManager.{getService,waitForDeclaredService}: stock is a plain
+  pass-through, so call android.os.ServiceManager directly (the app is platform-signed).
+- android.telephony.UnisocFrameworkTelephonyManager: switches the preferred data SIM for UT/XCAP
+  on the non-data SIM; not available, drop the calls (UT then works on the data SIM only).
+
+diff --git a/smali/com/spreadtrum/ims/ImsRadioInterface.smali b/smali/com/spreadtrum/ims/ImsRadioInterface.smali
+index d3c333c..26cff12 100644
+--- a/smali/com/spreadtrum/ims/ImsRadioInterface.smali
++++ b/smali/com/spreadtrum/ims/ImsRadioInterface.smali
+@@ -9081,7 +9081,7 @@
+     move-result-object v2
+ 
+     .line 3575
+-    invoke-static {v2}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v2}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v2
+ 
+diff --git a/smali/com/spreadtrum/ims/srmi/SrmiServiceProxy.smali b/smali/com/spreadtrum/ims/srmi/SrmiServiceProxy.smali
+index 562da62..4992a74 100644
+--- a/smali/com/spreadtrum/ims/srmi/SrmiServiceProxy.smali
++++ b/smali/com/spreadtrum/ims/srmi/SrmiServiceProxy.smali
+@@ -1498,7 +1498,7 @@
+ 
+     move-result-object v1
+ 
+-    invoke-static {v1}, Landroid/os/UnisocServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
++    invoke-static {v1}, Landroid/os/ServiceManager;->waitForDeclaredService(Ljava/lang/String;)Landroid/os/IBinder;
+ 
+     move-result-object v1
+ 
+diff --git a/smali/com/spreadtrum/ims/ut/SuppSvcNetworkManager.smali b/smali/com/spreadtrum/ims/ut/SuppSvcNetworkManager.smali
+index 6a205d9..47f7ce5 100644
+--- a/smali/com/spreadtrum/ims/ut/SuppSvcNetworkManager.smali
++++ b/smali/com/spreadtrum/ims/ut/SuppSvcNetworkManager.smali
+@@ -80,8 +80,6 @@
+ 
+ .field private mTm:Landroid/telephony/TelephonyManager;
+ 
+-.field private mUniFwkTeleMgr:Landroid/telephony/UnisocFrameworkTelephonyManager;
+-
+ 
+ # direct methods
+ .method static bridge synthetic -$$Nest$fgetmHandler(Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;)Landroid/os/Handler;
+@@ -229,13 +227,6 @@
+ 
+     iput-object p1, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mSubscriptionManager:Landroid/telephony/SubscriptionManager;
+ 
+-    .line 97
+-    invoke-static {}, Landroid/telephony/UnisocFrameworkTelephonyManager;->getInstance()Landroid/telephony/UnisocFrameworkTelephonyManager;
+-
+-    move-result-object p1
+-
+-    iput-object p1, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mUniFwkTeleMgr:Landroid/telephony/UnisocFrameworkTelephonyManager;
+-
+     return-void
+ .end method
+ 
+@@ -362,12 +353,8 @@
+     iput p1, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mSubIdForSS:I
+ 
+     .line 375
+-    iget-object v0, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mUniFwkTeleMgr:Landroid/telephony/UnisocFrameworkTelephonyManager;
+-
+     const-string v1, "SuppSvcNetworkManager"
+ 
+-    invoke-virtual {v0, p1, v1}, Landroid/telephony/UnisocFrameworkTelephonyManager;->requestSwitchPreferDataSubIdForReason(ILjava/lang/String;)V
+-
+     .line 376
+     iget-object p0, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mHandler:Landroid/os/Handler;
+ 
+@@ -436,10 +423,6 @@
+     if-eq v0, v1, :cond_0
+ 
+     .line 394
+-    iget-object v1, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mUniFwkTeleMgr:Landroid/telephony/UnisocFrameworkTelephonyManager;
+-
+-    invoke-virtual {v1, v0, v2}, Landroid/telephony/UnisocFrameworkTelephonyManager;->resumePreferDataSubIdForReason(ILjava/lang/String;)V
+-
+     .line 395
+     iget-object v0, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mHandler:Landroid/os/Handler;
+ 
+@@ -1035,10 +1018,6 @@
+     iput p1, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mSubIdForSS:I
+ 
+     .line 251
+-    iget-object p2, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mUniFwkTeleMgr:Landroid/telephony/UnisocFrameworkTelephonyManager;
+-
+-    invoke-virtual {p2, p1, v1}, Landroid/telephony/UnisocFrameworkTelephonyManager;->resumePreferDataSubIdForReason(ILjava/lang/String;)V
+-
+     .line 252
+     iget-object p0, p0, Lcom/spreadtrum/ims/ut/SuppSvcNetworkManager;->mHandler:Landroid/os/Handler;
+ 

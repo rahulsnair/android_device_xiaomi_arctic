@@ -26,6 +26,12 @@ def add_user_root(*services: str) -> blob_fixup:
 
 
 blob_fixups: blob_fixups_user_type = {
+    # Stock IMS: Unisoc framework classes Lineage lacks (patch headers explain each change)
+    'product/priv-app/ims/ims.apk': blob_fixup().apktool_patch('blob-patches/ims'),
+    'product/priv-app/radio_interactor_service/radio_interactor_service.apk': blob_fixup()
+        .apktool_patch('blob-patches/radio_interactor_service'),
+    'system_ext/framework/radio_interactor_common.jar': blob_fixup()
+        .apktool_patch('blob-patches/radio_interactor_common'),
     'vendor/etc/init/android.hardware.wifi.supplicant-service.rc': add_user_root('wpa_supplicant'),
     'vendor/etc/init/boringssl_self_test.rc': add_user_root(
         'boringssl_self_test32_vendor', 'boringssl_self_test64_vendor'

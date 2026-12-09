@@ -909,7 +909,7 @@ odm/lib/libanc_single_bokeh.so;MODULE_SUFFIX=_arctic_odm|0755376714c4b168aea2e10
 odm/lib/libanc_single_rt_bokeh.so;MODULE_SUFFIX=_arctic_odm|380dba202ddc8b2b49ace3c7af44d003ec513e02
 
 # odm/lib/libarcsoft_beautyshot.so
-odm/lib/libarcsoft_beautyshot.so;MODULE_SUFFIX=_arctic_odm|6e904a9d771e15e263354de30c6deaf9d7c201a6
+odm/lib/libarcsoft_beautyshot.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|6e904a9d771e15e263354de30c6deaf9d7c201a6
 
 # odm/lib/libbt-vendor.so
 odm/lib/libbt-vendor.so;MODULE_SUFFIX=_arctic_odm|92305b01ea373d492cfae0467f7601ad8a038abd

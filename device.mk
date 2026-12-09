@@ -90,6 +90,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.health-service.arctic
 
+# Vibrator (LED-class vibrator_drv, stock effect table, vibrator/)
+PRODUCT_PACKAGES += \
+    android.hardware.vibrator-service.arctic
+
 # Recovery HALs (AOSP): boot control on misc via libboot_control. The phone's misc uses the AOSP
 # bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
 # libboot_control too, so both sides read/write the same slot data.

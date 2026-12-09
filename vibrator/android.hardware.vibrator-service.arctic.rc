@@ -1,0 +1,10 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# /sys/class/leds/vibrator/{activate,duration} belong to system (system/core init.rc)
+service vendor.vibrator-default /vendor/bin/hw/android.hardware.vibrator-service.arctic
+    class hal
+    user system
+    group system

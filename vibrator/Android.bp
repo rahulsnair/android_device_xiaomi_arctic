@@ -1,0 +1,28 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// AIDL vibrator HAL for the LED-class vibrator (vibrator_drv: /sys/class/leds/vibrator with
+// duration + activate), with the stock Unisoc HAL's predefined effects.
+// Linked statically apart from LLNDK libraries (see health/Android.bp).
+cc_binary {
+    name: "android.hardware.vibrator-service.arctic",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: [
+        "Vibrator.cpp",
+        "service.cpp",
+    ],
+    stl: "c++_static",
+    static_libs: [
+        "android.hardware.vibrator-V2-ndk",
+        "libbase",
+    ],
+    shared_libs: [
+        "libbinder_ndk",
+        "liblog",
+    ],
+    init_rc: ["android.hardware.vibrator-service.arctic.rc"],
+    vintf_fragments: ["android.hardware.vibrator-service.arctic.xml"],
+}

@@ -119,7 +119,6 @@ vendor/bin/hw/vendor.sprd.hardware.oemlock-service;DISABLE_DEPS;MODULE_SUFFIX=_a
 vendor/bin/hw/vendor.sprd.hardware.thermal@2.0-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|df2a740d84a8279824b714e1b5568bfc651c6aab
 vendor/bin/hw/vendor.sprd.hardware.tool-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|03053908f7e626706c15bc36eb558b8364dfd654
 vendor/bin/hw/vendor.sprd.hardware.trusty-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|462b7f8faee5c327b26e5931171c3f9e1a1f6040
-vendor/bin/hw/vendor.sprd.hardware.vibrator-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|c0f757662576b1286004ccd7fc20a55b2dbd7311
 vendor/bin/hw/vendor.unisoc.hardware.ai_engine-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|bfcd19990dd8a252b33bc91b20d8498d56b61e58
 vendor/bin/hw/vendor.unisoc.hardware.power-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|a4084b63acf311f50c07f7ca3d9ba65448aef51c
 vendor/bin/hw/vendor.xiaomi.hardware.cld@1.0-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|6dd0cbc7d8574ea5d61766bd70e69ae9b478dd1d
@@ -567,7 +566,6 @@ vendor/etc/init/vendor.xiaomi.hardware.misys@2.0-service.rc|699caeb9d4ce08761f4a
 vendor/etc/init/vendor.xiaomi.hardware.misys@3.0-service.rc|b2097e5ba297fb88d7133e4a33ba7ced416d70c0
 vendor/etc/init/vendor.xiaomi.hardware.misys@4.0-service.rc|9669e5a463cf20ad0c9afe6d3362844675bb7247
 vendor/etc/init/vendor.xiaomi.hardware.mtdservice-trustyservice.rc|64f204a845ac95f9f41b2e9e457044ceca0c4ff8
-vendor/etc/init/vibrator.rc|48b0d755a5d935de2880fb92fd472b15716b4dd9
 vendor/etc/init/vndservicemanager.rc;EXTRACT_ONLY|fd8dced0d9066349fcb677e89d625a705738c3de
 vendor/etc/init/vowifi.rc|864987440bb4e30a1ace75eaabf9ffd89c7e9302
 vendor/etc/init/wcn_chr.rc|f44a7536d5c4cc4e243aa470140ba55a3becfa68
@@ -1169,7 +1167,6 @@ vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@1.0.xml;EXTRACT_ONLY|07ad
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@2.0.xml;EXTRACT_ONLY|beb350e77a9b9fe032cce12d93d293a24d02e256
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@3.0.xml;EXTRACT_ONLY|2071a39b08a28a1038b34df9dca171271cbd968c
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@4.0.xml;EXTRACT_ONLY|554817231d8d2db5bb5a6793aa46cefd51e89c88
-vendor/etc/vintf/manifest/vibrator.xml;EXTRACT_ONLY|3240e5689e0397bd3022adc2de5965aa675f141b
 
 # vendor/etc/wcn_chr.ini
 vendor/etc/wcn_chr.ini|9fe24030ab827d4f8b895f0b5201e428fbca8274

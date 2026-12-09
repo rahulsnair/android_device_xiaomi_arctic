@@ -317,6 +317,17 @@ blob_fixups: blob_fixups_user_type = {
     'system_ext/framework/radio_interactor_common.jar': blob_fixup()
         .apktool_patch('blob-patches/radio_interactor_common'),
     'vendor/etc/init/android.hardware.wifi.supplicant-service.rc': add_user_root('wpa_supplicant'),
+    # Backlight: the stock HAL writes a raw 12-bit value only when the color's alpha is 0 (HyperOS);
+    # AOSP sends 0xff + 8-bit gray, which it turned into luminance 0..255 (max 255 of 4095, ~80 nits).
+    # (77R + 150G + 29B) >> 8 -> >> 4: 8-bit level x16 = 0..4080 (display map in configs/displayconfig)
+    'vendor/bin/hw/vendor.sprd.hardware.lights-service': blob_fixup()
+        .binary_regex_replace(b'\x08\x25\x0a\x1b\x14\x7d\x08\x53', b'\x08\x25\x0a\x1b\x14\x7d\x04\x53'),
+    # Volume steps + curves: stock HyperOS used the Xiaomi (_mi) engine files from /odm; AOSP reads
+    # this file and its includes from /vendor/etc
+    'vendor/etc/audio_policy_engine_configuration.xml': blob_fixup()
+        .regex_replace('href="sprd_audio_policy_engine_criteria.xml"', 'href="/odm/etc/sprd_audio_policy_engine_criteria_mi.xml"')
+        .regex_replace('href="audio_policy_engine_stream_volumes.xml"', 'href="/odm/etc/audio_policy_engine_stream_volumes_mi.xml"')
+        .regex_replace('href="audio_policy_engine_default_stream_volumes.xml"', 'href="/odm/etc/audio_policy_engine_default_stream_volumes_mi.xml"'),
     'vendor/etc/init/boringssl_self_test.rc': add_user_root(
         'boringssl_self_test32_vendor', 'boringssl_self_test64_vendor'
     ),

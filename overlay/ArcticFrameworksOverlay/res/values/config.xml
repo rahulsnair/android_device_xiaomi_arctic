@@ -4,8 +4,8 @@
     SPDX-License-Identifier: Apache-2.0
     Device configuration for arctic (720x1600, 320 dpi). Values from the stock HyperOS
     OS3.0.5.0.WBVINXM product overlays: DevicesAndroidOverlay (cutout, corners, status bar)
-    and AospFrameworkResOverlay (auto-brightness curve; the stock vendor display map
-    full backlight = 650 nits is kept, curve points above 650 nits clamp there).
+    and AospFrameworkResOverlay (auto-brightness curve; display map + high-brightness mode in
+    configs/displayconfig: slider max 650 nits, the curve's 650..800 nits in sunlight).
 -->
 <resources>
     <!-- Centred camera hole: 82 x 74 px from the top centre. -->
@@ -223,4 +223,17 @@
         <item>-0.00000000962353339</item><item>0.000153045476</item><item>0.749</item>
         <item>-0.0000000189359041</item><item>0.000302412211</item><item>0.509</item>
     </string-array>
+
+    <!-- Fingerprint sensor in the right-side power button -->
+    <bool name="config_is_powerbutton_fps">true</bool>
+    <!-- displayId (uniqueId), x, y (sensor centre on the right edge, px), radius (half the length) -->
+    <array name="config_sfps_sensor_props" translatable="false">
+        <item>@array/config_sfps_sensor_props_0</item>
+    </array>
+    <array name="config_sfps_sensor_props_0" translatable="false">
+        <item>local:4619827259835644672</item>
+        <item>720</item>
+        <item>730</item>
+        <item>55</item>
+    </array>
 </resources>

@@ -132,6 +132,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 # (stock HyperOS product overlays, overlay/Android.bp).
 PRODUCT_PACKAGES += \
     ArcticFrameworksOverlay \
+    ArcticSettingsOverlay \
     ArcticSystemUIOverlay \
     ArcticWifiOverlay
 
@@ -206,6 +207,10 @@ PRODUCT_PACKAGES += \
 
 # Stock vendor_dlkm module loading config + bootmode load lists (init.insmod.sh reads these via
 # /vendor/lib/modules -> /vendor_dlkm/lib/modules; kernel.mk generates modules.load/dep/alias/softdep).
+# Display: stock product brightness map + high-brightness mode (product wins over vendor)
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/displayconfig/display_id_4619827259835644672.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/displayconfig/display_id_4619827259835644672.xml
+
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/modules/init.insmod.cfg:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/init.insmod.cfg \
     $(DEVICE_PATH)/configs/modules/modules.load.cali:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.load.cali \

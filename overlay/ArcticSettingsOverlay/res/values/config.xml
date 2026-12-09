@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Panel modes 60 / 90 / 120 Hz: "Smooth display" switch (off = 60 Hz, on = up to 120 Hz) -->
+    <bool name="config_show_smooth_display">true</bool>
+</resources>

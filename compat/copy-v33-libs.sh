@@ -26,6 +26,7 @@ for arch in arm arm64; do
   "$PATCHELF" --replace-needed libbase.so libbase-v33.so compat/v33/$arch/libui-v33.so
 done
 "$PATCHELF" --replace-needed libui.so libui-v33.so compat/v33/arm/libstagefright_bufferqueue_helper-v33.so
+"$PATCHELF" --replace-needed libstagefright_foundation.so libstagefright_foundation-v33.so compat/v33/arm/libstagefright_bufferqueue_helper-v33.so
 # libtinyxml2: A16's newer tinyxml2 changed the class layout; stock users crash parsing XML
 # (enhance.unisoc.so VersionXmlParser, cplog_svc-service: null deref on p8d)
 copy arm libtinyxml2

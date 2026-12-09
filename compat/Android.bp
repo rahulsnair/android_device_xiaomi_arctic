@@ -26,7 +26,7 @@ cc_prebuilt_library_shared {
         "libhidlmemory",
         "liblog",
         "libnativewindow",
-        "libstagefright_foundation",
+        "libstagefright_foundation-v33",
         "libui-v33",
         "libutils",
         "libvndksupport",

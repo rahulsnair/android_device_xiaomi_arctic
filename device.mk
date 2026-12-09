@@ -196,6 +196,7 @@ PRODUCT_PACKAGES += \
     libssl-v33 \
     libtinyxml2-v33 \
     libui-v33 \
+    libstagefright_foundation-v33.vendor \
     android.hardware.graphics.allocator-V1-ndk.vendor \
     android.hardware.graphics.common-V3-ndk.vendor \
     libstagefright_omx.vendor \

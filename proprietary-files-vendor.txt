@@ -211,9 +211,6 @@ vendor/bin/refnotify;DISABLE_DEPS;MODULE_SUFFIX=_arctic|06a7dbccd68ba5445866e6d0
 # vendor/bin/region_monitor.sh
 vendor/bin/region_monitor.sh;EXTRACT_ONLY|c89a3cae971563baa5d9a18497781b887071a49a
 
-# vendor/bin/rkp_factory_extraction_tool
-vendor/bin/rkp_factory_extraction_tool;EXTRACT_ONLY|fa30cfa4c2896f3b0066eeec75e28144b69f65f4
-
 # vendor/bin/rpmbserver
 vendor/bin/rpmbserver;DISABLE_DEPS;MODULE_SUFFIX=_arctic|2845fc11d3a28ddfc754e2a33fce7040f7d16337
 

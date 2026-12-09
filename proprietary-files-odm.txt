@@ -894,7 +894,7 @@ odm/firmware/xinli_firmware_selftest.img|28a63c16c524527f6641df023e1141ae0355613
 odm/lib/hw/sensors.unisoc.so;MODULE_SUFFIX=_arctic_odm|9abf7bc4a99328b4b460caf6796d9c23f912d7f1
 
 # odm/lib/libMiPhotoFilter.so
-odm/lib/libMiPhotoFilter.so;MODULE_SUFFIX=_arctic_odm|caa240d51b12119e5f1739ddf2712283719678b6
+odm/lib/libMiPhotoFilter.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|caa240d51b12119e5f1739ddf2712283719678b6
 
 # odm/lib/libSprduniscedec.so
 odm/lib/libSprduniscedec.so;MODULE_SUFFIX=_arctic_odm|b62b250e25f05b7e80917a991e827c520de52825
@@ -1095,7 +1095,7 @@ odm/lib/libvcm_zc524.so;MODULE_SUFFIX=_arctic_odm|40be41421be90e5e4721f14384bf87
 odm/lib64/hw/sensors.unisoc.so;MODULE_SUFFIX=_arctic_odm|665148b6ec321d1c68163dcf5d3d6cb77ee567d7
 
 # odm/lib64/libMiPhotoFilter.so
-odm/lib64/libMiPhotoFilter.so;MODULE_SUFFIX=_arctic_odm|fd3ed2483e03e480f14e01d2d1be434441453f89
+odm/lib64/libMiPhotoFilter.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|fd3ed2483e03e480f14e01d2d1be434441453f89
 
 # odm/lib64/libSprduniscedec.so
 odm/lib64/libSprduniscedec.so;MODULE_SUFFIX=_arctic_odm|2c056162fcce9667152b1bb8b6381726fef8ba78
@@ -1110,7 +1110,7 @@ odm/lib64/libanc_single_bokeh.so;MODULE_SUFFIX=_arctic_odm|d7b3f36960aa8d955d96c
 odm/lib64/libanc_single_rt_bokeh.so;MODULE_SUFFIX=_arctic_odm|e41e8bb8eb3c704e97c4325b9fc70d63b354bac9
 
 # odm/lib64/libarcsoft_beautyshot.so
-odm/lib64/libarcsoft_beautyshot.so;MODULE_SUFFIX=_arctic_odm|6c111e0623f418a018c11c6b841986676966914d
+odm/lib64/libarcsoft_beautyshot.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|6c111e0623f418a018c11c6b841986676966914d
 
 # odm/lib64/libbt-vendor.so
 odm/lib64/libbt-vendor.so;MODULE_SUFFIX=_arctic_odm|7f4cb57b4925fe675b0750fd8e1ce0b7e1f4597b

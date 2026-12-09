@@ -174,7 +174,12 @@ $(call inherit-product, vendor/xiaomi/arctic/extra-odm/extra.mk)
 PRODUCT_PACKAGES += \
     arctic_vendor_base_overrides
 
-# Former VNDK libs needed only by stock blobs without soong deps (overlay-copied libs and blobs
+# /vendor/etc/mkshrc of the stock /vendor/bin/sh (identical to AOSP's; shell_and_utilities_vendor,
+# which would bring it, is overridden in Android.bp)
+PRODUCT_PACKAGES += \
+    mkshrc_vendor
+
+# Former VNDK libs needed only by stock blobs without soong deps (-v33 stock libs and blobs
 # replacing an AOSP module, D55); found by Workdir tools/check-vendor-needed.py on build p8d
 PRODUCT_PACKAGES += \
     android.hardware.graphics.bufferqueue@1.0.vendor \
@@ -197,8 +202,6 @@ PRODUCT_PACKAGES += \
     libtinyxml2-v33 \
     libui-v33 \
     libstagefright_foundation-v33.vendor \
-    android.hardware.graphics.allocator-V1-ndk.vendor \
-    android.hardware.graphics.common-V3-ndk.vendor \
     libstagefright_omx.vendor \
     libstagefright_xmlparser.vendor
 

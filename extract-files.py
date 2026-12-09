@@ -81,13 +81,11 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/systemDebuggerd',
         'vendor/bin/toolbox',
         'vendor/lib/hw/android.hardware.boot@1.0-impl-1.2.so',
-        'vendor/lib/hw/bootctrl.default.so',
         'vendor/lib/hw/unisoc.bootctrl.so',
-        'vendor/lib/libavservices_minijail.so',
+        'vendor/lib/libavservices_minijail-v33.so',
         'vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2.so',
-        'vendor/lib64/hw/bootctrl.default.so',
         'vendor/lib64/hw/unisoc.bootctrl.so',
-        'vendor/lib64/nfc_nci_nxp_snxxx.so',
+        'vendor/lib64/nfc_nci_nxp_snxxx-v33.so',
     ): blob_fixup().replace_needed(*libbase_v33),
     (
         'vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so',
@@ -96,8 +94,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-arm.so',
     ): blob_fixup().replace_needed(*libbase_v33),  # libdmabufheap's Join comes from libbase too
     (
-        'vendor/lib/libcodec2_hidl@1.0.so',
-        'vendor/lib/libcodec2_hidl@1.1.so',
+        'vendor/lib/libcodec2_hidl@1.0-v33.so',
+        'vendor/lib/libcodec2_hidl@1.1-v33.so',
     ): blob_fixup()
         .replace_needed(*libbase_v33)
         # GraphicBufferSource::getHGraphicBufferProducer() (V2_0): device tree compat/
@@ -114,20 +112,20 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/cam_als_tool',
         'vendor/bin/hw/android.hardware.biometrics.fingerprint-service',
         'vendor/lib64/hw/displayfeature.default.so',
-        'vendor/lib64/libaudioclient_aidl_conversion.so',
+        'vendor/lib64/libaudioclient_aidl_conversion-v33.so',
         'vendor/lib64/libcamera2ndk_vendor.so',
         'vendor/lib64/libcodec2_unisoc_common.so',
         'vendor/lib64/libcodec2_unisoc_imaadpcm.so',
-        'vendor/lib64/libcodec2_vndk.so',
+        'vendor/lib64/libcodec2_vndk-v33.so',
         'vendor/lib64/libDispatchAdap.so',
         'vendor/lib64/libmiface.so',
         'vendor/lib64/libmisoundfx_hidl_ext.so',
-        'vendor/lib64/libsfplugin_ccodec_utils.so',
+        'vendor/lib64/libsfplugin_ccodec_utils-v33.so',
         'vendor/lib64/mediacas/libclearkeycasplugin.so',
         'vendor/lib64/mediadrm/libdrmclearkeyplugin.so',
         'vendor/lib64/sensors.camera.light.so',
         'vendor/lib/hw/displayfeature.default.so',
-        'vendor/lib/libaudioclient_aidl_conversion.so',
+        'vendor/lib/libaudioclient_aidl_conversion-v33.so',
         'vendor/lib/libcamera2ndk_vendor.so',
         'vendor/lib/libcodec2_unisoc_av1dec.so',
         'vendor/lib/libcodec2_unisoc_avcdec.so',
@@ -148,10 +146,10 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib/libcodec2_unisoc_mpeg4enc.so',
         'vendor/lib/libcodec2_unisoc_vp8dec.so',
         'vendor/lib/libcodec2_unisoc_vp9dec.so',
-        'vendor/lib/libcodec2_vndk.so',
+        'vendor/lib/libcodec2_vndk-v33.so',
         'vendor/lib/libDispatchAdap.so',
         'vendor/lib/libmisoundfx_hidl_ext.so',
-        'vendor/lib/libsfplugin_ccodec_utils.so',
+        'vendor/lib/libsfplugin_ccodec_utils-v33.so',
         'vendor/lib/mediacas/libclearkeycasplugin.so',
         'vendor/lib/mediadrm/libdrmclearkeyplugin.so',
         'vendor/lib/sensors.camera.light.so',
@@ -182,7 +180,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libcodec2_unisoc_common.so',
         'vendor/lib64/libcodec2_unisoc_deintl.so',
         'vendor/lib64/libcodec2_unisoc_imaadpcm.so',
-        'vendor/lib64/libcodec2_vndk.so',
+        'vendor/lib64/libcodec2_vndk-v33.so',
         'vendor/lib64/libDispatchAdap.so',
         'vendor/lib64/libidispatchsm.so',
         'vendor/lib64/libidispatch.so',
@@ -224,8 +222,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib/hw/gsp.unisoc.so',
         'vendor/lib/hw/hwcomposer.unisoc.so',
         'vendor/lib/libcamcalitestcore.so',
-        'vendor/lib/libcodec2_hidl@1.0.so',
-        'vendor/lib/libcodec2_hidl@1.1.so',
+        'vendor/lib/libcodec2_hidl@1.0-v33.so',
+        'vendor/lib/libcodec2_hidl@1.1-v33.so',
         'vendor/lib/libcodec2_unisoc_av1dec.so',
         'vendor/lib/libcodec2_unisoc_avcdec.so',
         'vendor/lib/libcodec2_unisoc_avcenc.so',
@@ -246,7 +244,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib/libcodec2_unisoc_mpeg4enc.so',
         'vendor/lib/libcodec2_unisoc_vp8dec.so',
         'vendor/lib/libcodec2_unisoc_vp9dec.so',
-        'vendor/lib/libcodec2_vndk.so',
+        'vendor/lib/libcodec2_vndk-v33.so',
         'vendor/lib/libDispatchAdap.so',
         'vendor/lib/libidispatchsm.so',
         'vendor/lib/libidispatch.so',
@@ -299,15 +297,15 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib/libwvaidl.so',
         'vendor/lib/mediacas/libclearkeycasplugin.so',
         'vendor/lib/mediadrm/libdrmclearkeyplugin.so',
-        'vendor/lib64/libcppbor_external.so',
-        'vendor/lib64/libcppcose_rkp.so',
-        'vendor/lib64/libkeymaster4support.so',
-        'vendor/lib64/libkeymaster_portable.so',
-        'vendor/lib64/libkeymint.so',
-        'vendor/lib64/libkeymint_support.so',
-        'vendor/lib64/libkeystore-engine-wifi-hidl.so',
+        'vendor/lib64/libcppbor_external-v33.so',
+        'vendor/lib64/libcppcose_rkp-v33.so',
+        'vendor/lib64/libkeymaster4support-v33.so',
+        'vendor/lib64/libkeymaster_portable-v33.so',
+        'vendor/lib64/libkeymint-v33.so',
+        'vendor/lib64/libkeymint_support-v33.so',
+        'vendor/lib64/libkeystore-engine-wifi-hidl-v33.so',
         'vendor/lib64/libmt_trusty.so',
-        'vendor/lib64/libpuresoftkeymasterdevice.so',
+        'vendor/lib64/libpuresoftkeymasterdevice-v33.so',
         'vendor/lib64/libteec.so',
         'vendor/lib64/libteecPlatform.so',
         'vendor/lib64/mediacas/libclearkeycasplugin.so',
@@ -339,7 +337,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/hw/displayfeature.default.so',
         'vendor/lib64/hw/enhance.unisoc.so',
         'vendor/lib64/hw/vendor.sprd.hardware.thermal@2.0-impl.so',
-        'vendor/lib64/libeffectsconfig.so',
+        'vendor/lib64/libeffectsconfig-v33.so',
         'vendor/lib64/libimpl-ril.so',
         'vendor/lib64/libril-private.so',
         'vendor/lib/android.hardware.camera.provider@2.4-external-sprd.so',
@@ -350,7 +348,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib/hw/displayfeature.default.so',
         'vendor/lib/hw/enhance.unisoc.so',
         'vendor/lib/hw/vendor.sprd.hardware.thermal@2.0-impl.so',
-        'vendor/lib/libeffectsconfig.so',
+        'vendor/lib/libeffectsconfig-v33.so',
         'vendor/lib/libimpl-ril.so',
         'vendor/lib/libril-private.so',
     ): blob_fixup().replace_needed('libtinyxml2.so', 'libtinyxml2-v33.so'),
@@ -358,7 +356,7 @@ blob_fixups: blob_fixups_user_type = {
     # (same C++ namespace); the stock V2 hash 207c9f21... is rkp V2
     (
         'vendor/bin/hw/android.hardware.security.keymint@2.0-unisoc.service.trusty',
-        'vendor/lib64/libkeymint.so',
+        'vendor/lib64/libkeymint-v33.so',
     ): blob_fixup().add_needed('android.hardware.security.rkp-V2-ndk.so'),
     # SetTaskProfiles(int, const vector<string>&, bool)
     'vendor/bin/hw/vendor.unisoc.hardware.power-service': blob_fixup()
@@ -381,9 +379,14 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('href="sprd_audio_policy_engine_criteria.xml"', 'href="/odm/etc/sprd_audio_policy_engine_criteria_mi.xml"')
         .regex_replace('href="audio_policy_engine_stream_volumes.xml"', 'href="/odm/etc/audio_policy_engine_stream_volumes_mi.xml"')
         .regex_replace('href="audio_policy_engine_default_stream_volumes.xml"', 'href="/odm/etc/audio_policy_engine_default_stream_volumes_mi.xml"'),
-    'vendor/etc/init/boringssl_self_test.rc': add_user_root(
+    'vendor/etc/init/boringssl_self_test.arctic.rc': add_user_root(
         'boringssl_self_test32_vendor', 'boringssl_self_test64_vendor'
     ),
+    # The stock CameraX extensions jar is installed as ...impl.unisoc.jar: AOSP's sample
+    # androidx.camera.extensions.impl module owns the stock path (Workdir tools/stock-overlay-policy.txt)
+    'vendor/etc/permissions/unisoc.camerax.extensions.xml': blob_fixup()
+        .regex_replace('/vendor/framework/androidx.camera.extensions.impl.jar',
+                       '/vendor/framework/androidx.camera.extensions.impl.unisoc.jar'),
     'vendor/etc/init/connmgr.rc': add_user_root('vendor.wcnd_eng'),
     'vendor/etc/init/hw/init.arctic.rc': add_user_root('watchdogd'),
     'vendor/etc/init/init.md.rc': add_user_root(
@@ -394,6 +397,37 @@ blob_fixups: blob_fixups_user_type = {
         'vendor.rpmbproxy', 'vendor.nsproxy', 'vendor.prodproxy', 'vendor.teensproxy'
     ),
 }  # fmt: skip
+
+
+
+def add_v33_fixups(fixups: blob_fixups_user_type):
+    # Generated by Workdir tools/gen-vendor-blobs.py: stock libs at the path of an AOSP lib that
+    # has a core variant are kept as <name>-v33.so (no ABI promise across A13 -> A16, as libui-v33):
+    # their SONAME, and every stock user's DT_NEEDED. flatten_fixups merges these with the entries
+    # above for the same file.
+    needed: dict[tuple[str, str], list[str]] = {}
+    soname: list[str] = []
+    for partition in ('vendor', 'odm'):
+        path = os.path.join(os.path.dirname(os.path.realpath(__file__)),
+                            f'blob-v33-fixups-{partition}.txt')
+        for line in open(path):
+            if line.startswith('#') or not line.strip():
+                continue
+            kind, file, *libs = line.rstrip('\n').split('\t')
+            if kind == 'soname':
+                soname.append(file)
+            else:
+                needed.setdefault((libs[0], libs[1]), []).append(file)
+    generated = [(tuple(soname), blob_fixup().fix_soname())]
+    generated += [(tuple(files), blob_fixup().replace_needed(*libs)) for libs, files in needed.items()]
+    for files, fixup in generated:
+        if files in fixups:
+            fixups[files].merge(fixup)
+        else:
+            fixups[files] = fixup
+
+
+add_v33_fixups(blob_fixups)
 
 module = ExtractUtilsModule(
     'arctic',

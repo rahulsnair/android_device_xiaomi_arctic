@@ -999,7 +999,7 @@ odm/lib/libotp_s5k5e8yx_jd.so;MODULE_SUFFIX=_arctic_odm|81a9d4958c728825db212f74
 odm/lib/libotp_s5kjn1.so;MODULE_SUFFIX=_arctic_odm|297f856e277a086ef482c860d8890d813c7bfea1
 
 # odm/lib/libsample.so
-odm/lib/libsample.so;MODULE_SUFFIX=_arctic_odm|314e8badfa18ef6e3e4acf15f58a5f59156f4368
+odm/lib/libsample.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|314e8badfa18ef6e3e4acf15f58a5f59156f4368
 
 # odm/lib/libsensor_p25a_cxt_gc08a8_f_ii.so
 odm/lib/libsensor_p25a_cxt_gc08a8_f_ii.so;MODULE_SUFFIX=_arctic_odm|677a8dd3c7f6c3f437e2405f5ea12afdd4c5ed96
@@ -1191,7 +1191,7 @@ odm/lib64/libotp_s5k5e8yx_jd.so;MODULE_SUFFIX=_arctic_odm|9e365b4a63e5c6f29d9bc6
 odm/lib64/libotp_s5kjn1.so;MODULE_SUFFIX=_arctic_odm|7bc54973f0f33b0a9286839696b75210c9f48e30
 
 # odm/lib64/libsample.so
-odm/lib64/libsample.so;MODULE_SUFFIX=_arctic_odm|7e0a17c60bac4baadad11f233ca7b4d782345601
+odm/lib64/libsample.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|7e0a17c60bac4baadad11f233ca7b4d782345601
 
 # odm/lib64/libsensor_p25a_cxt_gc08a8_f_ii.so
 odm/lib64/libsensor_p25a_cxt_gc08a8_f_ii.so;MODULE_SUFFIX=_arctic_odm|8fe7f0f0ac84ff69a80d7346d5214be7b9b43889

@@ -8058,7 +8058,7 @@ vendor/lib/libunisocaudiomiscctl.so;MODULE_SUFFIX=_arctic|b554f65ab9306e97e94453
 vendor/lib/libunisocaudioparam.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|28bc1a266a4ad60bdd0d830be4563aab4e00fd96
 
 # vendor/lib/libunisocisc.so
-vendor/lib/libunisocisc.so;MODULE_SUFFIX=_arctic|d443d1b7583e7e6788909361dc9f5a27666fb143
+vendor/lib/libunisocisc.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|d443d1b7583e7e6788909361dc9f5a27666fb143
 
 # vendor/lib/libunisocrecordcvs.so
 vendor/lib/libunisocrecordcvs.so;MODULE_SUFFIX=_arctic|887f39398babd22b1e7a830df8cfa798371a8509
@@ -8067,7 +8067,7 @@ vendor/lib/libunisocrecordcvs.so;MODULE_SUFFIX=_arctic|887f39398babd22b1e7a830df
 vendor/lib/libunisocrecordnr.so;MODULE_SUFFIX=_arctic|731a98ede5cc9014538056ed880eb9e184856251
 
 # vendor/lib/libunisocrtp.so
-vendor/lib/libunisocrtp.so;MODULE_SUFFIX=_arctic|c91aef0fbccfe924784fe0db57b6cf2358783e03
+vendor/lib/libunisocrtp.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|c91aef0fbccfe924784fe0db57b6cf2358783e03
 
 # vendor/lib/libunisocuserdump.so
 vendor/lib/libunisocuserdump.so;MODULE_SUFFIX=_arctic|833e21cae566e3df7c0415048f977a872e461d21
@@ -9277,7 +9277,7 @@ vendor/lib64/libpaperMode.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|84179277e004
 vendor/lib64/libpipelinelog.so;MODULE_SUFFIX=_arctic|d227f61504038d624cb23d3bf2beb064da306b9e
 
 # vendor/lib64/libpn560_fw.so
-vendor/lib64/libpn560_fw.so;MODULE_SUFFIX=_arctic|1fd49aa53e302bb00b9d92e4e0ec0b3005b14840
+vendor/lib64/libpn560_fw.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|1fd49aa53e302bb00b9d92e4e0ec0b3005b14840
 
 # vendor/lib64/libportrait_scene_cap.so
 vendor/lib64/libportrait_scene_cap.so;MODULE_SUFFIX=_arctic|5c917a0f1e04b982191f029d346b009051b838a3

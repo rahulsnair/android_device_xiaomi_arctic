@@ -119,11 +119,44 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libcodec2_vndk.so',
         'vendor/lib64/liblwpcommon.so',
     ): blob_fixup().add_needed(libui_shim),
-    # CBS_init (hardware/lineage/compat), sk_dup (device tree compat/)
+    # BoringSSL: struct layouts changed since v33 (ASN1_ITEM 56 -> 48 bytes; the stock keymaster/
+    # keymint libs and hostapd/wpa_supplicant build their own ASN.1 templates): every stock user
+    # gets the v33 libcrypto/libssl (not the vendor boringssl_self_test, it tests the A16 one)
+    (
+        'odm/lib/liboemcrypto.so',
+        'odm/lib64/liboemcrypto.so',
+        'vendor/bin/mtd_trusty',
+        'vendor/bin/toybox_vendor',
+        'vendor/lib/libteec.so',
+        'vendor/lib/libteecPlatform.so',
+        'vendor/lib/libwvaidl.so',
+        'vendor/lib/mediacas/libclearkeycasplugin.so',
+        'vendor/lib/mediadrm/libdrmclearkeyplugin.so',
+        'vendor/lib64/libcppbor_external.so',
+        'vendor/lib64/libcppcose_rkp.so',
+        'vendor/lib64/libkeymaster4support.so',
+        'vendor/lib64/libkeymaster_portable.so',
+        'vendor/lib64/libkeymint.so',
+        'vendor/lib64/libkeymint_support.so',
+        'vendor/lib64/libkeystore-engine-wifi-hidl.so',
+        'vendor/lib64/libmt_trusty.so',
+        'vendor/lib64/libpuresoftkeymasterdevice.so',
+        'vendor/lib64/libteec.so',
+        'vendor/lib64/libteecPlatform.so',
+        'vendor/lib64/mediacas/libclearkeycasplugin.so',
+        'vendor/lib64/mediadrm/libdrmclearkeyplugin.so',
+    ): blob_fixup().replace_needed('libcrypto.so', 'libcrypto-v33.so'),
     (
         'vendor/bin/hw/hostapd',
         'vendor/bin/hw/wpa_supplicant',
-    ): blob_fixup().add_needed('libcrypto_shim.so').add_needed('libshim_crypto.so'),
+        'vendor/bin/mi_thermald',
+        'vendor/lib/libgnssmgt.so',
+        'vendor/lib/libsupl.so',
+        'vendor/lib64/libgnssmgt.so',
+        'vendor/lib64/libsupl.so',
+    ): blob_fixup()
+        .replace_needed('libcrypto.so', 'libcrypto-v33.so')
+        .replace_needed('libssl.so', 'libssl-v33.so'),
     # tinyxml2: A16's newer version changed the class layout (stock XML parsers crashed on p8d)
     (
         'odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl',

@@ -6,13 +6,6 @@
 // Compat libs for the stock A13 vendor blobs on the A16 vendor variants of the former VNDK libs
 // (PLAN.md D55). Most gaps are covered by hardware/lineage/compat; these are the rest.
 
-cc_library_shared {
-    name: "libshim_crypto",
-    srcs: ["libcrypto/stack.c"],
-    shared_libs: ["libcrypto"],
-    vendor: true,
-}
-
 // compat/copy-v33-libs.sh
 cc_prebuilt_library_shared {
     name: "libstagefright_bufferqueue_helper-v33",
@@ -63,6 +56,25 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: ["v33/arm64/libtinyxml2-v33.so"],
+        },
+    },
+}
+
+// compat/copy-v33-libs.sh (libcrypto.so NEEDED -> libcrypto-v33.so)
+cc_prebuilt_library_shared {
+    name: "libssl-v33",
+    vendor: true,
+    strip: {
+        none: true,
+    },
+    compile_multilib: "both",
+    shared_libs: ["libcrypto-v33"],
+    target: {
+        android_arm: {
+            srcs: ["v33/arm/libssl-v33.so"],
+        },
+        android_arm64: {
+            srcs: ["v33/arm64/libssl-v33.so"],
         },
     },
 }

@@ -22,3 +22,9 @@ copy arm libstagefright_bufferqueue_helper
 # (enhance.unisoc.so VersionXmlParser, cplog_svc-service: null deref on p8d)
 copy arm libtinyxml2
 copy arm64 libtinyxml2
+# libssl: BoringSSL changed struct layouts (ASN1_ITEM 56 -> 48 bytes); stock libcrypto users go to
+# libcrypto-v33 (hardware/lineage/compat), so their libssl must use it too
+for arch in arm arm64; do
+  copy $arch libssl
+  "$PATCHELF" --replace-needed libcrypto.so libcrypto-v33.so compat/v33/$arch/libssl-v33.so
+done

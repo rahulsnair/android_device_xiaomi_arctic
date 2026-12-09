@@ -124,6 +124,12 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/hw/hostapd',
         'vendor/bin/hw/wpa_supplicant',
     ): blob_fixup().add_needed('libcrypto_shim.so').add_needed('libshim_crypto.so'),
+    # IRemotelyProvisionedComponent moved from keymint-V2-ndk to android.hardware.security.rkp
+    # (same C++ namespace); the stock V2 hash 207c9f21... is rkp V2
+    (
+        'vendor/bin/hw/android.hardware.security.keymint@2.0-unisoc.service.trusty',
+        'vendor/lib64/libkeymint.so',
+    ): blob_fixup().add_needed('android.hardware.security.rkp-V2-ndk.so'),
     # SetTaskProfiles(int, const vector<string>&, bool)
     'vendor/bin/hw/vendor.unisoc.hardware.power-service': blob_fixup()
         .add_needed('libprocessgroup_shim.so'),

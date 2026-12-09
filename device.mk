@@ -173,6 +173,31 @@ $(call inherit-product, vendor/xiaomi/arctic/extra-odm/extra.mk)
 PRODUCT_PACKAGES += \
     arctic_vendor_base_overrides
 
+# Former VNDK libs needed only by stock blobs without soong deps (overlay-copied libs and blobs
+# replacing an AOSP module, D55); found by Workdir tools/check-vendor-needed.py on build p8d
+PRODUCT_PACKAGES += \
+    android.hardware.graphics.bufferqueue@1.0.vendor \
+    android.hardware.graphics.bufferqueue@2.0.vendor \
+    android.hardware.keymaster-V3-ndk.vendor \
+    android.hardware.media.bufferpool@2.0.vendor \
+    android.hardware.media.omx@1.0.vendor \
+    android.hardware.media@1.0.vendor \
+    android.hardware.nfc-V1-ndk.vendor \
+    android.hardware.renderscript@1.0.vendor \
+    android.hardware.security.rkp-V2-ndk.vendor \
+    android.hardware.sensors-V1-ndk.vendor \
+    android.hardware.wifi.supplicant-V1-ndk.vendor \
+    android.hidl.safe_union@1.0.vendor \
+    libminijail.vendor \
+    libradio_metadata.vendor \
+    libstagefright_bufferqueue_helper-v33 \
+    libstagefright_omx.vendor \
+    libstagefright_xmlparser.vendor
+
+# AOSP adds vndservice only for shipping level <= 29; the stock vendor had it
+PRODUCT_PACKAGES += \
+    vndservice
+
 # Stock vendor_dlkm module loading config + bootmode load lists (init.insmod.sh reads these via
 # /vendor/lib/modules -> /vendor_dlkm/lib/modules; kernel.mk generates modules.load/dep/alias/softdep).
 PRODUCT_COPY_FILES += \

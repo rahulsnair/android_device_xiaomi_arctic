@@ -94,7 +94,6 @@ vendor/bin/hw/android.hardware.neuralnetworks@aidl-service-armnn-gpu;DISABLE_DEP
 vendor/bin/hw/android.hardware.nfc-service.nxp;DISABLE_DEPS;MODULE=android.hardware.nfc-service.nxp|b488e5d0d8080771ba50c1fbacd6e276b787cabf
 vendor/bin/hw/android.hardware.security.keymint@2.0-unisoc.service.trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic|04631464b2feb18beb04ff491e97446a26623329
 vendor/bin/hw/android.hardware.sensors-service.multihal;DISABLE_DEPS;MODULE=android.hardware.sensors-service.multihal|1995513901fd47f67587128689dc35d92fc7622b
-vendor/bin/hw/android.hardware.usb-service.unisoc;DISABLE_DEPS;MODULE_SUFFIX=_arctic|64b9c1a4de5e1b64954b8e7fa8fa0f735bc4480a
 vendor/bin/hw/android.hardware.wifi@1.0-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|34ba1e8c1ba7f13dfec943afffd2af850ddab283
 vendor/bin/hw/hostapd;DISABLE_DEPS;MODULE_SUFFIX=_arctic|653a6da8813a7bfad24f14ae19695fa7da7cf338
 vendor/bin/hw/lc_lockant;DISABLE_DEPS;MODULE_SUFFIX=_arctic|31fe98127749999536c361e8e2a2c8b3671cc607
@@ -488,7 +487,6 @@ vendor/etc/init/android.hardware.media.omx@1.0-service.rc;EXTRACT_ONLY|fa9a04099
 vendor/etc/init/android.hardware.neuralnetworks@aidl-service-armnn-gpu.rc|ef6254a8b570e38797760e37d6d882782a5b7c71
 vendor/etc/init/android.hardware.security.keymint@2.0-unisoc.service.trusty.rc|330faac3411bca3f2c19bae014bb3105c542e738
 vendor/etc/init/android.hardware.sensors-service-multihal.rc;EXTRACT_ONLY|6875550a4b2389ac8c9c379295d402b62c646329
-vendor/etc/init/android.hardware.usb-service.unisoc.rc|60686986f6e340376a8af1190cbe28554b60bcd5
 vendor/etc/init/android.hardware.wifi.hostapd-service.rc|26c43d4e7f78acebf40c0be95d845ecdedb5eb38
 vendor/etc/init/android.hardware.wifi.supplicant-service.rc|aafd0b5ee666f1621abebf520c879f87cbb864a3
 vendor/etc/init/android.hardware.wifi@1.0-service.rc|9a3dae9fae49a721d329aea450aa69ad93805ca7
@@ -1128,7 +1126,6 @@ vendor/etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml;EXT
 vendor/etc/vintf/manifest/android.hardware.security.keymint@2.0-unisoc.service.trusty.xml;EXTRACT_ONLY|60468db5ff54f3a9d9aedc6ba2bc3b7c13375147
 vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml;EXTRACT_ONLY|bc63aab099e1b92ac9b50b9a9b935990bc224de0
 vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.xml;EXTRACT_ONLY|1d8dff01b6932d39c6c8ed28e760a2b187df2c81
-vendor/etc/vintf/manifest/android.hardware.usb-service.unisoc.xml;EXTRACT_ONLY|a0421082b8053a6208de9655c74c776771b0b518
 vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml;EXTRACT_ONLY|694286ecdd2bff23403688c052d62bde28f2f762
 vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml;EXTRACT_ONLY|96269e37184ea87ad80b663d20440893cf8cfd3a
 vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml;EXTRACT_ONLY|580e6e61b5941a5214a604a43252df0389bd1bc8

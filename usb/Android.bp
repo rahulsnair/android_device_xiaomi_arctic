@@ -1,0 +1,32 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// AIDL USB HAL: AOSP's example (hardware/interfaces/usb/aidl/default) with the behaviour of the
+// stock Unisoc android.hardware.usb-service.unisoc: enableUsbData through usb_notify,
+// limitPowerTransfer through the battery's charge_control_limit, resetUsbPort unbinds the UDC,
+// and the Type-C sink_ready/sink_default uevents set the gadget's bmAttributes/MaxPower.
+// Linked statically apart from LLNDK libraries (see health/Android.bp).
+cc_binary {
+    name: "android.hardware.usb-service.arctic",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: [
+        "service.cpp",
+        "Usb.cpp",
+    ],
+    stl: "c++_static",
+    static_libs: [
+        "android.hardware.usb-V3-ndk",
+        "libbase",
+        "libcutils",
+        "libutils",
+    ],
+    shared_libs: [
+        "libbinder_ndk",
+        "liblog",
+    ],
+    init_rc: ["android.hardware.usb-service.arctic.rc"],
+    vintf_fragments: ["android.hardware.usb-service.arctic.xml"],
+}

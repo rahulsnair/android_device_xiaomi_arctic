@@ -98,6 +98,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     com.android.hardware.rebootescrow
 
+# USB (AOSP example + the stock Unisoc nodes, usb/)
+PRODUCT_PACKAGES += \
+    android.hardware.usb-service.arctic
+
 # Recovery HALs (AOSP): boot control on misc via libboot_control. The phone's misc uses the AOSP
 # bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
 # libboot_control too, so both sides read/write the same slot data.

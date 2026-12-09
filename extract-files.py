@@ -121,8 +121,12 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup().add_needed(libui_shim),
     # BoringSSL: struct layouts changed since v33 (ASN1_ITEM 56 -> 48 bytes; the stock keymaster/
     # keymint libs and hostapd/wpa_supplicant build their own ASN.1 templates): every stock user
-    # gets the v33 libcrypto/libssl (not the vendor boringssl_self_test, it tests the A16 one)
+    # gets the v33 libcrypto/libssl. The vendor boringssl_self_test too: it self-tests (and flags
+    # as tested) the libcrypto the vendor uses, and with no A16 user left A16's is not installed
+    # (missing lib = reboot_on_failure at early-init)
     (
+        'vendor/bin/boringssl_self_test32',
+        'vendor/bin/boringssl_self_test64',
         'odm/lib/liboemcrypto.so',
         'odm/lib64/liboemcrypto.so',
         'vendor/bin/mtd_trusty',

@@ -92,7 +92,6 @@ vendor/bin/hw/android.hardware.media.c2@1.1-unisoc-service;DISABLE_DEPS;MODULE_S
 vendor/bin/hw/android.hardware.media.omx@1.0-service;DISABLE_DEPS;MODULE=android.hardware.media.omx@1.0-service|339f4ed8e11b6670e10d38072c04b91562254bdd
 vendor/bin/hw/android.hardware.neuralnetworks@aidl-service-armnn-gpu;DISABLE_DEPS;MODULE_SUFFIX=_arctic|7859ff799da429038c93f338416ddda03259b6d1
 vendor/bin/hw/android.hardware.nfc-service.nxp;DISABLE_DEPS;MODULE=android.hardware.nfc-service.nxp|b488e5d0d8080771ba50c1fbacd6e276b787cabf
-vendor/bin/hw/android.hardware.rebootescrow-service.default;DISABLE_DEPS;MODULE_SUFFIX=_arctic|2e7e3df53e36c9ed9006a7969d581acb654ca70e
 vendor/bin/hw/android.hardware.security.keymint@2.0-unisoc.service.trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic|04631464b2feb18beb04ff491e97446a26623329
 vendor/bin/hw/android.hardware.sensors-service.multihal;DISABLE_DEPS;MODULE=android.hardware.sensors-service.multihal|1995513901fd47f67587128689dc35d92fc7622b
 vendor/bin/hw/android.hardware.usb-service.unisoc;DISABLE_DEPS;MODULE_SUFFIX=_arctic|64b9c1a4de5e1b64954b8e7fa8fa0f735bc4480a
@@ -534,7 +533,6 @@ vendor/etc/init/miface.rc|9d9e17e4bc2a8c0165d06951b910c77417512c71
 vendor/etc/init/modem_control.rc|ff319da6d4af0150d54598f94699877c59908d9b
 vendor/etc/init/network-default.rc|17898215f40149b0b4e5a94cd4b46d14c8bbbf51
 vendor/etc/init/nfc-service-nxp.rc;EXTRACT_ONLY|0610ab2b285e94feadee820fe79e1e468445dc05
-vendor/etc/init/rebootescrow-default.rc|9b96e1cf958e8ae6ac2cd2d7c2f198df73c91cc4
 vendor/etc/init/refnotify.rc|4b696681025bca7c60d7945d4a31ad0a21e18b07
 vendor/etc/init/rpmbserver.rc|f1bd5346c9449bd55296137c502f00c0ecfe9d00
 vendor/etc/init/srtd.rc|f36273ac99733bf123dd79736b4d28b1749a2a1a
@@ -1148,7 +1146,6 @@ vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.cld.xml;EXTRACT_ONLY|0
 vendor/etc/vintf/manifest/memtrack.xml;EXTRACT_ONLY|dd85b3310a15ee09ba9c3b4b9b49e0b4dab1c301
 vendor/etc/vintf/manifest/mi-misight.xml;EXTRACT_ONLY|c95badfafc49e27fccbb51ec1efa9110068e542c
 vendor/etc/vintf/manifest/network-default.xml;EXTRACT_ONLY|42d8a7fc8204b59cffef59c232287b42ab582e94
-vendor/etc/vintf/manifest/rebootescrow-default.xml;EXTRACT_ONLY|3d91472c26abf11050471db8b604e8f81dd23b29
 vendor/etc/vintf/manifest/trusty-default.xml;EXTRACT_ONLY|4f3a1bd017553ee9bb6c1b37b4b4f84ff2ca6b0f
 vendor/etc/vintf/manifest/unionpnp_service-default.xml;EXTRACT_ONLY|31f8d2ea99b94465c23c6c30b00f8692a4aadac1
 vendor/etc/vintf/manifest/vendor-fingerprintmmi-default.xml;EXTRACT_ONLY|1fb93e57453be2ad9492b6fd404e2d79ada14123

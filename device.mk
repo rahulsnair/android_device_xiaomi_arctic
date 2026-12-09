@@ -94,6 +94,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.arctic
 
+# Reboot escrow (AOSP default in its vendor APEX; /dev/block/pmem0 from ro.rebootescrow.device)
+PRODUCT_PACKAGES += \
+    com.android.hardware.rebootescrow
+
 # Recovery HALs (AOSP): boot control on misc via libboot_control. The phone's misc uses the AOSP
 # bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
 # libboot_control too, so both sides read/write the same slot data.

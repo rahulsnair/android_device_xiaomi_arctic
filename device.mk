@@ -13,6 +13,10 @@ DEVICE_PATH := device/xiaomi/arctic
 # (ro.board.first_api_level / ro.board.api_level, see BoardConfig.mk).
 PRODUCT_SHIPPING_API_LEVEL := 36
 
+# The stock A13 vendor/odm ELFs are 4K-aligned (kernel page size 4K); shipping level 36 would make
+# check_elf demand 16K alignment of every prebuilt (D55: the blobs now have check_elf).
+PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
+
 # HIDL runtime for the A13 vendor (HIDL audio 7.1 etc.). AOSP adds these only when the shipping
 # level is <= 34 (PRODUCT_PACKAGES_SHIPPING_API_LEVEL_34); stock system_ext ships them too.
 PRODUCT_PACKAGES += \

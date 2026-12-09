@@ -7,11 +7,11 @@
 odm/bin/fm_tools;MODULE_SUFFIX=_arctic_odm|8013a444382ce017eb60775ce5283b891c02bc3a
 
 # odm/bin/hw
-odm/bin/hw/android.hardware.weaver;MODULE_SUFFIX=_arctic_odm|ced870bbf330b125ae52517522dbae50e20c3a5f
-odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl;MODULE_SUFFIX=_arctic_odm|ced73374a375bc83b3e6f6b6da4994d50ae8df6f
+odm/bin/hw/android.hardware.weaver;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|ced870bbf330b125ae52517522dbae50e20c3a5f
+odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|ced73374a375bc83b3e6f6b6da4994d50ae8df6f
 
 # odm/bin/mlipayd_trusty
-odm/bin/mlipayd_trusty;MODULE_SUFFIX=_arctic_odm|0d1d0bc85de61efd6fc12b7dbb9b1a0d5a9b42b3
+odm/bin/mlipayd_trusty;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|0d1d0bc85de61efd6fc12b7dbb9b1a0d5a9b42b3
 
 # odm/bin/mrmd_trusty
 odm/bin/mrmd_trusty;MODULE_SUFFIX=_arctic_odm|0c3eedf1cab4ebd6d72994b3d837c18e8b9f8dc0
@@ -927,16 +927,16 @@ odm/lib/libcampss_ext.so;MODULE_SUFFIX=_arctic_odm|685505a8535721f09aa68c59bbd4b
 odm/lib/libcamsensor.so;MODULE_SUFFIX=_arctic_odm|79016729bed59e7513df1ddada287a90c23de793
 
 # odm/lib/libcodec2_unisoc_avcdec_secure.so
-odm/lib/libcodec2_unisoc_avcdec_secure.so;MODULE_SUFFIX=_arctic_odm|b66ce8199999d56dee31b7488a8e18827f6da1ca
+odm/lib/libcodec2_unisoc_avcdec_secure.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|b66ce8199999d56dee31b7488a8e18827f6da1ca
 
 # odm/lib/libcodec2_unisoc_avcenc_secure.so
-odm/lib/libcodec2_unisoc_avcenc_secure.so;MODULE_SUFFIX=_arctic_odm|fe83a02754eadaf9d8f74314cf7f19027a5f974c
+odm/lib/libcodec2_unisoc_avcenc_secure.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|fe83a02754eadaf9d8f74314cf7f19027a5f974c
 
 # odm/lib/libcodec2_unisoc_hevcdec_secure.so
-odm/lib/libcodec2_unisoc_hevcdec_secure.so;MODULE_SUFFIX=_arctic_odm|23a9745656badc3d65cadefb3251cad4267f0b8b
+odm/lib/libcodec2_unisoc_hevcdec_secure.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|23a9745656badc3d65cadefb3251cad4267f0b8b
 
 # odm/lib/libcodec2_unisoc_vp9dec_secure.so
-odm/lib/libcodec2_unisoc_vp9dec_secure.so;MODULE_SUFFIX=_arctic_odm|1db401c36bc2bc1ffa0122201e0e733842d64163
+odm/lib/libcodec2_unisoc_vp9dec_secure.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|1db401c36bc2bc1ffa0122201e0e733842d64163
 
 # odm/lib/liblwp3rdnodes.so
 odm/lib/liblwp3rdnodes.so;MODULE_SUFFIX=_arctic_odm|72218eff9311f537a30b9ff36f9ddf75d0bb8b6d
@@ -945,7 +945,7 @@ odm/lib/liblwp3rdnodes.so;MODULE_SUFFIX=_arctic_odm|72218eff9311f537a30b9ff36f9d
 odm/lib/libmialgo_sd.so;MODULE_SUFFIX=_arctic_odm|291ce3d51517d2ae798af0ecd51db5bd4f57665a
 
 # odm/lib/libmlipay_trusty.so
-odm/lib/libmlipay_trusty.so;MODULE_SUFFIX=_arctic_odm|c67cbbd69fbe76d3eea595cc115373ef4cd99bfd
+odm/lib/libmlipay_trusty.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|c67cbbd69fbe76d3eea595cc115373ef4cd99bfd
 
 # odm/lib/libmorpho_HDSR.so
 odm/lib/libmorpho_HDSR.so;MODULE_SUFFIX=_arctic_odm|4b689ee60a99215f98d837292e7c68b61d4ca534
@@ -960,7 +960,7 @@ odm/lib/libmorpho_ImageRefiner.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|064
 odm/lib/libmpbase.so;MODULE_SUFFIX=_arctic_odm|89cbecf5df0fe3db34da6df64c74fe0bde33e4b3
 
 # odm/lib/liboemcrypto.so
-odm/lib/liboemcrypto.so;MODULE_SUFFIX=_arctic_odm|bc0fcd5eaec4558d582b443c28236f771ea14557
+odm/lib/liboemcrypto.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|bc0fcd5eaec4558d582b443c28236f771ea14557
 
 # odm/lib/libomx_avcdec_hw_sprd_secure.so
 odm/lib/libomx_avcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|66c7c6059e32ef3315193fa8981864a7f82f2d0a
@@ -1134,10 +1134,10 @@ odm/lib64/liblwp3rdnodes.so;MODULE_SUFFIX=_arctic_odm|83bfdebaaf9a1153c5ceb06c78
 odm/lib64/libmialgo_sd.so;MODULE_SUFFIX=_arctic_odm|cdf525b97dea187ef285aceb9c7c353de704ef34
 
 # odm/lib64/libmiriskmanager_trusty.so
-odm/lib64/libmiriskmanager_trusty.so;MODULE_SUFFIX=_arctic_odm|bfd68018d2ff74991ff3921a76b70190e58a5db6
+odm/lib64/libmiriskmanager_trusty.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|bfd68018d2ff74991ff3921a76b70190e58a5db6
 
 # odm/lib64/libmlipay_trusty.so
-odm/lib64/libmlipay_trusty.so;MODULE_SUFFIX=_arctic_odm|b4d2c68a3e39c212af954cc2914facec4d052b5c
+odm/lib64/libmlipay_trusty.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|b4d2c68a3e39c212af954cc2914facec4d052b5c
 
 # odm/lib64/libmorpho_HDSR.so
 odm/lib64/libmorpho_HDSR.so;MODULE_SUFFIX=_arctic_odm|9209cae6274d547bf4d0eda4d4f2a533788fbec5
@@ -1152,7 +1152,7 @@ odm/lib64/libmorpho_ImageRefiner.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|9
 odm/lib64/libmpbase.so;MODULE_SUFFIX=_arctic_odm|04999d59d63c2757779c7ef9a7163b3cdd76ac85
 
 # odm/lib64/liboemcrypto.so
-odm/lib64/liboemcrypto.so;MODULE_SUFFIX=_arctic_odm|31733019ee72efe3f30f79c7906bc5f897ed7ea8
+odm/lib64/liboemcrypto.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|31733019ee72efe3f30f79c7906bc5f897ed7ea8
 
 # odm/lib64/libomx_avcdec_hw_sprd_secure.so
 odm/lib64/libomx_avcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|85007d8bc25933607bb9add0fae53e47741140e1

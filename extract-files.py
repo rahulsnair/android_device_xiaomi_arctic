@@ -56,7 +56,12 @@ def lib_fixup_stock_module(lib: str, partition: str, *args, **kwargs):
 
 
 lib_fixups: lib_fixups_user_type = {
-    **lib_fixups,
+    # the stock libs win over the defaults (stock libprotobuf-cpp-*-3.9.1 are overlay-copied)
+    **{
+        tuple(lib for lib in libs if lib not in lib_modules): fixup
+        for libs, fixup in lib_fixups.items()
+        if any(lib not in lib_modules for lib in libs)
+    },
     tuple(lib_modules): lib_fixup_stock_module,
 }
 

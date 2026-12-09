@@ -27,7 +27,7 @@ cc_prebuilt_library_shared {
         "liblog",
         "libnativewindow",
         "libstagefright_foundation",
-        "libui",
+        "libui-v33",
         "libutils",
         "libvndksupport",
     ],
@@ -75,6 +75,46 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: ["v33/arm64/libssl-v33.so"],
+        },
+    },
+}
+
+// compat/copy-v33-libs.sh (libbase.so NEEDED -> libbase-v33.so). The graphics allocator-V1 /
+// common-V3 AIDL libs it also needs are in PRODUCT_PACKAGES, not shared_libs: Soong's AIDL check
+// would see them next to the V2 / V7 of the A16 libs (check_elf off for this module).
+cc_prebuilt_library_shared {
+    name: "libui-v33",
+    vendor: true,
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "both",
+    shared_libs: [
+        "android.hardware.graphics.allocator@2.0",
+        "android.hardware.graphics.allocator@3.0",
+        "android.hardware.graphics.allocator@4.0",
+        "android.hardware.graphics.common@1.2",
+        "android.hardware.graphics.mapper@2.0",
+        "android.hardware.graphics.mapper@2.1",
+        "android.hardware.graphics.mapper@3.0",
+        "android.hardware.graphics.mapper@4.0",
+        "libbase-v33",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libgralloctypes",
+        "libhidlbase",
+        "liblog",
+        "libsync",
+        "libutils",
+    ],
+    target: {
+        android_arm: {
+            srcs: ["v33/arm/libui-v33.so"],
+        },
+        android_arm64: {
+            srcs: ["v33/arm64/libui-v33.so"],
         },
     },
 }

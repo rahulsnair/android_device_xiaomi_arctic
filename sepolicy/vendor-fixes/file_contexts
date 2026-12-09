@@ -1,0 +1,7 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Source-built HALs that replace stock ones under a new name
+/vendor/bin/hw/android\.hardware\.health-service\.arctic    u:object_r:hal_health_default_exec:s0

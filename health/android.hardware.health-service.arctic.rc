@@ -1,0 +1,13 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Same as the stock health rc (no BLOCK_SUSPEND: the stock vendor policy does not grant it).
+# No vendor.charger service: off-mode charging is the stock Unisoc charge (charge.rc).
+service vendor.health-default /vendor/bin/hw/android.hardware.health-service.arctic
+    class hal
+    user system
+    group system
+    capabilities WAKE_ALARM
+    file /dev/kmsg w

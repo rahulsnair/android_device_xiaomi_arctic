@@ -86,6 +86,10 @@ ARCTIC_TOUCH_FW := \
 PRODUCT_COPY_FILES += \
     $(foreach f,$(ARCTIC_TOUCH_FW),vendor/xiaomi/arctic/proprietary/odm/firmware/$(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/firmware/$(f))
 
+# Health (AOSP default implementation; off-mode charging stays the stock Unisoc charge, health/)
+PRODUCT_PACKAGES += \
+    android.hardware.health-service.arctic
+
 # Recovery HALs (AOSP): boot control on misc via libboot_control. The phone's misc uses the AOSP
 # bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
 # libboot_control too, so both sides read/write the same slot data.

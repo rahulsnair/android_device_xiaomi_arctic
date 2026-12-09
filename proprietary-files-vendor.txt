@@ -88,7 +88,6 @@ vendor/bin/hw/android.hardware.dumpstate-service.xiaomi;DISABLE_DEPS;MODULE_SUFF
 vendor/bin/hw/android.hardware.gatekeeper@1.0-service.trusty;DISABLE_DEPS;MODULE_SUFFIX=_arctic|57ddd1b0014ebe0f35a246f10b9c2e8d755d62ce
 vendor/bin/hw/android.hardware.graphics.allocator@4.0-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|e53c6ea74e92da7dbe8fcf54a39b16546f7ba123
 vendor/bin/hw/android.hardware.graphics.composer@2.4-service;DISABLE_DEPS;MODULE=android.hardware.graphics.composer@2.4-service|67e8a57e46fbae3f767b6bcb5c2419cc715661e1
-vendor/bin/hw/android.hardware.health-service.example;DISABLE_DEPS;MODULE=android.hardware.health-service.example|9fc39628848197b8b4285fb79b8780592e7de4ee
 vendor/bin/hw/android.hardware.media.c2@1.1-unisoc-service;DISABLE_DEPS;MODULE_SUFFIX=_arctic|35cde6d55d588d2118c1cec982eff9ab44b207f2
 vendor/bin/hw/android.hardware.media.omx@1.0-service;DISABLE_DEPS;MODULE=android.hardware.media.omx@1.0-service|339f4ed8e11b6670e10d38072c04b91562254bdd
 vendor/bin/hw/android.hardware.neuralnetworks@aidl-service-armnn-gpu;DISABLE_DEPS;MODULE_SUFFIX=_arctic|7859ff799da429038c93f338416ddda03259b6d1
@@ -487,7 +486,6 @@ vendor/etc/init/android.hardware.drm-service.widevine.rc|54c79ef531c9c135fa234a8
 vendor/etc/init/android.hardware.gatekeeper@1.0-service.trusty.rc|24bf239f09757c08ba5079bfe78e2fd982cbc80c
 vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc|0417d92e52088b42081845eddd3eecdba4213370
 vendor/etc/init/android.hardware.graphics.composer@2.4-service.rc;EXTRACT_ONLY|9dc5814006d8ea969d67ca365134029151b508ae
-vendor/etc/init/android.hardware.health-service.example.rc;EXTRACT_ONLY|7fdfcfb791ee281c920f6baadc3a01fadd969703
 vendor/etc/init/android.hardware.media.c2@1.1-unisoc-service.rc|a93190f40f7984eda1c968dad3173e2723c4da8e
 vendor/etc/init/android.hardware.media.omx@1.0-service.rc;EXTRACT_ONLY|fa9a04099519f3dc76dfee111a28fa67c5b2c18a
 vendor/etc/init/android.hardware.neuralnetworks@aidl-service-armnn-gpu.rc|ef6254a8b570e38797760e37d6d882782a5b7c71
@@ -1133,7 +1131,6 @@ vendor/etc/vintf/manifest/android.hardware.camera.provider@2.7-service.xml;EXTRA
 vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml;EXTRACT_ONLY|fb087cd01fd270e53e4ea916b9da8d2f6c73b896
 vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml;EXTRACT_ONLY|5153699452bf52188dd89276db5f7cb2715d9f67
 vendor/etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml;EXTRACT_ONLY|66312ec44944613ffd6badcde15bc78096fe36bd
-vendor/etc/vintf/manifest/android.hardware.health-service.example.xml;EXTRACT_ONLY|82fa23508396fdd345e3be9d3ca7a183987d7c57
 vendor/etc/vintf/manifest/android.hardware.security.keymint@2.0-unisoc.service.trusty.xml;EXTRACT_ONLY|60468db5ff54f3a9d9aedc6ba2bc3b7c13375147
 vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml;EXTRACT_ONLY|bc63aab099e1b92ac9b50b9a9b935990bc224de0
 vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.xml;EXTRACT_ONLY|1d8dff01b6932d39c6c8ed28e760a2b187df2c81

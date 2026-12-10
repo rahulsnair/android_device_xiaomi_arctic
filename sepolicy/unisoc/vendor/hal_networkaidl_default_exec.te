@@ -1,6 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-set_prop(hal_networkaidl_default_exec, system_prop)

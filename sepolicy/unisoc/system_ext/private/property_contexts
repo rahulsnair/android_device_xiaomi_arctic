@@ -1,5 +1,0 @@
-# From the stock system_ext_property_contexts
-persist.unipnp.      u:object_r:unipnp_prop:s0
-vendor.unipnp.      u:object_r:unipnp_prop:s0
-ro.telephony.se.enable      u:object_r:system_se_prop:s0
-persist.sys.sf.hwc.  u:object_r:sf_hwc_prop:s0

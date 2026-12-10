@@ -1,6 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-unix_socket_connect(traced_probes, property, init)

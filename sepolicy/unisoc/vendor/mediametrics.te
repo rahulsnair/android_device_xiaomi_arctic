@@ -1,9 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-get_prop(mediametrics, media_prop)
-
-allow mediametrics security_service:service_manager find;
-allow mediametrics vendor_audio_prop:file read;

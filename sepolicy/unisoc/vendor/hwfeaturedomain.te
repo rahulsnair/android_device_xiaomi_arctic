@@ -1,7 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-allow hwfeaturedomain hwfeature:dir rw_dir_perms;
-allow hwfeaturedomain hwfeature:file rw_file_perms;

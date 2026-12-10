@@ -1,5 +1,9 @@
 [
   {
+    "repository": "android_device_unisoc_sepolicy_vndr",
+    "target_path": "device/unisoc/sepolicy_vndr"
+  },
+  {
     "repository": "android_kernel_xiaomi_arctic",
     "target_path": "kernel/xiaomi/arctic"
   },

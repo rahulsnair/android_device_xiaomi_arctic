@@ -417,19 +417,11 @@ BOARD_AVB_DTBO_ROLLBACK_INDEX_LOCATION := 6
 VENDOR_SECURITY_PATCH := 2026-03-05
 BOOT_SECURITY_PATCH := 2026-03-05
 
-# SELinux vendor + odm policy (sepolicy/README.md): unisoc/vendor = Unisoc-generic part (kept free of
-# arctic types so it can become a shared repo), vendor = arctic (Xiaomi/Longcheer) part.
-BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/vendor $(DEVICE_PATH)/sepolicy/vendor
+# SELinux: Unisoc platform policy (vendor + system_ext), then the arctic (Xiaomi/Longcheer) part
+# (sepolicy/README.md).
+include device/unisoc/sepolicy_vndr/SEPolicy.mk
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 BOARD_ODM_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/odm
-
-# SELinux system_ext policy.
-# Unisoc system_ext public types the Unisoc vendor policy uses (stock system_ext public policy,
-# sepolicy/unisoc/system_ext/public/unisoc_types.te) + their frozen API-33 copy for the mapping.
-SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/system_ext/public
-SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/system_ext/private
-# Unisoc IMS (ims_bridged, IMS binder services).
-SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/system_ext/ims
-BOARD_SYSTEM_EXT_SEPOLICY_PREBUILT_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/system_ext
 # Stock (HyperOS) system-side property labels the stock vendor reads (else default_prop denials).
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/stock-props
 

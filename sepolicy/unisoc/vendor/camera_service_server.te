@@ -1,7 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-binder_call(camera_service_server, hal_face_default)
-binder_call(camera_service_server, hal_sensors_default)

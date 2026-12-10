@@ -1,7 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-allow hal_trusted_se_server hal_trusted_se_client:binder call;
-allow hal_trusted_se_server hal_trusted_se_client:fd use;

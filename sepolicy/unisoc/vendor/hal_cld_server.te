@@ -1,9 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-add_hwservice(hal_cld_server, hal_cld_hwservice)
-
-allow hal_cld_server hal_cld_client:binder call;
-allow hal_cld_server hal_cld_client:fd use;

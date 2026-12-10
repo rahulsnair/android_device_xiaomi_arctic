@@ -1,8 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-allow hal_oemlock_default sysfs_ddr_dfs:dir { getattr open read search };
-allow hal_oemlock_default sysfs_ddr_dfs:file { getattr open read write };
-allow hal_oemlock_default teetz_device:chr_file { ioctl open read write };

@@ -1,6 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-add_hwservice(hal_soter_server, hal_soter_hwservice)

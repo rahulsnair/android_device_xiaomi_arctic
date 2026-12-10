@@ -16,12 +16,10 @@ vendor.sprd.hardware.ifaa.IIfaa/default u:object_r:hal_ifaaaidl_service:s0
 vendor.sprd.hardware.network.INetworkControl/default u:object_r:hal_networkaidl_service:s0
 vendor.sprd.hardware.power::IPower u:object_r:hal_power_service:s0
 vendor.sprd.hardware.soter.ISoter/default u:object_r:hal_soter_service:s0
-vendor.sprd.hardware.tool.IToolControl/default u:object_r:hal_toolaidl_service:s0
 vendor.sprd.hardware.trusty.ITrustyClientProvider/default u:object_r:hal_trustyclientaidl_service:s0
 vendor.sprd.hardware.tui.ITui/default u:object_r:hal_tui_service:s0
 vendor.sprd.hardware.unipnp.IUnionPnP/default u:object_r:hal_unionpnp_service:s0
 vendor.tms.tmsnfc_aidl.ITmsNfc/default u:object_r:tmsnfc_aidl_service:s0
-vendor.unisoc.hardware.ai_engine.IAIEngineControl/default u:object_r:hal_ai_engine_service:s0
 vendor.unisoc.hardware.camera.postproc.ICameraPostProcService/default u:object_r:camerapostproc_service:s0
 vendor.unisoc.hardware.radio.data.IExtRadioData/slot1 u:object_r:ext_radio_service:s0
 vendor.unisoc.hardware.radio.data.IExtRadioData/slot2 u:object_r:ext_radio_service:s0

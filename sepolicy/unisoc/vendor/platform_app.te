@@ -32,8 +32,6 @@ allow platform_app coredump_file:file { create getattr open read rename write };
 allow platform_app embmsd_socket:sock_file { getattr read write };
 allow platform_app ext_radio_service:service_manager find;
 allow platform_app fm_device:chr_file { ioctl open read write };
-allow platform_app hal_ai_engine_default:binder call;
-allow platform_app hal_ai_engine_service:service_manager find;
 allow platform_app hal_extGnss_service:hwservice_manager find;
 allow platform_app hal_extGnss_service:service_manager find;
 allow platform_app hal_gnss_ext_default:binder call;

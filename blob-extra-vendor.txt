@@ -205,35 +205,9 @@ prebuilt	arctic_vendor_app_UASetting_UASetting_apk	app/UASetting/UASetting.apk
 prebuilt	arctic_vendor_app_UASetting_oat_arm64_UASetting_odex	app/UASetting/oat/arm64/UASetting.odex
 prebuilt	arctic_vendor_bin_create_splloader_dual_slot_byname_path_sh	bin/create_splloader_dual_slot_byname_path.sh
 prebuilt	arctic_vendor_bin_init_insmod_sh	bin/init.insmod.sh
-prebuilt	arctic_vendor_bin_power_backlight_readme	bin/power/backlight/readme
-prebuilt	arctic_vendor_bin_power_cpu_dvfs_readme	bin/power/cpu/dvfs/readme
-prebuilt	arctic_vendor_bin_power_cpu_fix_freq_readme	bin/power/cpu/fix_freq/readme
-prebuilt	arctic_vendor_bin_power_cpu_hotplug_readme	bin/power/cpu/hotplug/readme
-prebuilt	arctic_vendor_bin_power_cpu_lit_freq_readme	bin/power/cpu/lit_freq/readme
-prebuilt	arctic_vendor_bin_power_cpu_loading_readme	bin/power/cpu/loading/readme
-prebuilt	arctic_vendor_bin_power_cpu_trans_table_readme	bin/power/cpu/trans_table/readme
-prebuilt	arctic_vendor_bin_power_ddr_bm_readme	bin/power/ddr/bm/readme
-prebuilt	arctic_vendor_bin_power_ddr_bm_tool_log_to_csv_sh	bin/power/ddr/bm/tool/log_to_csv.sh
-prebuilt	arctic_vendor_bin_power_ddr_fix_freq_readme	bin/power/ddr/fix_freq/readme
-prebuilt	arctic_vendor_bin_power_ddr_loading_readme	bin/power/ddr/loading/readme
-prebuilt	arctic_vendor_bin_power_ddr_trans_table_readme	bin/power/ddr/trans_table/readme
-prebuilt	arctic_vendor_bin_power_frame_readme	bin/power/frame/readme
-prebuilt	arctic_vendor_bin_power_gpu_fix_freq_readme	bin/power/gpu/fix_freq/readme
-prebuilt	arctic_vendor_bin_power_gpu_loading_readme	bin/power/gpu/loading/readme
-prebuilt	arctic_vendor_bin_power_gpu_trans_table_readme	bin/power/gpu/trans_table/readme
-prebuilt	arctic_vendor_bin_power_interrupt_readme	bin/power/interrupt/readme
-prebuilt	arctic_vendor_bin_power_loadings_readme	bin/power/loadings/readme
-prebuilt	arctic_vendor_bin_power_loadings_tool_loading_sh	bin/power/loadings/tool/loading.sh
-prebuilt	arctic_vendor_bin_power_paras_readme	bin/power/paras/readme
-prebuilt	arctic_vendor_bin_power_paras_tool_para_sh	bin/power/paras/tool/para.sh
-prebuilt	arctic_vendor_bin_power_tops_readme	bin/power/tops/readme
-prebuilt	arctic_vendor_bin_power_total_readme	bin/power/total/readme
-prebuilt	arctic_vendor_bin_power_total_tool_total_sh	bin/power/total/tool/total.sh
 prebuilt	arctic_vendor_bin_region_monitor_sh	bin/region_monitor.sh
 prebuilt	arctic_vendor_bin_speedrestrictor_sh	bin/speedrestrictor.sh
 prebuilt	arctic_vendor_bin_swappiness_sh	bin/swappiness.sh
-prebuilt	arctic_vendor_bin_trafficshow_sh	bin/trafficshow.sh
-prebuilt	arctic_vendor_etc_vintf_manifest_ai_engine_default_xml	etc/vintf/manifest/ai_engine-default.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_android_hardware_camera_provider_2_7_service_xml	etc/vintf/manifest/android.hardware.camera.provider@2.7-service.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_android_hardware_gatekeeper_1_0_service_trusty_xml	etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_android_hardware_security_keymint_2_0_unisoc_service_trusty_xml	etc/vintf/manifest/android.hardware.security.keymint@2.0-unisoc.service.trusty.xml
@@ -252,24 +226,16 @@ prebuilt	arctic_vendor_etc_vintf_manifest_hdcp_default_xml	etc/vintf/manifest/hd
 prebuilt	arctic_vendor_etc_vintf_manifest_lights_xml	etc/vintf/manifest/lights.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_manifest_android_hardware_drm_service_widevine_xml	etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_manifest_media_c2_V1_1_unisoc_xml	etc/vintf/manifest/manifest_media_c2_V1_1_unisoc.xml
-prebuilt	arctic_vendor_etc_vintf_manifest_manifest_vendor_xiaomi_hardware_cld_xml	etc/vintf/manifest/manifest_vendor.xiaomi.hardware.cld.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_memtrack_xml	etc/vintf/manifest/memtrack.xml
-prebuilt	arctic_vendor_etc_vintf_manifest_mi_misight_xml	etc/vintf/manifest/mi-misight.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_network_default_xml	etc/vintf/manifest/network-default.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_trusty_default_xml	etc/vintf/manifest/trusty-default.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_unionpnp_service_default_xml	etc/vintf/manifest/unionpnp_service-default.xml
-prebuilt	arctic_vendor_etc_vintf_manifest_vendor_fingerprintmmi_default_xml	etc/vintf/manifest/vendor-fingerprintmmi-default.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_vendor_oemlock_default_xml	etc/vintf/manifest/vendor-oemlock-default.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_vendor_power_default_xml	etc/vintf/manifest/vendor-power-default.xml
-prebuilt	arctic_vendor_etc_vintf_manifest_vendor_tool_default_xml	etc/vintf/manifest/vendor-tool-default.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_vendor_sprd_gnss_default_xml	etc/vintf/manifest/vendor.sprd.gnss-default.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_vendor_sprd_hardware_thermal_2_0_service_xml	etc/vintf/manifest/vendor.sprd.hardware.thermal@2.0-service.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_vendor_xiaomi_hardware_displayfeature_aidl_service_xml	etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature_aidl-service.xml
 prebuilt	arctic_vendor_etc_vintf_manifest_vendor_xiaomi_hardware_micharge_1_0_xml	etc/vintf/manifest/vendor.xiaomi.hardware.micharge@1.0.xml
-prebuilt	arctic_vendor_etc_vintf_manifest_vendor_xiaomi_hardware_misys_1_0_xml	etc/vintf/manifest/vendor.xiaomi.hardware.misys@1.0.xml
-prebuilt	arctic_vendor_etc_vintf_manifest_vendor_xiaomi_hardware_misys_2_0_xml	etc/vintf/manifest/vendor.xiaomi.hardware.misys@2.0.xml
-prebuilt	arctic_vendor_etc_vintf_manifest_vendor_xiaomi_hardware_misys_3_0_xml	etc/vintf/manifest/vendor.xiaomi.hardware.misys@3.0.xml
-prebuilt	arctic_vendor_etc_vintf_manifest_vendor_xiaomi_hardware_misys_4_0_xml	etc/vintf/manifest/vendor.xiaomi.hardware.misys@4.0.xml
 prebuilt	arctic_vendor_framework_androidx_camera_extensions_impl_unisoc_jar	framework/androidx.camera.extensions.impl.unisoc.jar
 prebuilt	arctic_vendor_lib_libboost_so	lib/libboost.so
 prebuilt	arctic_vendor_overlay_AospBtOverlay_AospBtOverlay_apk	overlay/AospBtOverlay/AospBtOverlay.apk
@@ -337,11 +303,9 @@ package	lib_android_keymaster_keymint_utils-v33
 package	libcppbor_external-v33
 package	libcppcose_rkp-v33
 package	libhwc2onfbadapter-v33
-package	libkeymaster4support-v33
 package	libkeymaster_messages-v33
 package	libkeymaster_portable-v33
 package	libkeymint-v33
-package	libkeymint_support-v33
 package	libkeystore-engine-wifi-hidl-v33
 package	libkeystore-wifi-hidl-v33
 package	libpuresoftkeymasterdevice-v33
@@ -363,7 +327,6 @@ package	android.hardware.audio.effect@7.0.vendor
 package	android.hardware.audio@7.0.vendor
 package	android.hardware.audio@7.1.vendor
 package	android.hardware.biometrics.common-V2-ndk.vendor:64
-package	android.hardware.biometrics.face-V2-ndk.vendor:64
 package	android.hardware.biometrics.fingerprint-V2-ndk.vendor:64
 package	android.hardware.bluetooth.audio@2.0.vendor
 package	android.hardware.bluetooth.audio@2.1.vendor

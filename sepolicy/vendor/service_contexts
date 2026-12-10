@@ -2,15 +2,11 @@ android.hardware.biometrics.fingerprint.IFingerprint/default u:object_r:hal_fing
 com.fingerprints.fpc.extension.IFpcExtension/default u:object_r:hal_fingerprint_service:s0
 com.goodix.FingerprintService u:object_r:hal_fingerprint_service:s0
 vendor.silead.hardware.fingerprintext.ISileadFingerprint/default u:object_r:silead_fp_service:s0
-vendor.sprd.hardware.fingerprintmmi.IFingerprintmmi/default u:object_r:hal_fingerprintmmi_service:s0
-vendor.xiaomi.hardware.aidl.mtdservice.IMTService/default u:object_r:hal_mtdservice_service:s0
 vendor.xiaomi.hardware.display.mihwcextension.IMiHwcExtension/default u:object_r:vendor_hal_hwcextension_xiaomi_service:s0
 vendor.xiaomi.hardware.displayfeature_aidl.IDisplayFeature/default u:object_r:vendor_hal_displayfeature_xiaomi_service:s0
 vendor.xiaomi.hardware.fingerprintextension.IXiaomiFingerprint/default u:object_r:hal_fingerprint_service:s0
 vendor.xiaomi.hardware.fx.tunnel.IMiFxTunnel/default u:object_r:hal_fingerprint_service:s0
 vendor.xiaomi.hardware.misauth.IMiSharedAuth/default u:object_r:hal_mrm_service:s0
-vendor.xiaomi.hardware.misight.ILogMgr/default u:object_r:hal_misight_service:s0
-vendor.xiaomi.hardware.misight.IMiSight/default u:object_r:hal_misight_service:s0
 vendor.xiaomi.hardware.mlipay.IMlipayService/default u:object_r:hal_mlipay_service:s0
 vendor.xiaomi.hardware.mrm.IMiCertificate/default u:object_r:hal_mrm_service:s0
 vendor.xiaomi.hardware.mrm.IMrm/default u:object_r:hal_mrm_service:s0

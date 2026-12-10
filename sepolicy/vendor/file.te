@@ -3,8 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type vendor_charge_log_file, data_file_type, file_type;
-type charge_log_file, data_file_type, file_type;
 type sysfs_fpc_clk, fs_type, sysfs_type;
 type vendor_fingerprint_data_file, data_file_type, file_type;
 type sys_thermal_market_download_limit, fs_type, sysfs_type;
@@ -14,9 +12,7 @@ type vendor_data_touchpad, data_file_type, file_type;
 type blackbox_file, file_type;
 type thermal_data_file, data_file_type, file_type;
 type sysfs_tp_virtual_prox, fs_type, sysfs_type;
-type data_log_misight_file, core_data_file_type, data_file_type, file_type, mlstrustedobject;
 type vendor_sysfs_displayfeature, fs_type, sysfs_type;
-type sysfs_mimdtrigger, fs_type, sysfs_type;
 type migt_file, core_data_file_type, data_file_type, file_type;
 type silead_fpd_data_file, data_file_type, file_type;
 type mi_ic_data_file, data_file_type, file_type;

@@ -3,7 +3,6 @@
 /(vendor|system/vendor)/bin/charged u:object_r:charged_exec:s0
 /(vendor|system/vendor)/bin/connmgr u:object_r:wcnd_exec:s0
 /(vendor|system/vendor)/bin/cp_diskserver u:object_r:cp_diskserver_exec:s0
-/(vendor|system/vendor)/bin/dcxsrv u:object_r:dcxsrv_exec:s0
 /(vendor|system/vendor)/bin/gpsd u:object_r:gpsd_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.audio\.service-aidl.example u:object_r:hal_audio_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.automotive\.vehicle@V1-(default|emulator)-service u:object_r:hal_vehicle_default_exec:s0
@@ -47,7 +46,6 @@
 /(vendor|system/vendor)/bin/hw/vendor\.sprd\.hardware\.network-service u:object_r:hal_networkaidl_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.sprd\.hardware\.power@4\.0-service u:object_r:hal_power_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.sprd\.hardware\.thermal@2\.0-service u:object_r:hal_thermal_ext_exec:s0
-/(vendor|system/vendor)/bin/hw/vendor\.sprd\.hardware\.tool-service u:object_r:hal_toolaidl_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.sprd\.hardware\.trusty-service u:object_r:hal_trustyclientaidl_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.sprd\.hardware\.vibrator-service u:object_r:hal_vibrator_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.unisoc\.hardware\.power-service u:object_r:hal_power_default_exec:s0
@@ -69,7 +67,6 @@
 /data/oppo(/.*)? u:object_r:log_reboot_file:s0
 /data/userinfo(/.*)? u:object_r:userinfo_file:s0
 /data/vendor/audio(/.*)? u:object_r:vendor_audio_data_file:s0
-/data/vendor/bsplog(/.*)? u:object_r:vendor_bsp_data_log_file:s0
 /data/vendor/cameraserver(/.*)? u:object_r:vendor_camera_data_file:s0
 /data/vendor/face(/.*)? u:object_r:face_vendor_data_file:s0
 /data/vendor/gnss(/.*)? u:object_r:gnss_file:s0
@@ -347,7 +344,6 @@
 /vendor/bin/hw/vendor\.sprd\.hardware\.hdcp-service u:object_r:hal_hdcp_default_exec:s0
 /vendor/bin/hw/vendor\.sprd\.hardware\.hdcp-service-lazy u:object_r:hal_hdcp_default_exec:s0
 /vendor/bin/hw/vendor\.sprd\.hardware\.hdcp@1\.0-service u:object_r:hal_hdcp_default_exec:s0
-/vendor/bin/hw/vendor\.unisoc\.hardware\.ai_engine-service u:object_r:hal_ai_engine_default_exec:s0
 /vendor/bin/init\.insmod\.sh u:object_r:insmod-sh_exec:s0
 /vendor/bin/power/ddr/loading/ddr_loading u:object_r:ddr_loading_exec:s0
 /vendor/bin/swappiness.sh u:object_r:swappiness-sh_exec:s0

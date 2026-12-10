@@ -13,26 +13,17 @@ get_prop(system_app, vendor_nfc_mi_prop)
 get_prop(system_app, vendor_systemdebuggerd_prop)
 get_prop(system_app, vendor_thermal_normal_prop)
 
-allow system_app charge_log_file:dir search;
-allow system_app charge_log_file:file { getattr open read write };
 allow system_app hal_fingerprint_default:binder { call transfer };
 allow system_app hal_micharge_default:binder call;
 allow system_app hal_micharge_hwservice:hwservice_manager find;
-allow system_app hal_mimd_default:binder { call transfer };
-allow system_app hal_mimd_hwservice:hwservice_manager find;
-allow system_app hal_misys_default:binder { call transfer };
-allow system_app hal_misys_hwservice:hwservice_manager find;
 allow system_app hal_miweaver_default:binder call;
 allow system_app hal_miweaver_default:fd use;
 allow system_app mi_ic_data_file:dir create_dir_perms;
 allow system_app mi_ic_data_file:file create_file_perms;
 allow system_app proc_touchpad:file rw_file_perms;
 allow system_app sys_thermal_flash_state:file { getattr open read watch watch_reads };
-allow system_app sysfs_mimdtrigger:file rw_file_perms;
 allow system_app thermal_data_file:dir create_dir_perms;
 allow system_app thermal_data_file:file create_file_perms;
-allow system_app vendor_charge_log_file:dir search;
-allow system_app vendor_charge_log_file:file { getattr open read };
 allow system_app vendor_data_touchpad:dir create_dir_perms;
 allow system_app vendor_data_touchpad:file create_file_perms;
 allow system_app vendor_hal_citsensorservice_xiaomi_default:binder call;

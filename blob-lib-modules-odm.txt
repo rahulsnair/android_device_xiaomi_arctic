@@ -1,7 +1,6 @@
 # GENERATED: DT_NEEDED name<TAB>module name of the stock
 # odm lib (empty: a stock symlink, no module). Read by extract-files.py lib_fixups.
 android.hardware.biometrics.common-V2-ndk	
-android.hardware.biometrics.face-V2-ndk	
 android.hardware.biometrics.fingerprint-V2-ndk	
 android.hardware.graphics.allocator-V1-ndk	
 android.hardware.graphics.common-V3-ndk	

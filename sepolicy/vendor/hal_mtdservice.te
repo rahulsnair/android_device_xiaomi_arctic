@@ -1,6 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-type_transition hal_mtdservice mnt_vendor_file:dir vendor_persist_drm_file "fdsd";

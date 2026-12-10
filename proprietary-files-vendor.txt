@@ -28,17 +28,11 @@ vendor/bin/boringssl_self_test32;EXTRACT_ONLY|74db2d2eddbc2e1d3644507f11086e9ba0
 # vendor/bin/boringssl_self_test64
 vendor/bin/boringssl_self_test64;EXTRACT_ONLY|4a698a09c9eaca5013975a8f062fcb2ba11ffd43
 
-# vendor/bin/btools
-vendor/bin/btools;MODULE_SUFFIX=_arctic|d9112485bd26d6c3edb5f2e068efa2c1613db0a2
-
 # vendor/bin/cam_als_tool
 vendor/bin/cam_als_tool;MODULE_SUFFIX=_arctic|9ff71e921e564fe3e41fb8e79da146d0dbb6addf
 
 # vendor/bin/charge
 vendor/bin/charge;MODULE_SUFFIX=_arctic|6a893df6ed08f6abd653198edd79622c9253c6b1
-
-# vendor/bin/charge_logger
-vendor/bin/charge_logger;MODULE_SUFFIX=_arctic|7e13104818b9599b5f158cccf9c9364ca362f63e
 
 # vendor/bin/charged
 vendor/bin/charged;MODULE_SUFFIX=_arctic|fc93420c2d0e070f606773d5170ef29ec8cd33e0
@@ -52,17 +46,11 @@ vendor/bin/connmgr_cli;MODULE_SUFFIX=_arctic|ad26969200eec3c7901e975958bc02e1dd8
 # vendor/bin/cp_diskserver
 vendor/bin/cp_diskserver;MODULE_SUFFIX=_arctic|ecbd9c3e18191f87dd89192e1484cda2d970c0b7
 
-# vendor/bin/cp_dump_dbg
-vendor/bin/cp_dump_dbg;MODULE_SUFFIX=_arctic|f7f179f57b10638e176613348bfe2dc41c7acb6d
-
 # vendor/bin/cplogctl
 vendor/bin/cplogctl;MODULE_SUFFIX=_arctic|88871b03bfe87ecee2f2fa2791f6e7a9b50d289a
 
 # vendor/bin/create_splloader_dual_slot_byname_path.sh
 vendor/bin/create_splloader_dual_slot_byname_path.sh;EXTRACT_ONLY|cf319f6c874778c79d894555ffd04f172062b89d
-
-# vendor/bin/dcxsrv
-vendor/bin/dcxsrv;MODULE_SUFFIX=_arctic|35a464ac87b2213f974771f3c240e19bb7071cb7
 
 # vendor/bin/displayfeature
 vendor/bin/displayfeature;MODULE_SUFFIX=_arctic|cea70c099109b185a2ac777e4c7868a5a10535a1
@@ -99,7 +87,6 @@ vendor/bin/hw/vendor.sprd.hardware.broadcastradio@2.0-service;MODULE_SUFFIX=_arc
 vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service;MODULE_SUFFIX=_arctic|d5ba61ba065574ec28fe49249fb28a9317d3b71b
 vendor/bin/hw/vendor.sprd.hardware.cplog_svc-service;MODULE_SUFFIX=_arctic|1f6a4a6391f6302c92dc9016d6381d0625f16ce6
 vendor/bin/hw/vendor.sprd.hardware.enhance-service;MODULE_SUFFIX=_arctic|f9c2ff22731b6e7727d05c72db86d113a3df3191
-vendor/bin/hw/vendor.sprd.hardware.fingerprintmmi-service;MODULE_SUFFIX=_arctic|de1c6ae793e62f3a312a251ce427927d9211cb8d
 vendor/bin/hw/vendor.sprd.hardware.gnss-service;MODULE_SUFFIX=_arctic|620a4eaf4ce8f80271e344a301c7719a5fa39f61
 vendor/bin/hw/vendor.sprd.hardware.hdcp-service-lazy;MODULE_SUFFIX=_arctic|7424da7f7e6f296a8ceff043347f2f2b109629cc
 vendor/bin/hw/vendor.sprd.hardware.lights-service;MODULE_SUFFIX=_arctic|c392bcf392a8353cd6b580c662192ae923b71e41
@@ -107,29 +94,14 @@ vendor/bin/hw/vendor.sprd.hardware.memtrack-service;MODULE_SUFFIX=_arctic|5fa7fc
 vendor/bin/hw/vendor.sprd.hardware.network-service;MODULE_SUFFIX=_arctic|fa7f585174ce1d481fa53066843737b91102e9ab
 vendor/bin/hw/vendor.sprd.hardware.oemlock-service;MODULE_SUFFIX=_arctic|d9dcdf63acd0ce7dbe85ec70a3602e23484c9f05
 vendor/bin/hw/vendor.sprd.hardware.thermal@2.0-service;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|df2a740d84a8279824b714e1b5568bfc651c6aab
-vendor/bin/hw/vendor.sprd.hardware.tool-service;MODULE_SUFFIX=_arctic|03053908f7e626706c15bc36eb558b8364dfd654
 vendor/bin/hw/vendor.sprd.hardware.trusty-service;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|462b7f8faee5c327b26e5931171c3f9e1a1f6040
-vendor/bin/hw/vendor.unisoc.hardware.ai_engine-service;MODULE_SUFFIX=_arctic|bfcd19990dd8a252b33bc91b20d8498d56b61e58
 vendor/bin/hw/vendor.unisoc.hardware.power-service;MODULE_SUFFIX=_arctic|a4084b63acf311f50c07f7ca3d9ba65448aef51c
-vendor/bin/hw/vendor.xiaomi.hardware.cld@1.0-service;MODULE_SUFFIX=_arctic|6dd0cbc7d8574ea5d61766bd70e69ae9b478dd1d
 vendor/bin/hw/vendor.xiaomi.hardware.displayfeature_aidl-service;MODULE_SUFFIX=_arctic|289d7b975e950c578305f21f14dcc385aa772ddd
 vendor/bin/hw/vendor.xiaomi.hardware.micharge@1.0-service;MODULE_SUFFIX=_arctic|e2d1a18efff43b5ead5d8c5854cfe187b8f85839
-vendor/bin/hw/vendor.xiaomi.hardware.mimd@2.0-service;MODULE_SUFFIX=_arctic|eea646c2644a03503447b5357ac31a7ed4af9dd2
-vendor/bin/hw/vendor.xiaomi.hardware.misight.service;MODULE_SUFFIX=_arctic|ecd49a27078d14167b2dd42df511ba822c11ff0b
-vendor/bin/hw/vendor.xiaomi.hardware.misys@1.0-service;MODULE_SUFFIX=_arctic|6e56565063998ea9d50e4a2a80587374bec46a0c
-vendor/bin/hw/vendor.xiaomi.hardware.misys@2.0-service;MODULE_SUFFIX=_arctic|b5e6ebd1b5d0cacc2e63e21f68bf369c76907513
-vendor/bin/hw/vendor.xiaomi.hardware.misys@3.0-service;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|88e377b2bb5d92be1cb40eef7061776b7c28bd0a
-vendor/bin/hw/vendor.xiaomi.hardware.misys@4.0-service;MODULE_SUFFIX=_arctic|2d79edcbd61016f981cba0ca927969934c71b434
 vendor/bin/hw/wpa_supplicant;DISABLE_DEPS;MODULE=wpa_supplicant;DISABLE_CHECKELF|fcde8cae5e465c0c5c3a28cc6c74186afb957959
 
 # vendor/bin/init.insmod.sh
 vendor/bin/init.insmod.sh;EXTRACT_ONLY|7ae787be99238cf1353475582a30322cf01d0890
-
-# vendor/bin/iwlist
-vendor/bin/iwlist;MODULE_SUFFIX=_arctic|eb1bdef15819c3adbb3923c729fba8a06ab4d760
-
-# vendor/bin/iwpriv
-vendor/bin/iwpriv;MODULE_SUFFIX=_arctic|a1d7674205574ff47cfc75de37838700d546911d
 
 # vendor/bin/lightsensor
 vendor/bin/lightsensor;MODULE_SUFFIX=_arctic|d75443493a6fc27d5e3ad13612a6ffe977b6cf47
@@ -137,66 +109,17 @@ vendor/bin/lightsensor;MODULE_SUFFIX=_arctic|d75443493a6fc27d5e3ad13612a6ffe977b
 # vendor/bin/logwrapper
 vendor/bin/logwrapper;DISABLE_DEPS;MODULE=logwrapper_vendor|2f695ec860af0944e0a303d18e2ceadd71ff4afb
 
-# vendor/bin/lwpsimulationdemo64
-vendor/bin/lwpsimulationdemo64;MODULE_SUFFIX=_arctic|7f25210f27bc4d0e37d2769ed6d88257cc964402
-
 # vendor/bin/mi_thermald
 vendor/bin/mi_thermald;MODULE_SUFFIX=_arctic|e1779f75013fc3f8742cbf42e06fd8e4662717f5
 
 # vendor/bin/modem_control
 vendor/bin/modem_control;MODULE_SUFFIX=_arctic|707ec972e996c4d8c06e59ee45ceea92eefe960e
 
-# vendor/bin/modem_ctrl_dbg
-vendor/bin/modem_ctrl_dbg;MODULE_SUFFIX=_arctic|ec5221a09d1f0fcc852e84820eb8545361245fbe
-
-# vendor/bin/mtd_trusty
-vendor/bin/mtd_trusty;MODULE_SUFFIX=_arctic|b1090a33b812829bd3b8260dc4c3218579dc2757
-
 # vendor/bin/nvmerge
 vendor/bin/nvmerge;MODULE_SUFFIX=_arctic|6327f5ae886ec22d0dbe29d9b2f278f4cdcf4d16
 
 # vendor/bin/pnscr
 vendor/bin/pnscr;MODULE_SUFFIX=_arctic|96451d45d683ee9a959cf66b2c1d8e3b67bb9bba
-
-# vendor/bin/power
-vendor/bin/power/backlight/readme;EXTRACT_ONLY|11dda65dbdf5f015679c15e4d45e5e85346ff3c0
-vendor/bin/power/cpu/dvfs/readme;EXTRACT_ONLY|e7f7f0d5a1025d26ccfff7239aec31d59ad83e71
-vendor/bin/power/cpu/fix_freq/fix_cpu_freq;MODULE_SUFFIX=_arctic|f6acb4c1ddd216a24c1fb20d5be4da8e5164349e
-vendor/bin/power/cpu/fix_freq/readme;EXTRACT_ONLY|0fe7ed893e5985315eb4122c977ce8a313804ba2
-vendor/bin/power/cpu/hotplug/readme;EXTRACT_ONLY|c454e2530b1229b60242a653599fc2a8bde5fcec
-vendor/bin/power/cpu/lit_freq/lit_cpu_freq;MODULE_SUFFIX=_arctic|0dc3065b5d138da11b662c42ba64ee484871bf74
-vendor/bin/power/cpu/lit_freq/readme;EXTRACT_ONLY|8f0e1cea97b46a3b43d0195a8871e2bf979fae14
-vendor/bin/power/cpu/loading/cpu_loading;MODULE_SUFFIX=_arctic|098468e2d58dea24aa4a45b0468c78980515e527
-vendor/bin/power/cpu/loading/readme;EXTRACT_ONLY|5b6ee0530e38135e38704769e64de29adf8486af
-vendor/bin/power/cpu/trans_table/cpu_trans_table;MODULE_SUFFIX=_arctic|801d83eab4fb759a56d9a7b3c735f54e39f44b66
-vendor/bin/power/cpu/trans_table/readme;EXTRACT_ONLY|95e6abda1b1c46f58f6b137ddb381719accf8bf5
-vendor/bin/power/ddr/bm/readme;EXTRACT_ONLY|f76647ff9c066eb83ed5e6c59040907f72227046
-vendor/bin/power/ddr/bm/tool/ddr_bm;MODULE_SUFFIX=_arctic|02d87abadbd997560a0c0b4ccf7b3612da94aa44
-vendor/bin/power/ddr/bm/tool/log_to_csv.sh;EXTRACT_ONLY|c6d66b4db6a0a9ec8c0ef72b55a54d4978e21fcc
-vendor/bin/power/ddr/fix_freq/fix_ddr_freq;MODULE_SUFFIX=_arctic|e96321c4a6ccdbae2c4b059fdce5167e906d68f9
-vendor/bin/power/ddr/fix_freq/readme;EXTRACT_ONLY|3982ff59a3aae0e03cfee67030bfe239b6f2791d
-vendor/bin/power/ddr/loading/ddr_loading;MODULE_SUFFIX=_arctic|d8fbfb54b298797aaf25690a231e2041c088f129
-vendor/bin/power/ddr/loading/readme;EXTRACT_ONLY|99dfce5bb913bd7089fc02ab509d1f0f280f620a
-vendor/bin/power/ddr/trans_table/ddr_trans_table;MODULE_SUFFIX=_arctic|83819c5d6c5a4a687d377e0e1b1c5dbee7dd1baa
-vendor/bin/power/ddr/trans_table/readme;EXTRACT_ONLY|d6c7a6a49280a5a41d651e2a6bc0775d34de9bf1
-vendor/bin/power/frame/readme;EXTRACT_ONLY|21273c47fc7c70875e3086144a65b30f9495a521
-vendor/bin/power/gpu/fix_freq/fix_gpu_freq;MODULE_SUFFIX=_arctic|a5d1fbf8eeb15e1114214f4f2e437ff421149f93
-vendor/bin/power/gpu/fix_freq/readme;EXTRACT_ONLY|9c7de6a35ff97d97a358fcfecdbd3d72e0150729
-vendor/bin/power/gpu/loading/gpu_loading;MODULE_SUFFIX=_arctic|d1cbe9cc17a1133167162759fa78272d9ac54307
-vendor/bin/power/gpu/loading/readme;EXTRACT_ONLY|c947f5c371233d1db5e9e45ae1dbf27ae53bb8f1
-vendor/bin/power/gpu/trans_table/gpu_trans_table;MODULE_SUFFIX=_arctic|6ea14193ba0a95ca047daa5d0dd92ea86464c692
-vendor/bin/power/gpu/trans_table/readme;EXTRACT_ONLY|800b346c9231109c7ca17a04d16cef8e2948f2db
-vendor/bin/power/interrupt/interrupt;MODULE_SUFFIX=_arctic|bb1985bcd1911f267345cbefbf2ae939ba5d1db7
-vendor/bin/power/interrupt/readme;EXTRACT_ONLY|1ae876c8e368cf863431e31b37e207240edf165b
-vendor/bin/power/loadings/readme;EXTRACT_ONLY|0eeb874f93660d282073ade9ed0ce32874facbc1
-vendor/bin/power/loadings/tool/loading.sh;EXTRACT_ONLY|8f31adc60003b7b808fcac72b05688c6b45f0967
-vendor/bin/power/paras/readme;EXTRACT_ONLY|f23cc35c0c4fb5258c09a4e0cb495145c564d948
-vendor/bin/power/paras/tool/para.sh;EXTRACT_ONLY|6c3c24a8bbf1723abef84ad539883f13265f9b53
-vendor/bin/power/paras/tool/paras;MODULE_SUFFIX=_arctic|c7698e68dddd251729c30fb0affbd9a883b76597
-vendor/bin/power/tops/readme;EXTRACT_ONLY|994c91372c143c5359608a4249cb386672f41f3e
-vendor/bin/power/tops/tops;MODULE_SUFFIX=_arctic|1e31abcdc8d0fb067a75fc6efa99a039b97d8b12
-vendor/bin/power/total/readme;EXTRACT_ONLY|0043950b36fb72e2f08a8644ba70c62786f447d9
-vendor/bin/power/total/tool/total.sh;EXTRACT_ONLY|48be91d1ab87f8087c3bd08f77d09cc46c931356
 
 # vendor/bin/refnotify
 vendor/bin/refnotify;MODULE_SUFFIX=_arctic|06a7dbccd68ba5445866e6d086647b0685883388
@@ -228,17 +151,11 @@ vendor/bin/systemDebuggerd;MODULE_SUFFIX=_arctic|fc23b30329aa4897b4e272195972a55
 # vendor/bin/tee_rpc
 vendor/bin/tee_rpc;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|412b104a17ef2d7e26a62bdbd9d22b5a65c1e14c
 
-# vendor/bin/test_ufs_swp_config
-vendor/bin/test_ufs_swp_config;MODULE_SUFFIX=_arctic|1277ff90fbec41f2df2f032b75c3a69753e894ef
-
 # vendor/bin/toolbox
 vendor/bin/toolbox;DISABLE_DEPS;MODULE=toolbox_vendor|5243eac1754a170b54daa27c1460806573029ad0
 
 # vendor/bin/toybox_vendor
 vendor/bin/toybox_vendor;DISABLE_DEPS;MODULE=toybox_vendor|dc88c375753cee897a1da660f94d5e22d387b433
-
-# vendor/bin/trafficshow.sh
-vendor/bin/trafficshow.sh;EXTRACT_ONLY|8d9b66d098d7e477923ee370cae6aba6252e6d16
 
 # vendor/bin/tsupplicant
 vendor/bin/tsupplicant;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|f01e39b5dab9b3f90f4a1854c9a7d78fcaa725e6
@@ -450,7 +367,6 @@ vendor/etc/icap/control/scenes/Type_Video.xml|c4d205d8410ca88d82c4b21ac40f35d151
 vendor/etc/imsUserAgent.xml|f1bcce0f0157f6195ffbb4119b5ede6081870e68
 
 # vendor/etc/init
-vendor/etc/init/ai_engine-default.rc|182a3c7f7d945c1f0d18ddb52a53ca8481374060
 vendor/etc/init/android.hardware.audio.service.rc:vendor/etc/init/android.hardware.audio.service.arctic.rc|b5b280576bb2fdeaac538adb70d6eeba12c02ea2
 vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc|690878c85ae20d4ed7cf9b4693c5790e53136859
 vendor/etc/init/android.hardware.camera.provider@2.7-service_64.rc|f65e989d1877fb045c798e51a5ee59fc2934ff29
@@ -466,7 +382,6 @@ vendor/etc/init/android.hardware.sensors-service-multihal.rc:vendor/etc/init/and
 vendor/etc/init/android.hardware.wifi.hostapd-service.rc|26c43d4e7f78acebf40c0be95d845ecdedb5eb38
 vendor/etc/init/android.hardware.wifi.supplicant-service.rc|aafd0b5ee666f1621abebf520c879f87cbb864a3
 vendor/etc/init/android.hardware.wifi@1.0-service.rc|9a3dae9fae49a721d329aea450aa69ad93805ca7
-vendor/etc/init/autotest.rc|cccb3696706221b2bce7a27425117324a03b4a98
 vendor/etc/init/boringssl_self_test.rc:vendor/etc/init/boringssl_self_test.arctic.rc|2bdb4653416c63baaf04589ddb4116d291b50615
 vendor/etc/init/charge.rc|1101cb13dbfd4da2e274b52dc2bbe47b1417a3d8
 vendor/etc/init/charged.rc|b4b21272d0c8d63b5a16dac315a0c538da1fbf7b
@@ -475,7 +390,6 @@ vendor/etc/init/citin.rc|0644f1041a73263cb2c214d57859108ef7fa424d
 vendor/etc/init/connmgr.rc|bdf4a31a1940e4b6fa223349a38a5832c2d62f4d
 vendor/etc/init/cp_diskserver.rc|1c9ffe591e46fdcb3cc20b68ed987904d6bd5b22
 vendor/etc/init/cplog_svc-default.rc|3efbe1332b92a870ab2133e2ae41e6d8dbae63a3
-vendor/etc/init/dcxsrv.rc|c1b2ecac8954d9e7861fdc5bff9b584cbb168b26
 vendor/etc/init/ddr_training.rc|936f0140979b144192d7791ee8907ae4d47353ba
 vendor/etc/init/display.rc|687674c2ea420b67b867c9bd661e9e52a71917ab
 vendor/etc/init/dumpstate-xiaomi.rc|5bb8bb7ccc1c351c075963dbeb05fba9c1dee0ae
@@ -500,7 +414,6 @@ vendor/etc/init/init.vendor.ins.rc|3a36be9b21229e26c837e20a908a3de7eb5c4141
 vendor/etc/init/lc_lockant.rc|1f53b4cd1d032a5495f8e9d39aa23b5a93883d61
 vendor/etc/init/lights.rc|ebe932af484dd398bb6a8af2e0d7a30e2e7cffa9
 vendor/etc/init/memtrack.rc|aa2cf28b79a93dc741f179e67f727ea50d99472f
-vendor/etc/init/mi-misight.rc|04965b271326954eed01133edeefaedc0314754c
 vendor/etc/init/mi_ic.rc|6b31cbf545902fc09110d7582123e20626682364
 vendor/etc/init/mi_ric.rc|77622d4296bb6c74960257a6494a9ff72ca6d4c1
 vendor/etc/init/modem_control.rc|ff319da6d4af0150d54598f94699877c59908d9b
@@ -516,7 +429,6 @@ vendor/etc/init/trusty-default.rc|aedabde2418b121016c1c577f0829178eaf33928
 vendor/etc/init/tsupplicant.rc|c102aebd40db703d740368a507c83fdea0016e1f
 vendor/etc/init/unionpnp_service-default.rc|0e9d850e8cd85d0a928559b91293c1e0e1092b91
 vendor/etc/init/unisoc.rild.rc|8ffc6b023e3179dc195105b045fc107ae7ffd09c
-vendor/etc/init/vendor-fingerprintmmi-default.rc|e91b08d0cf7cc2b602bb30470fe90d8fcb5c6e57
 vendor/etc/init/vendor-oemlock-default.rc|3532d7078aca0b221cea424f6bce9bd2138fdf11
 vendor/etc/init/vendor-power-default.rc|e9bb765d9841d8a1952ac2256ee5f8e7ff90253c
 vendor/etc/init/vendor.silead.hardware.fingerprintext-service.rc|54acff6a22dcc854a8007936ed2a18416319bd52
@@ -524,16 +436,8 @@ vendor/etc/init/vendor.sprd.gnss-default.rc|d64c89dea2a3d2e6c9e425fcbb36e4b8872f
 vendor/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc|d53df089612c7216b742d1dc59301c4971cc6816
 vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc|84e3f115fa0ed012f6a7ca6ad1e71b0c4495f7ed
 vendor/etc/init/vendor.sprd.hardware.thermal@2.0-service.rc|d03def3fb3b35ead373f39b0e467bcaeaa2e73b5
-vendor/etc/init/vendor.tool-default.rc|36d10c231bc1d50c8912290095b7d90aa42ddb65
-vendor/etc/init/vendor.xiaomi.hardware.cld@1.0-service.rc|a746562ae685482be8ec935fc15946ebe7413521
 vendor/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc|2e7342e29e69f4d0c3f2def8e1e538b142777e25
 vendor/etc/init/vendor.xiaomi.hardware.micharge@1.0-service.rc|a994366119d4af2aae4f45fbef00a27ffab30d04
-vendor/etc/init/vendor.xiaomi.hardware.mimd@2.0-service.rc|23966671150d705e8c7702f2a54fc84486e1e286
-vendor/etc/init/vendor.xiaomi.hardware.misys@1.0-service.rc|99d376dd6f9af62f9c065e68f6873989c680aa3f
-vendor/etc/init/vendor.xiaomi.hardware.misys@2.0-service.rc|699caeb9d4ce08761f4a63d357c6ee160ba2e839
-vendor/etc/init/vendor.xiaomi.hardware.misys@3.0-service.rc|b2097e5ba297fb88d7133e4a33ba7ced416d70c0
-vendor/etc/init/vendor.xiaomi.hardware.misys@4.0-service.rc|9669e5a463cf20ad0c9afe6d3362844675bb7247
-vendor/etc/init/vendor.xiaomi.hardware.mtdservice-trustyservice.rc|64f204a845ac95f9f41b2e9e457044ceca0c4ff8
 vendor/etc/init/vndservicemanager.rc:vendor/etc/init/vndservicemanager.arctic.rc|fd8dced0d9066349fcb677e89d625a705738c3de
 vendor/etc/init/vowifi.rc|864987440bb4e30a1ace75eaabf9ffd89c7e9302
 vendor/etc/init/wcn_chr.rc|f44a7536d5c4cc4e243aa470140ba55a3becfa68
@@ -1084,7 +988,6 @@ vendor/etc/ueventd.rc|a7b36d1cbc739f8cd36e88ea2b48190e173edfdd
 vendor/etc/usb_audio_policy_configuration.xml|0b7a90e2d9c67d724caa659c08ddb4bf58f39182
 
 # vendor/etc/vintf
-vendor/etc/vintf/manifest/ai_engine-default.xml;EXTRACT_ONLY|c3390fbce6542e622daa6e0e29049dd8d292cf9e
 vendor/etc/vintf/manifest/android.hardware.camera.provider@2.7-service.xml;EXTRACT_ONLY|cd8aa2b4c15abb80458f095e062dd0f4dcdc7e2f
 vendor/etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml;EXTRACT_ONLY|66312ec44944613ffd6badcde15bc78096fe36bd
 vendor/etc/vintf/manifest/android.hardware.security.keymint@2.0-unisoc.service.trusty.xml;EXTRACT_ONLY|60468db5ff54f3a9d9aedc6ba2bc3b7c13375147
@@ -1103,24 +1006,16 @@ vendor/etc/vintf/manifest/hdcp-default.xml;EXTRACT_ONLY|6f1dee185c73d542c610a054
 vendor/etc/vintf/manifest/lights.xml;EXTRACT_ONLY|ca8c1e5c25d2f11671285d0ea6426dd228c78961
 vendor/etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml;EXTRACT_ONLY|7e13b6628572b1cdd76351b744e2805d4e6f2dd9
 vendor/etc/vintf/manifest/manifest_media_c2_V1_1_unisoc.xml;EXTRACT_ONLY|778f32d9d2bca6670a32d6649b09124ba7e25717
-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.cld.xml;EXTRACT_ONLY|0443b86e949e6d56630a6fd609f6853f007247ac
 vendor/etc/vintf/manifest/memtrack.xml;EXTRACT_ONLY|dd85b3310a15ee09ba9c3b4b9b49e0b4dab1c301
-vendor/etc/vintf/manifest/mi-misight.xml;EXTRACT_ONLY|c95badfafc49e27fccbb51ec1efa9110068e542c
 vendor/etc/vintf/manifest/network-default.xml;EXTRACT_ONLY|42d8a7fc8204b59cffef59c232287b42ab582e94
 vendor/etc/vintf/manifest/trusty-default.xml;EXTRACT_ONLY|4f3a1bd017553ee9bb6c1b37b4b4f84ff2ca6b0f
 vendor/etc/vintf/manifest/unionpnp_service-default.xml;EXTRACT_ONLY|31f8d2ea99b94465c23c6c30b00f8692a4aadac1
-vendor/etc/vintf/manifest/vendor-fingerprintmmi-default.xml;EXTRACT_ONLY|1fb93e57453be2ad9492b6fd404e2d79ada14123
 vendor/etc/vintf/manifest/vendor-oemlock-default.xml;EXTRACT_ONLY|a142609918666ef290354ad8683071e3895fbb87
 vendor/etc/vintf/manifest/vendor-power-default.xml;EXTRACT_ONLY|636a491f58e8ef0e2c0baa98827a8f0ab4cfa1ef
-vendor/etc/vintf/manifest/vendor-tool-default.xml;EXTRACT_ONLY|79570e7c79a27ad4d02973f4b7088ecb0498cd4d
 vendor/etc/vintf/manifest/vendor.sprd.gnss-default.xml;EXTRACT_ONLY|eef47f3538eb16f071884ee7b9cb3e5e0d0c0aa7
 vendor/etc/vintf/manifest/vendor.sprd.hardware.thermal@2.0-service.xml;EXTRACT_ONLY|2075794c0fa4e488eb8aa737f1abdc0e167b6c1a
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature_aidl-service.xml;EXTRACT_ONLY|7d8730f60a6ce4864aaf3b197f7ef7e4c4fa8721
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge@1.0.xml;EXTRACT_ONLY|44d32cc6da975596fd407670d9e016340b60a9d1
-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@1.0.xml;EXTRACT_ONLY|07adcadc52bd130b65b20803c26c6e59c4b9d49b
-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@2.0.xml;EXTRACT_ONLY|beb350e77a9b9fe032cce12d93d293a24d02e256
-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@3.0.xml;EXTRACT_ONLY|2071a39b08a28a1038b34df9dca171271cbd968c
-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@4.0.xml;EXTRACT_ONLY|554817231d8d2db5bb5a6793aa46cefd51e89c88
 
 # vendor/etc/wcn_chr.ini
 vendor/etc/wcn_chr.ini|9fe24030ab827d4f8b895f0b5201e428fbca8274
@@ -6964,12 +6859,7 @@ vendor/lib/hw/unisoc.bootctrl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|18938213
 vendor/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so;MODULE_SUFFIX=_arctic|cc395e64d5aa02859543a4a5fdf7b644a10a2412
 vendor/lib/hw/vendor.sprd.hardware.thermal@2.0-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|e254c060d5c2eabc15496bca9ad9eadbd7de2ef5
 vendor/lib/hw/vendor.sprd.hardware.trusty-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|0da56545e10db09ff068be59e568a0d2a8886b27
-vendor/lib/hw/vendor.xiaomi.hardware.cld@1.0-impl.so;MODULE_SUFFIX=_arctic|c3b27ce3dd79a6b0743695119ea28bb1beedd0cf
 vendor/lib/hw/vendor.xiaomi.hardware.micharge@1.0-impl.so;MODULE_SUFFIX=_arctic|cf4c8dfa810ee7894c1ad86610a656c120118e10
-vendor/lib/hw/vendor.xiaomi.hardware.misys@1.0-impl.so;MODULE_SUFFIX=_arctic|6716b3db90b5b9d111a407affd55bc162da115e9
-vendor/lib/hw/vendor.xiaomi.hardware.misys@2.0-impl.so;MODULE_SUFFIX=_arctic|aedaab1a86aaccc44706593c1b112866c502f86a
-vendor/lib/hw/vendor.xiaomi.hardware.misys@3.0-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|d8138db6c3ef090a0296b752a4c878cd7212352b
-vendor/lib/hw/vendor.xiaomi.hardware.misys@4.0-impl.so;MODULE_SUFFIX=_arctic|adece753d9d5e18d154aafe12e08c5fb5d21c178
 vendor/lib/hw/vibrator.default.so;DISABLE_DEPS;MODULE=vibrator.default|aa302c5f8add51ead97d37b8140ca0317f951ffa
 
 # vendor/lib/lib3axmltobin.so
@@ -7202,9 +7092,6 @@ vendor/lib/libcamps.so;MODULE_SUFFIX=_arctic|b79f62ddd55bd7f807a111b75ef257de3ab
 
 # vendor/lib/libceres_online.so
 vendor/lib/libceres_online.so;MODULE_SUFFIX=_arctic|56293224448f64bbd6632bfab9aabe9a2774ae57
-
-# vendor/lib/libcheckpid.so
-vendor/lib/libcheckpid.so;MODULE_SUFFIX=_arctic|a90ffed4a3d762e6b57db5c791991e9a853eab6c
 
 # vendor/lib/libcodec2_hidl@1.0-v33.so
 vendor/lib/libcodec2_hidl@1.0.so:vendor/lib/libcodec2_hidl@1.0-v33.so;DISABLE_DEPS;DISABLE_CHECKELF|c6ba46bae9c684253fcc12d43119b8ddf3c45ae4
@@ -7842,9 +7729,6 @@ vendor/lib/libtinyxml.so;DISABLE_DEPS;MODULE=libtinyxml|8a249ad5bde442ebc06c6e5e
 # vendor/lib/libtrustyHalHelper.so
 vendor/lib/libtrustyHalHelper.so;MODULE_SUFFIX=_arctic|6f86142e0bfaa3cc5473048d08d3713e06d4a9c8
 
-# vendor/lib/libufsprotect.so
-vendor/lib/libufsprotect.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|90eb9ba3f48bffab463e428d8a8e60f364bf0662
-
 # vendor/lib/libumnn.so
 vendor/lib/libumnn.so;MODULE_SUFFIX=_arctic|e73248849da7c042e195cd581f64e9c99b8f4bb6
 
@@ -7907,9 +7791,6 @@ vendor/lib/libwpa_client.so;DISABLE_DEPS;MODULE=libwpa_client|a4aef747e3250295d6
 
 # vendor/lib/libwvaidl.so
 vendor/lib/libwvaidl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|056dea43ddf6cb557f92737a8b1d9214bb60ee74
-
-# vendor/lib/libwvkeybox.so
-vendor/lib/libwvkeybox.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|2bbb43845e0534d710f59a2c740443e2fbb78dfa
 
 # vendor/lib/libxml2bin.so
 vendor/lib/libxml2bin.so;MODULE_SUFFIX=_arctic|f190918eded30415df4aa9488c61585cfb1706d3
@@ -8025,26 +7906,11 @@ vendor/lib/vendor.unisoc.hardware.radio.sim-V1-ndk.so;MODULE_SUFFIX=_arctic|cdab
 # vendor/lib/vendor.unisoc.hardware.radio.voice-V1-ndk.so
 vendor/lib/vendor.unisoc.hardware.radio.voice-V1-ndk.so;MODULE_SUFFIX=_arctic|11427693473ae2aa8e5b07c270077595ec0cb9cc
 
-# vendor/lib/vendor.xiaomi.hardware.cld@1.0.so
-vendor/lib/vendor.xiaomi.hardware.cld@1.0.so;MODULE_SUFFIX=_arctic|8d3a185ce7c05435050e4b57f8f9c6dee80a4db1
-
 # vendor/lib/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so
 vendor/lib/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so;MODULE_SUFFIX=_arctic|17e8a10ef5d317c36edc249dffc9ec322e3a6edb
 
 # vendor/lib/vendor.xiaomi.hardware.micharge@1.0.so
 vendor/lib/vendor.xiaomi.hardware.micharge@1.0.so;MODULE_SUFFIX=_arctic|beb00ce07a37d604d271519e88faf5a317e4274c
-
-# vendor/lib/vendor.xiaomi.hardware.misys@1.0.so
-vendor/lib/vendor.xiaomi.hardware.misys@1.0.so;MODULE_SUFFIX=_arctic|0746262c87374c40d7edf0abbbacc870bf812d10
-
-# vendor/lib/vendor.xiaomi.hardware.misys@2.0.so
-vendor/lib/vendor.xiaomi.hardware.misys@2.0.so;MODULE_SUFFIX=_arctic|44e1a399db6c7172d3d21bdfc027d7c25cd83ba8
-
-# vendor/lib/vendor.xiaomi.hardware.misys@3.0.so
-vendor/lib/vendor.xiaomi.hardware.misys@3.0.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|a458b54835b609cc946ffe729f85e0dcbfc65dd8
-
-# vendor/lib/vendor.xiaomi.hardware.misys@4.0.so
-vendor/lib/vendor.xiaomi.hardware.misys@4.0.so;MODULE_SUFFIX=_arctic|161ca25d403c37f7905a2177cc2bf4f4bb7d7eac
 
 # vendor/lib/vendor.xiaomi.hardware.mlipay-V1-ndk.so
 vendor/lib/vendor.xiaomi.hardware.mlipay-V1-ndk.so;MODULE_SUFFIX=_arctic|11ced027793d1c348fc50e416af793494c929790
@@ -8214,12 +8080,7 @@ vendor/lib64/hw/unisoc.bootctrl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|a948cf
 vendor/lib64/hw/vendor.sprd.hardware.connmgr@1.0-impl.so;MODULE_SUFFIX=_arctic|c43773d90b96346e7bb55bc74bfe1f5158a2e0d7
 vendor/lib64/hw/vendor.sprd.hardware.thermal@2.0-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|2503de732d9d4ea1b29c34d51df4f4587c6e318a
 vendor/lib64/hw/vendor.sprd.hardware.trusty-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|68f9419b4d1f33c2bbc06da79c185c3cad0e6c6d
-vendor/lib64/hw/vendor.xiaomi.hardware.cld@1.0-impl.so;MODULE_SUFFIX=_arctic|85206f5f27dc3c2b7ca9aad12ef663606b28ea0b
 vendor/lib64/hw/vendor.xiaomi.hardware.micharge@1.0-impl.so;MODULE_SUFFIX=_arctic|44fd408145295d8d7cfe0342fff893491f5c01ed
-vendor/lib64/hw/vendor.xiaomi.hardware.misys@1.0-impl.so;MODULE_SUFFIX=_arctic|57cf66272517acb125d082ca66ebf3d4bbe8ce91
-vendor/lib64/hw/vendor.xiaomi.hardware.misys@2.0-impl.so;MODULE_SUFFIX=_arctic|24490c4cfff6f0129315edb3e9639dec7621beca
-vendor/lib64/hw/vendor.xiaomi.hardware.misys@3.0-impl.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|6133aba4c4127b162f159a3a76c24012f5899c69
-vendor/lib64/hw/vendor.xiaomi.hardware.misys@4.0-impl.so;MODULE_SUFFIX=_arctic|be899fe88f4d4d4656edabee8c6011a735dfbb8d
 vendor/lib64/hw/vibrator.default.so;DISABLE_DEPS;MODULE=vibrator.default|2ff8d8239e75c366348871bfad22a985ae7b5447
 
 # vendor/lib64/lib3axmltobin.so
@@ -8450,9 +8311,6 @@ vendor/lib64/libcamps.so;MODULE_SUFFIX=_arctic|2aa27b3195ecab559d67d3b81df9c539d
 # vendor/lib64/libceres_online.so
 vendor/lib64/libceres_online.so;MODULE_SUFFIX=_arctic|7a78a496cbfe3a66830b9c70ed448bdbc87c1fb9
 
-# vendor/lib64/libcheckpid.so
-vendor/lib64/libcheckpid.so;MODULE_SUFFIX=_arctic|1d2c289ca62c487f1ccc9993f13ae9bb34da818c
-
 # vendor/lib64/libcodec2_unisoc_common.so
 vendor/lib64/libcodec2_unisoc_common.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|5f0424e7db375495b9784785a32dcf769b57eacc
 
@@ -8600,9 +8458,6 @@ vendor/lib64/libkernelbootcp.trusty.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|27
 # vendor/lib64/libkey.so
 vendor/lib64/libkey.so;MODULE_SUFFIX=_arctic|9ea55fb7fad424596850ef44041d53b41b9f20d7
 
-# vendor/lib64/libkeymaster4support-v33.so
-vendor/lib64/libkeymaster4support.so:vendor/lib64/libkeymaster4support-v33.so;DISABLE_DEPS;DISABLE_CHECKELF|6e82f3cfc808829ba7c6d326988230c9edcebb6a
-
 # vendor/lib64/libkeymaster_messages-v33.so
 vendor/lib64/libkeymaster_messages.so:vendor/lib64/libkeymaster_messages-v33.so;DISABLE_DEPS;DISABLE_CHECKELF|b82e28b5f15a3a042b65c17e4ef9378e7bc3f9b0
 
@@ -8611,9 +8466,6 @@ vendor/lib64/libkeymaster_portable.so:vendor/lib64/libkeymaster_portable-v33.so;
 
 # vendor/lib64/libkeymint-v33.so
 vendor/lib64/libkeymint.so:vendor/lib64/libkeymint-v33.so;DISABLE_DEPS;DISABLE_CHECKELF|a6d81b57f23b721a2fe51bacfaf8ecb711ce1096
-
-# vendor/lib64/libkeymint_support-v33.so
-vendor/lib64/libkeymint_support.so:vendor/lib64/libkeymint_support-v33.so;DISABLE_DEPS;DISABLE_CHECKELF|de6b40aa629f8b864bc024c040145200def2e130
 
 # vendor/lib64/libkeystore-engine-wifi-hidl-v33.so
 vendor/lib64/libkeystore-engine-wifi-hidl.so:vendor/lib64/libkeystore-engine-wifi-hidl-v33.so;DISABLE_DEPS;DISABLE_CHECKELF|2d8532158a383d67b4688cd14508b9f00910a1bd
@@ -8647,9 +8499,6 @@ vendor/lib64/liblte.so;MODULE_SUFFIX=_arctic|7e2fccbd754b68d848d5501d469d7c8b512
 
 # vendor/lib64/liblwpAdapter.so
 vendor/lib64/liblwpAdapter.so;MODULE_SUFFIX=_arctic|4de4a46c30028786ded533506d6cf0a388d0a937
-
-# vendor/lib64/liblwpSimulationAdapter.so
-vendor/lib64/liblwpSimulationAdapter.so;MODULE_SUFFIX=_arctic|9aaec1b4fd07689b1c732a1075434c7927bec807
 
 # vendor/lib64/liblwpcommon.so
 vendor/lib64/liblwpcommon.so;MODULE_SUFFIX=_arctic|ba2431525c68641103e24e992bb6274e1d627876
@@ -8722,9 +8571,6 @@ vendor/lib64/libmisoundfx_hidl_ext.so;MODULE_SUFFIX=_arctic|8e8c81ae2943220cd10f
 
 # vendor/lib64/libmotiondetect.so
 vendor/lib64/libmotiondetect.so;MODULE_SUFFIX=_arctic|201dc666c43d7b04708984dd2ca02411fdefa3ab
-
-# vendor/lib64/libmt_trusty.so
-vendor/lib64/libmt_trusty.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|c58260bceaa262031bff3fc4ee7b5e070a0365e8
 
 # vendor/lib64/libmulticam.so
 vendor/lib64/libmulticam.so;MODULE_SUFFIX=_arctic|4dc97628a5e202797564c8c17a77800f64634655
@@ -9104,14 +8950,8 @@ vendor/lib64/libtinyxml.so;DISABLE_DEPS;MODULE=libtinyxml|d7cf6f50b462a9f9dec3b9
 # vendor/lib64/libtrustyHalHelper.so
 vendor/lib64/libtrustyHalHelper.so;MODULE_SUFFIX=_arctic|6782078f9e1a28a88e9c017a579da6b57f127466
 
-# vendor/lib64/libufsprotect.so
-vendor/lib64/libufsprotect.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|cc904c639bce7b133eecac522ccde0a582db3a04
-
 # vendor/lib64/libumnn.so
 vendor/lib64/libumnn.so;MODULE_SUFFIX=_arctic|baa254b197837073ed25d68c7b19e1f4b8a586d9
-
-# vendor/lib64/libuniai.so
-vendor/lib64/libuniai.so;MODULE_SUFFIX=_arctic|72e0251900f827fdca23c4a8652660219865b6de
 
 # vendor/lib64/libunievent.so
 vendor/lib64/libunievent.so;MODULE_SUFFIX=_arctic|3f3a96688c722643b9ef931d715f8a567d2ed839
@@ -9145,9 +8985,6 @@ vendor/lib64/libwifi-hal.so;DISABLE_DEPS;MODULE=libwifi-hal|dff8f40dd2a37fd06557
 
 # vendor/lib64/libwpa_client.so
 vendor/lib64/libwpa_client.so;DISABLE_DEPS;MODULE=libwpa_client|cf9d2ee9bfc92842fbf50901460564c6b172920c
-
-# vendor/lib64/libwvkeybox.so
-vendor/lib64/libwvkeybox.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|56837e42e5199d0022d2124a942a262bf8cced1a
 
 # vendor/lib64/libxml2bin.so
 vendor/lib64/libxml2bin.so;MODULE_SUFFIX=_arctic|12e01cfd3aca6b15154f7841ee608e51e95313e3
@@ -9226,9 +9063,6 @@ vendor/lib64/vendor.sprd.hardware.cplog_svc@1.0.so;MODULE_SUFFIX=_arctic|fec072c
 # vendor/lib64/vendor.sprd.hardware.enhance-V1-ndk.so
 vendor/lib64/vendor.sprd.hardware.enhance-V1-ndk.so;MODULE_SUFFIX=_arctic|cb97f30570a260d105cdf60829e4e783187cc3fa
 
-# vendor/lib64/vendor.sprd.hardware.fingerprintmmi-V1-ndk.so
-vendor/lib64/vendor.sprd.hardware.fingerprintmmi-V1-ndk.so;MODULE_SUFFIX=_arctic|ac0f62f2608c2dda8423d6676a1597e8fb0ec729
-
 # vendor/lib64/vendor.sprd.hardware.gnss-V1-ndk.so
 vendor/lib64/vendor.sprd.hardware.gnss-V1-ndk.so;MODULE_SUFFIX=_arctic|5e3ccf63594dd4ae8b42995df073b7e90f9c34e2
 
@@ -9244,9 +9078,6 @@ vendor/lib64/vendor.sprd.hardware.thermal@1.0.so;MODULE_SUFFIX=_arctic;DISABLE_C
 # vendor/lib64/vendor.sprd.hardware.thermal@2.0.so
 vendor/lib64/vendor.sprd.hardware.thermal@2.0.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|7817e6ad75514ef1742633f4b7832ad798bfa9ec
 
-# vendor/lib64/vendor.sprd.hardware.tool-V1-ndk.so
-vendor/lib64/vendor.sprd.hardware.tool-V1-ndk.so;MODULE_SUFFIX=_arctic|e8e3beec74a65d86877057fc82606d1623a9c057
-
 # vendor/lib64/vendor.sprd.hardware.trusty-V1-ndk.so
 vendor/lib64/vendor.sprd.hardware.trusty-V1-ndk.so;MODULE_SUFFIX=_arctic|8ff636243c4cb1ba9216aad3d97c5a6b7e43957e
 
@@ -9255,9 +9086,6 @@ vendor/lib64/vendor.sprd.hardware.trusty@1.0.so;MODULE_SUFFIX=_arctic|b7ce2294f7
 
 # vendor/lib64/vendor.sprd.hardware.unipnp-V1-ndk.so
 vendor/lib64/vendor.sprd.hardware.unipnp-V1-ndk.so;MODULE_SUFFIX=_arctic|f0bb1766529a6593617ea8ec3b3ecf5d1169f24f
-
-# vendor/lib64/vendor.unisoc.hardware.ai_engine-V2-ndk.so
-vendor/lib64/vendor.unisoc.hardware.ai_engine-V2-ndk.so;MODULE_SUFFIX=_arctic|ad21c26d5f138a5a2019c1f4e5e110ec5f916356
 
 # vendor/lib64/vendor.unisoc.hardware.power-V1-ndk.so
 vendor/lib64/vendor.unisoc.hardware.power-V1-ndk.so;MODULE_SUFFIX=_arctic|0999ea7637b61fedd14e51f7c2aba5eff07ba22a
@@ -9289,12 +9117,6 @@ vendor/lib64/vendor.unisoc.hardware.radio.sim-V1-ndk.so;MODULE_SUFFIX=_arctic|60
 # vendor/lib64/vendor.unisoc.hardware.radio.voice-V1-ndk.so
 vendor/lib64/vendor.unisoc.hardware.radio.voice-V1-ndk.so;MODULE_SUFFIX=_arctic|fbe8f1446e38e2bfac5afd26f5f264ee5f67e86f
 
-# vendor/lib64/vendor.xiaomi.hardware.aidl.mtdservice-V1-ndk.so
-vendor/lib64/vendor.xiaomi.hardware.aidl.mtdservice-V1-ndk.so;MODULE_SUFFIX=_arctic|53711c52824b6340ee86d25ee062758dbaf16608
-
-# vendor/lib64/vendor.xiaomi.hardware.cld@1.0.so
-vendor/lib64/vendor.xiaomi.hardware.cld@1.0.so;MODULE_SUFFIX=_arctic|9b3032f8f9f97395e7dcdbf34da325f734a94b08
-
 # vendor/lib64/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so
 vendor/lib64/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so;MODULE_SUFFIX=_arctic|96e90fb7a1856ad80c6c31aa1ac2f7db589723ec
 
@@ -9306,21 +9128,6 @@ vendor/lib64/vendor.xiaomi.hardware.fx.tunnel-V1-ndk.so;MODULE_SUFFIX=_arctic|12
 
 # vendor/lib64/vendor.xiaomi.hardware.micharge@1.0.so
 vendor/lib64/vendor.xiaomi.hardware.micharge@1.0.so;MODULE_SUFFIX=_arctic|401ec5de11216b4079edc9d5aeb575affa8a894f
-
-# vendor/lib64/vendor.xiaomi.hardware.misight-V1-ndk_platform.so
-vendor/lib64/vendor.xiaomi.hardware.misight-V1-ndk_platform.so;MODULE_SUFFIX=_arctic|b814a5720e8087b008869ae21a64d2e4a1405f58
-
-# vendor/lib64/vendor.xiaomi.hardware.misys@1.0.so
-vendor/lib64/vendor.xiaomi.hardware.misys@1.0.so;MODULE_SUFFIX=_arctic|03a62ee4f1cbe5d0320ec5046228e0bad883eada
-
-# vendor/lib64/vendor.xiaomi.hardware.misys@2.0.so
-vendor/lib64/vendor.xiaomi.hardware.misys@2.0.so;MODULE_SUFFIX=_arctic|ab3e23432de03307aaa10a5693d3f571612f4fbf
-
-# vendor/lib64/vendor.xiaomi.hardware.misys@3.0.so
-vendor/lib64/vendor.xiaomi.hardware.misys@3.0.so;MODULE_SUFFIX=_arctic;DISABLE_CHECKELF|a269ca71e9d25332e8afd0edaad42370356f4052
-
-# vendor/lib64/vendor.xiaomi.hardware.misys@4.0.so
-vendor/lib64/vendor.xiaomi.hardware.misys@4.0.so;MODULE_SUFFIX=_arctic|fa57d563219d759d86320e878a1478a0bffceebc
 
 # vendor/lib64/vendor.xiaomi.hardware.mlipay-V1-ndk.so
 vendor/lib64/vendor.xiaomi.hardware.mlipay-V1-ndk.so;MODULE_SUFFIX=_arctic|03637e85ce2161fd4fcd65b26d8baa26c93cb835

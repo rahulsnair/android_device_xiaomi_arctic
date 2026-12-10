@@ -32,7 +32,6 @@ genfscon proc /cptl/mini_dump u:object_r:proc_mini_dump:s0
 genfscon proc /cptl/pubcp-iram u:object_r:proc_pubcpiram:s0
 genfscon proc /emem_trigger u:object_r:proc_emem_trigger:s0
 genfscon proc /global_reclaim u:object_r:vendor_proc_global_reclaim:s0
-genfscon proc /mimdlog u:object_r:vendor_proc_mimdlog:s0
 genfscon proc /mv u:object_r:procfs_memory:s0
 genfscon proc /pmic/mem u:object_r:proc_pmicmem:s0
 genfscon proc /pmic/pm_sys u:object_r:proc_pmicpmsys:s0

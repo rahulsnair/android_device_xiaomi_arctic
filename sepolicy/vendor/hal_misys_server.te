@@ -1,9 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-add_hwservice(hal_misys_server, hal_misys_hwservice)
-
-allow hal_misys_server hal_misys_client:binder call;
-allow hal_misys_server hal_misys_client:fd use;

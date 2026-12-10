@@ -395,7 +395,11 @@ blob_fixups: blob_fixups_user_type = {
         'lightsensor', 'p2p_supplicant', 'vendor.wpa_supplicant', 'bugreport'
     )
     # uniber (Unisoc IRQ balancer) is a non-PIE binary, not shipped (charter): drop its service
-    .regex_replace(r'(?m)^service uniber [^\n]*\n(?:    [^\n]*\n)*', ''),
+    .regex_replace(r'(?m)^service uniber [^\n]*\n(?:    [^\n]*\n)*', '')
+    # charge_logger (Xiaomi charging telemetry) is not shipped: drop its service and triggers
+    .regex_replace(
+        r'(?s)# add charge_logger service for dump charge message\n.*?\non charger\n(?:    [^\n]*\n)*', ''
+    ),
     'vendor/etc/init/rpmbserver.rc': add_user_root('vendor.rpmbsvr'),
     'vendor/etc/init/storageproxyd_android.rc': add_user_root(
         'vendor.rpmbproxy', 'vendor.nsproxy', 'vendor.prodproxy', 'vendor.teensproxy'

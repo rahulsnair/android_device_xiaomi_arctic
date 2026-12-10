@@ -3,18 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hwservicemanager charge_logger:dir search;
-allow hwservicemanager charge_logger:file { map open read };
-allow hwservicemanager charge_logger:process getattr;
 allow hwservicemanager hal_micharge_default:dir search;
 allow hwservicemanager hal_micharge_default:file { map open read };
 allow hwservicemanager hal_micharge_default:process getattr;
-allow hwservicemanager hal_mimd_default:dir search;
-allow hwservicemanager hal_mimd_default:file { map open read };
-allow hwservicemanager hal_mimd_default:process getattr;
-allow hwservicemanager hal_misys_default:dir search;
-allow hwservicemanager hal_misys_default:file { map open read };
-allow hwservicemanager hal_misys_default:process getattr;
 allow hwservicemanager vendor_displayfeature:dir search;
 allow hwservicemanager vendor_displayfeature:file { map open read };
 allow hwservicemanager vendor_displayfeature:process getattr;

@@ -387,9 +387,6 @@ odm/etc/media_codecs_c2_secure.xml|dbc9cc7814f302bddd28e47ca9cae34f3dcf2dce
 # odm/etc/media_codecs_performance_c2_secure.xml
 odm/etc/media_codecs_performance_c2_secure.xml|761881890725fd5e9159e0349d410b7d23a4d6d4
 
-# odm/etc/mimdconfig.json
-odm/etc/mimdconfig.json|aab0e8bddc2de2f322ebfc7f7cf512118e1d587f
-
 # odm/etc/otpdata
 odm/etc/otpdata/input_parameters_values.txt|34aa98567d7b8226177de1fe5fb13969a0e0f112
 odm/etc/otpdata/obj_disc.txt|ba7fd968eb49888863506de97df6ddd2865cc20f
@@ -788,7 +785,6 @@ odm/etc/ueventd.rc|da39a3ee5e6b4b0d3255bfef95601890afd80709
 # odm/etc/vintf
 odm/etc/vintf/manifest.xml;EXTRACT_ONLY|08c0f06cdd4b3cc22c30efb388e37a5f5f6ef861
 odm/etc/vintf/manifest/android.hardware.weaver.xml;EXTRACT_ONLY|8059257e1ad54a079f3eef87447fd5ec66a7ab85
-odm/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.aidl.mtdservice.xml;EXTRACT_ONLY|b195172e718abcabc34d1383cb70be7aa99f9bee
 odm/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml;EXTRACT_ONLY|b33073514226901092ebf9a56964708c70a5a688
 odm/etc/vintf/manifest/mrm.xml;EXTRACT_ONLY|8d10d6522e16bb8a5b35a81ab98d1dfbb7f6b086
 odm/etc/vintf/manifest/vendor.xiaomi.sensor.citsensorservice.aidl.xml;EXTRACT_ONLY|2062a2d571436ae7e4b42d2d39c47acfdb3cd83d

@@ -264,7 +264,6 @@ needed	vendor/lib64/libeffects.so	libeffectsconfig.so	libeffectsconfig-v33.so
 soname	vendor/lib64/libeffectsconfig-v33.so
 needed	vendor/lib64/libfacelandmark.so	libtensorflowlite_c.so	libtensorflowlite_c-v33.so
 soname	vendor/lib64/libhwc2onfbadapter-v33.so
-soname	vendor/lib64/libkeymaster4support-v33.so
 soname	vendor/lib64/libkeymaster_messages-v33.so
 soname	vendor/lib64/libkeymaster_portable-v33.so
 needed	vendor/lib64/libkeymaster_portable-v33.so	libcppbor_external.so	libcppbor_external-v33.so
@@ -275,16 +274,10 @@ needed	vendor/lib64/libkeymint-v33.so	libcppbor_external.so	libcppbor_external-v
 needed	vendor/lib64/libkeymint-v33.so	libkeymaster_messages.so	libkeymaster_messages-v33.so
 needed	vendor/lib64/libkeymint-v33.so	libkeymaster_portable.so	libkeymaster_portable-v33.so
 needed	vendor/lib64/libkeymint-v33.so	libpuresoftkeymasterdevice.so	libpuresoftkeymasterdevice-v33.so
-soname	vendor/lib64/libkeymint_support-v33.so
 soname	vendor/lib64/libkeystore-engine-wifi-hidl-v33.so
 soname	vendor/lib64/libkeystore-wifi-hidl-v33.so
 soname	vendor/lib64/libmediautils_vendor-v33.so
 soname	vendor/lib64/libmemunreachable-v33.so
-needed	vendor/lib64/libmt_trusty.so	libkeymaster4support.so	libkeymaster4support-v33.so
-needed	vendor/lib64/libmt_trusty.so	lib_android_keymaster_keymint_utils.so	lib_android_keymaster_keymint_utils-v33.so
-needed	vendor/lib64/libmt_trusty.so	libkeymint.so	libkeymint-v33.so
-needed	vendor/lib64/libmt_trusty.so	libkeymaster_messages.so	libkeymaster_messages-v33.so
-needed	vendor/lib64/libmt_trusty.so	libkeymint_support.so	libkeymint_support-v33.so
 soname	vendor/lib64/libpuresoftkeymasterdevice-v33.so
 needed	vendor/lib64/libpuresoftkeymasterdevice-v33.so	libkeymaster_messages.so	libkeymaster_messages-v33.so
 needed	vendor/lib64/libpuresoftkeymasterdevice-v33.so	libkeymaster_portable.so	libkeymaster_portable-v33.so

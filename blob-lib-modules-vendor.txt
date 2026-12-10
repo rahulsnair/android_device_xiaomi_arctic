@@ -2,7 +2,6 @@
 # vendor lib (empty: a stock symlink, no module). Read by extract-files.py lib_fixups.
 a2dpoffload	a2dpoffload_arctic
 android.hardware.biometrics.common-V2-ndk	
-android.hardware.biometrics.face-V2-ndk	
 android.hardware.biometrics.fingerprint-V2-ndk	
 android.hardware.boot@1.0-impl-1.2	android.hardware.boot@1.2-impl
 android.hardware.camera.provider@2.4-external-sprd	android.hardware.camera.provider@2.4-external-sprd_arctic
@@ -121,7 +120,6 @@ libcampmloader	libcampmloader_arctic
 libcamppm	libcamppm_arctic
 libcamps	libcamps_arctic
 libceres_online	libceres_online_arctic
-libcheckpid	libcheckpid_arctic
 libcodec2_unisoc_av1dec	libcodec2_unisoc_av1dec_arctic
 libcodec2_unisoc_avcdec	libcodec2_unisoc_avcdec_arctic
 libcodec2_unisoc_avcenc	libcodec2_unisoc_avcenc_arctic
@@ -191,7 +189,6 @@ liblogwrap_vendor	liblogwrap_vendor_arctic
 liblowi_wifihal	liblowi_wifihal_arctic
 liblte	liblte_arctic
 liblwpAdapter	liblwpAdapter_arctic
-liblwpSimulationAdapter	liblwpSimulationAdapter_arctic
 liblwpcommon	liblwpcommon_arctic
 liblwphwnodes	liblwphwnodes_arctic
 liblwpparser	liblwpparser_arctic
@@ -214,7 +211,6 @@ libmis6_legacyap	libmis6_legacyap_arctic
 libmisight	libmisight_arctic
 libmisoundfx_hidl_ext	libmisoundfx_hidl_ext_arctic
 libmotiondetect	libmotiondetect_arctic
-libmt_trusty	libmt_trusty_arctic
 libmulticam	libmulticam_arctic
 libomx_MF2SF_sw_sprd	libomx_MF2SF_sw_sprd_arctic
 libomx_av1dec_sw_sprd	libomx_av1dec_sw_sprd_arctic
@@ -328,9 +324,7 @@ libteeproduction	libteeproduction_arctic
 libtensorflowlite_aiengine	libtensorflowlite_aiengine_arctic
 libtinycompress_unisoc	libtinycompress_unisoc_arctic
 libtrustyHalHelper	libtrustyHalHelper_arctic
-libufsprotect	libufsprotect_arctic
 libumnn	libumnn_arctic
-libuniai	libuniai_arctic
 libunievent	libunievent_arctic
 libunisocaudiodiagnose	libunisocaudiodiagnose_arctic
 libunisocaudiomiscctl	libunisocaudiomiscctl_arctic
@@ -350,7 +344,6 @@ libvsp_ca	libvsp_ca_arctic
 libwcn-vendor	libwcn-vendor_arctic
 libwifi-hal-unisoc	libwifi-hal-unisoc_arctic
 libwvaidl	libwvaidl_arctic
-libwvkeybox	libwvkeybox_arctic
 libxml2bin	libxml2bin_arctic
 libxtm1.5	libxtm1.5_arctic
 libxtm2.5	libxtm2.5_arctic
@@ -369,19 +362,16 @@ vendor.sprd.hardware.connmgr@1.0-impl	vendor.sprd.hardware.connmgr@1.0-impl_arct
 vendor.sprd.hardware.cplog_svc-V1-ndk	vendor.sprd.hardware.cplog_svc-V1-ndk_arctic
 vendor.sprd.hardware.cplog_svc@1.0	vendor.sprd.hardware.cplog_svc@1.0_arctic
 vendor.sprd.hardware.enhance-V1-ndk	vendor.sprd.hardware.enhance-V1-ndk_arctic
-vendor.sprd.hardware.fingerprintmmi-V1-ndk	vendor.sprd.hardware.fingerprintmmi-V1-ndk_arctic
 vendor.sprd.hardware.gnss-V1-ndk	vendor.sprd.hardware.gnss-V1-ndk_arctic
 vendor.sprd.hardware.hdcp-V1-ndk	vendor.sprd.hardware.hdcp-V1-ndk_arctic
 vendor.sprd.hardware.network-V1-ndk	vendor.sprd.hardware.network-V1-ndk_arctic
 vendor.sprd.hardware.thermal@1.0	vendor.sprd.hardware.thermal@1.0_arctic
 vendor.sprd.hardware.thermal@2.0	vendor.sprd.hardware.thermal@2.0_arctic
 vendor.sprd.hardware.thermal@2.0-impl	vendor.sprd.hardware.thermal@2.0-impl_arctic
-vendor.sprd.hardware.tool-V1-ndk	vendor.sprd.hardware.tool-V1-ndk_arctic
 vendor.sprd.hardware.trusty-V1-ndk	vendor.sprd.hardware.trusty-V1-ndk_arctic
 vendor.sprd.hardware.trusty-impl	vendor.sprd.hardware.trusty-impl_arctic
 vendor.sprd.hardware.trusty@1.0	vendor.sprd.hardware.trusty@1.0_arctic
 vendor.sprd.hardware.unipnp-V1-ndk	vendor.sprd.hardware.unipnp-V1-ndk_arctic
-vendor.unisoc.hardware.ai_engine-V2-ndk	vendor.unisoc.hardware.ai_engine-V2-ndk_arctic
 vendor.unisoc.hardware.power-V1-ndk	vendor.unisoc.hardware.power-V1-ndk_arctic
 vendor.unisoc.hardware.radio-V1-ndk	vendor.unisoc.hardware.radio-V1-ndk_arctic
 vendor.unisoc.hardware.radio.data-V1-ndk	vendor.unisoc.hardware.radio.data-V1-ndk_arctic
@@ -392,23 +382,11 @@ vendor.unisoc.hardware.radio.modem-V1-ndk	vendor.unisoc.hardware.radio.modem-V1-
 vendor.unisoc.hardware.radio.network-V1-ndk	vendor.unisoc.hardware.radio.network-V1-ndk_arctic
 vendor.unisoc.hardware.radio.sim-V1-ndk	vendor.unisoc.hardware.radio.sim-V1-ndk_arctic
 vendor.unisoc.hardware.radio.voice-V1-ndk	vendor.unisoc.hardware.radio.voice-V1-ndk_arctic
-vendor.xiaomi.hardware.aidl.mtdservice-V1-ndk	vendor.xiaomi.hardware.aidl.mtdservice-V1-ndk_arctic
-vendor.xiaomi.hardware.cld@1.0	vendor.xiaomi.hardware.cld@1.0_arctic
-vendor.xiaomi.hardware.cld@1.0-impl	vendor.xiaomi.hardware.cld@1.0-impl_arctic
 vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk	vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk_arctic
 vendor.xiaomi.hardware.fingerprintextension-V1-ndk	vendor.xiaomi.hardware.fingerprintextension-V1-ndk_arctic
 vendor.xiaomi.hardware.fx.tunnel-V1-ndk	vendor.xiaomi.hardware.fx.tunnel-V1-ndk_arctic
 vendor.xiaomi.hardware.micharge@1.0	vendor.xiaomi.hardware.micharge@1.0_arctic
 vendor.xiaomi.hardware.micharge@1.0-impl	vendor.xiaomi.hardware.micharge@1.0-impl_arctic
-vendor.xiaomi.hardware.misight-V1-ndk_platform	vendor.xiaomi.hardware.misight-V1-ndk_platform_arctic
-vendor.xiaomi.hardware.misys@1.0	vendor.xiaomi.hardware.misys@1.0_arctic
-vendor.xiaomi.hardware.misys@1.0-impl	vendor.xiaomi.hardware.misys@1.0-impl_arctic
-vendor.xiaomi.hardware.misys@2.0	vendor.xiaomi.hardware.misys@2.0_arctic
-vendor.xiaomi.hardware.misys@2.0-impl	vendor.xiaomi.hardware.misys@2.0-impl_arctic
-vendor.xiaomi.hardware.misys@3.0	vendor.xiaomi.hardware.misys@3.0_arctic
-vendor.xiaomi.hardware.misys@3.0-impl	vendor.xiaomi.hardware.misys@3.0-impl_arctic
-vendor.xiaomi.hardware.misys@4.0	vendor.xiaomi.hardware.misys@4.0_arctic
-vendor.xiaomi.hardware.misys@4.0-impl	vendor.xiaomi.hardware.misys@4.0-impl_arctic
 vendor.xiaomi.hardware.mlipay-V1-ndk	vendor.xiaomi.hardware.mlipay-V1-ndk_arctic
 vendor.xiaomi.hardware.wifi.hostapd-V1-ndk	vendor.xiaomi.hardware.wifi.hostapd-V1-ndk_arctic
 vendor.xiaomi.hardware.wifi.supplicant-V1-ndk	vendor.xiaomi.hardware.wifi.supplicant-V1-ndk_arctic

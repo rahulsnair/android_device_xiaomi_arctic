@@ -3,12 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow servicemanager charge_logger:dir search;
-allow servicemanager charge_logger:file { open read };
-allow servicemanager charge_logger:process getattr;
-allow servicemanager hal_misight_default:dir search;
-allow servicemanager hal_misight_default:file { open read };
-allow servicemanager hal_misight_default:process getattr;
 allow servicemanager hal_miweaver_default:dir search;
 allow servicemanager hal_miweaver_default:file { open read };
 allow servicemanager hal_miweaver_default:process getattr;
@@ -29,12 +23,6 @@ allow servicemanager hal_mrm_server:binder call;
 allow servicemanager hal_mrm_server:dir search;
 allow servicemanager hal_mrm_server:file { open read };
 allow servicemanager hal_mrm_server:process getattr;
-allow servicemanager hal_mtdservice_default:dir search;
-allow servicemanager hal_mtdservice_default:file { open read };
-allow servicemanager hal_mtdservice_default:process getattr;
-allow servicemanager hal_mtdservice_server:dir search;
-allow servicemanager hal_mtdservice_server:file { open read };
-allow servicemanager hal_mtdservice_server:process getattr;
 allow servicemanager vendor_hal_citsensorservice_xiaomi_default:dir search;
 allow servicemanager vendor_hal_citsensorservice_xiaomi_default:file { open read };
 allow servicemanager vendor_hal_citsensorservice_xiaomi_default:process getattr;

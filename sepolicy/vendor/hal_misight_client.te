@@ -1,8 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-binder_call(hal_misight_client, hal_misight_server)
-
-allow hal_misight_client hal_misight_service:service_manager find;

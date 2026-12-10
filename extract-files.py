@@ -704,7 +704,11 @@ blob_fixups: blob_fixups_user_type = {
     # charge_logger (Xiaomi charging telemetry) is not shipped: drop its service and triggers
     .regex_replace(
         r'(?s)# add charge_logger service for dump charge message\n.*?\non charger\n(?:    [^\n]*\n)*', ''
-    ),
+    )
+    # The kernel has no uscfreq (Unisoc schedutil fork): run upstream schedutil after boot and
+    # drop the uscfreq tunable writes
+    .regex_replace(r'(?m)^(    write /sys/devices/system/cpu/cpufreq/policy\d/scaling_governor) uscfreq$', r'\1 schedutil')
+    .regex_replace(r'(?m)^    write /sys/devices/system/cpu/cpufreq/policy\d/uscfreq/[^\n]*\n', ''),
     'vendor/etc/init/rpmbserver.rc': add_user_root('vendor.rpmbsvr'),
     'vendor/etc/init/storageproxyd_android.rc': add_user_root(
         'vendor.rpmbproxy', 'vendor.nsproxy', 'vendor.prodproxy', 'vendor.teensproxy'

@@ -3,8 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(domain, qemu_prop)
+get_prop(domain, vendor_arm_prop)
+
 allow domain debugfs_binder:dir search;
-allow domain qemu_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
-allow domain qemu_prop:file { getattr map open read };
+allow domain qemu_device:chr_file rw_file_perms;
 allow domain sprd_core_property_type:file { getattr map open read };
-allow domain vendor_arm_prop:file { getattr map open read };

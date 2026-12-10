@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_misys_server hal_misys_client:binder { call transfer };
+add_hwservice(hal_misys_server, hal_misys_hwservice)
+
+allow hal_misys_server hal_misys_client:binder call;
 allow hal_misys_server hal_misys_client:fd use;
-allow hal_misys_server hal_misys_hwservice:hwservice_manager { add find };
-allow hal_misys_server hidl_base_hwservice:hwservice_manager add;

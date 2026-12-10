@@ -3,21 +3,22 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(zygote, media_prop)
+get_prop(zygote, qemu_prop)
+get_prop(zygote, vendor_display_prop)
+get_prop(zygote, vendor_gwpasan_prop)
+get_prop(zygote, vendor_soc_prop)
+get_prop(zygote, vendor_wallpaper_prop)
+unix_socket_connect(zygote, property, init)
+
 allow zygote coredump_file:dir { add_name getattr read remove_name search write };
 allow zygote coredump_file:file { create getattr open read rename write };
 allow zygote dalvikcache_data_file:file execute;
 allow zygote device:dir { open read write };
 allow zygote device:file getattr;
 allow zygote fuse:dir mounton;
-allow zygote init:unix_stream_socket connectto;
-allow zygote media_prop:file { getattr map open read };
-allow zygote property_socket:sock_file { append getattr ioctl lock map open read watch watch_reads write };
-allow zygote qemu_prop:file { getattr map open read };
+allow zygote property_socket:sock_file ra_file_perms;
 allow zygote random_device:file { create open read write };
 allow zygote sdcardfs:dir mounton;
 allow zygote system_prop:property_service set;
-allow zygote vendor_display_prop:file { getattr map open read };
-allow zygote vendor_gwpasan_prop:file { getattr map open read };
-allow zygote vendor_soc_prop:file { getattr map open read };
-allow zygote vendor_wallpaper_prop:file { getattr map open read };
 allow zygote zygote:capability sys_resource;

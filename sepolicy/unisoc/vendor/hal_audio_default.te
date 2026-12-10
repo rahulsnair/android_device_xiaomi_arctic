@@ -3,6 +3,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+binder_call(hal_audio_default, hal_power_default)
+get_prop(hal_audio_default, vendor_product_prop)
+set_prop(hal_audio_default, vendor_audio_prop)
+
 allow hal_audio_default audio_device:chr_file { ioctl open read write };
 allow hal_audio_default block_device:dir search;
 allow hal_audio_default boot_status_prop:file read;
@@ -11,16 +15,12 @@ allow hal_audio_default coredump_file:file { create getattr open read setattr un
 allow hal_audio_default debugfs_reg:file { open read };
 allow hal_audio_default ext_radio_service:service_manager find;
 allow hal_audio_default hal_extRadio_hwservice:hwservice_manager find;
-allow hal_audio_default hal_power_default:binder { call transfer };
-allow hal_audio_default hal_power_default:fd use;
-allow hal_audio_default init:unix_stream_socket connectto;
 allow hal_audio_default mmcblk_device:blk_file { open read };
 allow hal_audio_default mnt_vendor_file:dir { add_name getattr open read search write };
 allow hal_audio_default mnt_vendor_file:file { create getattr ioctl lock open read setattr unlink write };
 allow hal_audio_default modem_control:unix_stream_socket { connectto read write };
 allow hal_audio_default prod_file:dir { getattr open read search };
 allow hal_audio_default prod_file:file { getattr ioctl lock open read setattr unlink write };
-allow hal_audio_default property_socket:sock_file write;
 allow hal_audio_default rild:binder call;
 allow hal_audio_default servicemanager:binder call;
 allow hal_audio_default spipe_device:chr_file { ioctl open read write };
@@ -31,13 +31,10 @@ allow hal_audio_default sysfs:file { getattr open read write };
 allow hal_audio_default sysfs_power:dir search;
 allow hal_audio_default sysfs_power:file { getattr open read };
 allow hal_audio_default sysfs_soundpa:dir search;
-allow hal_audio_default sysfs_soundpa:file { getattr ioctl lock map open read watch watch_reads };
+allow hal_audio_default sysfs_soundpa:file r_file_perms;
 allow hal_audio_default system_suspend_hwservice:hwservice_manager find;
 allow hal_audio_default system_suspend_server:binder call;
 allow hal_audio_default ufs_device:blk_file { open read };
 allow hal_audio_default userdata_block_device:blk_file { open read };
-allow hal_audio_default vendor_audio_data_file:dir { add_name getattr ioctl lock open read remove_name search watch watch_reads write };
-allow hal_audio_default vendor_audio_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
-allow hal_audio_default vendor_audio_prop:file { getattr map open read };
-allow hal_audio_default vendor_audio_prop:property_service set;
-allow hal_audio_default vendor_product_prop:file { getattr map open read };
+allow hal_audio_default vendor_audio_data_file:dir rw_dir_perms;
+allow hal_audio_default vendor_audio_data_file:file create_file_perms;

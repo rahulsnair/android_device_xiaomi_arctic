@@ -6,9 +6,10 @@
 type create_spl_link, domain;
 type create_spl_link_exec, exec_type, file_type, vendor_file_type;
 
+init_daemon_domain(create_spl_link)
+
 allow create_spl_link block_device:dir { add_name search write };
 allow create_spl_link block_device:lnk_file create;
-allow create_spl_link create_spl_link_exec:file { entrypoint execute getattr map open read };
 allow create_spl_link proc_sysrq:file { open write };
 allow create_spl_link rootfs:dir read;
 allow create_spl_link sysfs:dir { open read };

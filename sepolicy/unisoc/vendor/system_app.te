@@ -3,6 +3,34 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+binder_call(system_app, hal_connmgr_default)
+binder_call(system_app, hal_cplog_svcaidl_default)
+binder_call(system_app, hal_gnss_ext_default)
+binder_use(system_app)
+get_prop(system_app, system_prop)
+get_prop(system_app, vendor_arm_prop)
+get_prop(system_app, vendor_audio_prop)
+get_prop(system_app, vendor_btmac_prop)
+get_prop(system_app, vendor_camera_prop)
+get_prop(system_app, vendor_chipid_prop)
+get_prop(system_app, vendor_cpuid_prop)
+get_prop(system_app, vendor_display_prop)
+get_prop(system_app, vendor_faceid_prop)
+get_prop(system_app, vendor_factoryid_prop)
+get_prop(system_app, vendor_gesture-recognition_prop)
+get_prop(system_app, vendor_gpu_prop)
+get_prop(system_app, vendor_hwui_prop)
+get_prop(system_app, vendor_initprop_prop)
+get_prop(system_app, vendor_payment_security_prop)
+get_prop(system_app, vendor_radio_prop)
+get_prop(system_app, vendor_sys_prop)
+get_prop(system_app, vendor_tms_nfc_prop)
+get_prop(system_app, vendor_wifi_Sar_prop)
+get_prop(system_app, vendor_wifi_prop)
+get_prop(system_app, vendor_wifimac_prop)
+r_dir_file(system_app, sysfs_memory)
+unix_socket_connect(system_app, embmsd, ims_bridged)
+
 allow system_app apr_data_file:dir { add_name remove_name search write };
 allow system_app apr_data_file:file { append create getattr open read unlink write };
 allow system_app asec_apk_file:dir search;
@@ -14,28 +42,22 @@ allow system_app connectionEx_service:service_manager find;
 allow system_app coredump_file:dir { add_name getattr read remove_name search write };
 allow system_app coredump_file:file { create getattr open read rename write };
 allow system_app ctl_default_prop:property_service set;
-allow system_app embmsd_socket:sock_file { getattr read write };
+allow system_app embmsd_socket:sock_file { getattr read };
 allow system_app ext_radio_service:service_manager find;
 allow system_app fm_device:chr_file { ioctl open read write };
 allow system_app gnss_file:dir { add_name create open read remove_name search write };
 allow system_app gnss_file:file { append create getattr open read setattr unlink write };
 allow system_app hal_ai_engine_default:binder call;
 allow system_app hal_cld_hwservice:hwservice_manager find;
-allow system_app hal_connmgr_default:binder { call transfer };
-allow system_app hal_connmgr_default:fd use;
 allow system_app hal_connmgr_hwservice:hwservice_manager find;
-allow system_app hal_cplog_svcaidl_default:binder { call transfer };
-allow system_app hal_cplog_svcaidl_default:fd use;
 allow system_app hal_extRadio_hwservice:hwservice_manager find;
-allow system_app hal_gnss_ext_default:binder { call transfer };
-allow system_app hal_gnss_ext_default:fd use;
 allow system_app hal_memtrack_default:binder call;
 allow system_app hal_nfc_default:binder call;
 allow system_app hal_secure_element_default:binder call;
 allow system_app hal_toolaidl_default:binder { call transfer };
 allow system_app hprof_file:dir { add_name getattr open read search write };
 allow system_app hprof_file:file { create getattr open read write };
-allow system_app ims_bridged:unix_stream_socket { connectto read sendto write };
+allow system_app ims_bridged:unix_stream_socket { read sendto write };
 allow system_app linkturbonative_service:service_manager find;
 allow system_app media_prop:file read;
 allow system_app mnt_vendor_file:file { getattr open read };
@@ -44,40 +66,35 @@ allow system_app networkadapter_service:service_manager find;
 allow system_app ota_package_file:dir search;
 allow system_app ota_package_file:file { getattr map open read };
 allow system_app proc_overcommit_memory:file { open read };
-allow system_app procfs_memory:dir { getattr ioctl lock open read search watch watch_reads };
-allow system_app procfs_memory:file { getattr ioctl lock map open read watch watch_reads };
+allow system_app procfs_memory:dir r_dir_perms;
+allow system_app procfs_memory:file r_file_perms;
 allow system_app prod_file:dir { add_name getattr remove_name search setattr write };
-allow system_app prod_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
-allow system_app prod_file:lnk_file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow system_app prod_file:file create_file_perms;
+allow system_app prod_file:lnk_file create_file_perms;
 allow system_app radio_prop:property_service set;
 allow system_app refnotify_device:chr_file { ioctl open read write };
 allow system_app rild:binder { call transfer };
 allow system_app security_service:service_manager find;
-allow system_app servicemanager:binder { call transfer };
 allow system_app smartlink_service:service_manager { add find };
 allow system_app srtd:dir { getattr open read search };
 allow system_app srtd:file getattr;
-allow system_app sysfs_audio_name:file { append getattr ioctl lock map open read watch watch_reads write };
+allow system_app sysfs_audio_name:file rw_file_perms;
 allow system_app sysfs_chip_name:file { getattr open read };
 allow system_app sysfs_cpu0maxfreq:file { getattr open read write };
 allow system_app sysfs_devices_system_cpu:file write;
 allow system_app sysfs_dpu_vendor:file write;
 allow system_app sysfs_leds:dir search;
-allow system_app sysfs_memory:dir { getattr ioctl lock open read search watch watch_reads };
-allow system_app sysfs_memory:file { getattr ioctl lock map open read watch watch_reads };
-allow system_app sysfs_memory:lnk_file { getattr ioctl lock map open read watch watch_reads };
-allow system_app sysfs_multipanel:dir { getattr ioctl lock open read search watch watch_reads };
-allow system_app sysfs_multipanel:file { getattr ioctl lock map open read watch watch_reads };
-allow system_app sysfs_power:dir { getattr ioctl lock open read search watch watch_reads };
+allow system_app sysfs_multipanel:dir r_dir_perms;
+allow system_app sysfs_multipanel:file r_file_perms;
+allow system_app sysfs_power:dir r_dir_perms;
 allow system_app sysfs_power:file { getattr open read };
 allow system_app sysfs_poweraware:file { getattr open read watch watch_reads write };
-allow system_app sysfs_qvga:file { append getattr ioctl lock map open read watch watch_reads write };
-allow system_app sysfs_simtray_status:file { getattr ioctl lock map open read watch watch_reads };
+allow system_app sysfs_qvga:file rw_file_perms;
+allow system_app sysfs_simtray_status:file r_file_perms;
 allow system_app sysfs_soundpa:file { getattr open read };
 allow system_app sysfs_therm:dir search;
 allow system_app sysfs_therm:file { getattr open read watch watch_reads write };
 allow system_app system_file:file { ioctl lock };
-allow system_app system_prop:file { getattr map open read };
 allow system_app system_prop:property_service set;
 allow system_app systemheap_device:chr_file { ioctl open read write };
 allow system_app tombstone_data_file:dir { open read watch };
@@ -87,27 +104,7 @@ allow system_app uniview_file:dir { add_name create getattr open read remove_nam
 allow system_app uniview_file:file { append create getattr open read setattr unlink watch write };
 allow system_app update_engine:binder { call transfer };
 allow system_app vendor_app_file:file read;
-allow system_app vendor_arm_prop:file { getattr map open read };
-allow system_app vendor_audio_prop:file { getattr map open read };
-allow system_app vendor_bsp_data_log_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow system_app vendor_bsp_data_log_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
-allow system_app vendor_btmac_prop:file { getattr map open read };
-allow system_app vendor_camera_prop:file { getattr map open read };
-allow system_app vendor_chipid_prop:file { getattr map open read };
-allow system_app vendor_cpuid_prop:file { getattr map open read };
-allow system_app vendor_display_prop:file { getattr map open read };
-allow system_app vendor_faceid_prop:file { getattr map open read };
-allow system_app vendor_factoryid_prop:file { getattr map open read };
-allow system_app vendor_gesture-recognition_prop:file { getattr map open read };
-allow system_app vendor_gpu_prop:file { getattr map open read };
-allow system_app vendor_hwui_prop:file { getattr map open read };
-allow system_app vendor_initprop_prop:file { getattr map open read };
-allow system_app vendor_payment_security_prop:file { getattr map open read };
-allow system_app vendor_radio_prop:file { getattr map open read };
-allow system_app vendor_sys_prop:file { getattr map open read };
-allow system_app vendor_tms_nfc_prop:file { getattr map open read };
-allow system_app vendor_wifi_Sar_prop:file { getattr map open read };
-allow system_app vendor_wifi_prop:file { getattr map open read };
-allow system_app vendor_wifimac_prop:file { getattr map open read };
+allow system_app vendor_bsp_data_log_file:dir create_dir_perms;
+allow system_app vendor_bsp_data_log_file:file create_file_perms;
 allow system_app ylog_file:dir { add_name create getattr open read remove_name search setattr write };
 allow system_app ylog_file:file { create getattr open read setattr unlink write };

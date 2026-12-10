@@ -3,12 +3,21 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-typeattribute hal_camera_default hal_configstore_client;
+get_prop(hal_camera_default, serialno_prop)
+get_prop(hal_camera_default, unipnp_prop)
+get_prop(hal_camera_default, vendor_camera_prop)
+get_prop(hal_camera_default, vendor_camera_ro_prop)
+get_prop(hal_camera_default, vendor_gpu_fbc_prop)
+get_prop(hal_camera_default, vendor_product_prop)
+get_prop(hal_camera_default, vendor_pvr_prop)
+get_prop(hal_camera_default, vendor_sensors_prop)
+get_prop(hal_camera_default, vendor_sf_fbc_prop)
+get_prop(hal_camera_default, vendor_whale2_afbc_prop)
+hal_client_domain(hal_camera_default, hal_configstore)
+
 typeattribute hal_camera_default hal_graphics_allocator_client;
 typeattribute hal_camera_default hal_graphics_composer_client;
 typeattribute hal_camera_default hal_power_client;
-typeattribute hal_camera_default halclientdomain;
-
 allow hal_camera_default block_device:dir search;
 allow hal_camera_default camera_data_file:file { read write };
 allow hal_camera_default camerapostproc_service:service_manager { add find };
@@ -43,7 +52,6 @@ allow hal_camera_default prod_file:file { append create getattr open read setatt
 allow hal_camera_default remosaic_daemon_service:service_manager find;
 allow hal_camera_default rild:binder call;
 allow hal_camera_default self:capability sys_nice;
-allow hal_camera_default serialno_prop:file { getattr map open read };
 allow hal_camera_default sprd_img_device:chr_file { create ioctl map open read write };
 allow hal_camera_default sysfile:dir search;
 allow hal_camera_default sysfile:file { getattr open write };
@@ -58,29 +66,20 @@ allow hal_camera_default sysfs_therm:dir search;
 allow hal_camera_default sysfs_therm:file { open read write };
 allow hal_camera_default system_server:binder { call transfer };
 allow hal_camera_default systemheap_device:chr_file { ioctl open read write };
-allow hal_camera_default unipnp_prop:file { getattr map open read };
 allow hal_camera_default unlabeled:filesystem getattr;
 allow hal_camera_default userlog_device:chr_file { open write };
 allow hal_camera_default vendor_camera_data_file:dir { add_name create remove_name search setattr write };
 allow hal_camera_default vendor_camera_data_file:file { append create getattr open read rename unlink write };
 allow hal_camera_default vendor_camera_data_icap_file:dir { add_name create open read remove_name rmdir search write };
 allow hal_camera_default vendor_camera_data_icap_file:file { create getattr open read unlink write };
-allow hal_camera_default vendor_camera_prop:file { getattr map open read };
 allow hal_camera_default vendor_camera_prop:property_service set;
-allow hal_camera_default vendor_camera_ro_prop:file { getattr map open read };
 allow hal_camera_default vendor_camera_videodebug_data_file:dir { add_name remove_name search setattr write };
 allow hal_camera_default vendor_camera_videodebug_data_file:file { append create getattr open read rename setattr unlink write };
 allow hal_camera_default vendor_camera_watermark_data_file:dir { add_name lock remove_name search setattr write };
 allow hal_camera_default vendor_camera_watermark_data_file:file { create getattr lock open read rename setattr unlink write };
-allow hal_camera_default vendor_gpu_fbc_prop:file { getattr map open read };
 allow hal_camera_default vendor_gpu_fbc_prop:property_service set;
-allow hal_camera_default vendor_product_prop:file { getattr map open read };
-allow hal_camera_default vendor_pvr_prop:file { getattr map open read };
-allow hal_camera_default vendor_sensors_prop:file { getattr map open read };
-allow hal_camera_default vendor_sf_fbc_prop:file { getattr map open read };
 allow hal_camera_default vendor_sf_fbc_prop:property_service set;
-allow hal_camera_default vendor_whale2_afbc_prop:file { getattr map open read };
-allow hal_camera_default vndbinder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_camera_default vndbinder_device:chr_file rw_file_perms;
 allow hal_camera_default vndservicemanager:binder { call transfer };
 
 # A16 (not granted by stock):

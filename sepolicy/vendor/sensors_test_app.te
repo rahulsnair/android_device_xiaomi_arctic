@@ -6,8 +6,11 @@
 type sensors_test_app, appdomain, domain, mlstrustedsubject;
 type sensors_test_app_userfaultfd;
 
-type_transition sensors_test_app sensors_test_app:anon_inode sensors_test_app_userfaultfd "[userfaultfd]";
+get_prop(sensors_test_app, vendor_default_prop)
+get_prop(sensors_test_app, vendor_initprop_prop)
+
 type_transition sensors_test_app tmpfs:file appdomain_tmpfs;
+type_transition sensors_test_app sensors_test_app:anon_inode sensors_test_app_userfaultfd "[userfaultfd]";
 allow sensors_test_app activity_service:service_manager find;
 allow sensors_test_app app_api_service:service_manager find;
 allow sensors_test_app appdomain_tmpfs:file { execute getattr map read write };
@@ -41,7 +44,5 @@ allow sensors_test_app sysfs_sensor:file { open read write };
 allow sensors_test_app system_app_data_file:dir { add_name getattr map remove_name search unlink write };
 allow sensors_test_app system_app_data_file:file { create getattr open read setattr unlink write };
 allow sensors_test_app unipnp_service:service_manager find;
-allow sensors_test_app vendor_default_prop:file { getattr map open read };
-allow sensors_test_app vendor_file:file { execute execute_no_trans getattr map open read };
-allow sensors_test_app vendor_initprop_prop:file { getattr map open read };
+allow sensors_test_app vendor_file:file { x_file_perms open read };
 allow sensors_test_app virtual_device_native_service:service_manager find;

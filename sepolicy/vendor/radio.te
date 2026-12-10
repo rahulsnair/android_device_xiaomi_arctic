@@ -3,6 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow radio proc_touchpad:file { append getattr ioctl lock map open read watch watch_reads write };
-allow radio vendor_data_touchpad:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow radio vendor_data_touchpad:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow radio proc_touchpad:file rw_file_perms;
+allow radio vendor_data_touchpad:dir create_dir_perms;
+allow radio vendor_data_touchpad:file create_file_perms;

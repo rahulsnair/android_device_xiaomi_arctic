@@ -7,14 +7,12 @@ android.hardware.security.keymint.IRemotelyProvisionedComponent/strongbox u:obje
 android.hardware.security.sharedsecret.ISharedSecret/strongbox u:object_r:hal_sharedsecret_service:s0
 mi_nfc u:object_r:nfc_service:s0
 vendor.nxp.nxpnfc_aidl.INxpNfc/default u:object_r:vendor_hal_nxpnfc_service:s0
-vendor.sprd.hardware.aprd.IAprdInfoSync/default u:object_r:hal_aprdaidl_service:s0
 vendor.sprd.hardware.cplog_svc.ILogTransportInductor/default u:object_r:hal_cplog_svcaidl_service:s0
 vendor.sprd.hardware.cplog_svc.ISysLogControl/default u:object_r:hal_cplog_svcaidl_service:s0
 vendor.sprd.hardware.enhance.IEnhance/default u:object_r:hal_enhanceaidl_service:s0
 vendor.sprd.hardware.gnss.IUnisocGnss/default u:object_r:hal_extGnss_service:s0
 vendor.sprd.hardware.hdcp.IHDCP/default u:object_r:hal_hdcp_service:s0
 vendor.sprd.hardware.ifaa.IIfaa/default u:object_r:hal_ifaaaidl_service:s0
-vendor.sprd.hardware.log.ILogControl/default u:object_r:hal_logaidl_service:s0
 vendor.sprd.hardware.network.INetworkControl/default u:object_r:hal_networkaidl_service:s0
 vendor.sprd.hardware.power::IPower u:object_r:hal_power_service:s0
 vendor.sprd.hardware.soter.ISoter/default u:object_r:hal_soter_service:s0

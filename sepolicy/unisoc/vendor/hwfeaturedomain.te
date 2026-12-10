@@ -3,5 +3,5 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hwfeaturedomain hwfeature:dir { add_name getattr ioctl lock open read remove_name search watch watch_reads write };
-allow hwfeaturedomain hwfeature:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hwfeaturedomain hwfeature:dir rw_dir_perms;
+allow hwfeaturedomain hwfeature:file rw_file_perms;

@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_miweaver_server hal_miweaver_client:binder { call transfer };
+binder_call(hal_miweaver_server, servicemanager)
+
+allow hal_miweaver_server hal_miweaver_client:binder call;
 allow hal_miweaver_server hal_miweaver_client:fd use;
 allow hal_miweaver_server hal_miweaver_service:service_manager { add find };
-allow hal_miweaver_server servicemanager:binder { call transfer };
-allow hal_miweaver_server servicemanager:fd use;

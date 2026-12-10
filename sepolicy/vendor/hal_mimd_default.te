@@ -3,36 +3,38 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type hal_mimd_default, domain, hal_mimd, hal_mimd_server, halserverdomain, mlstrustedsubject;
+type hal_mimd_default, domain, mlstrustedsubject;
 type hal_mimd_default_exec, exec_type, file_type, vendor_file_type;
 
-allow hal_mimd_default cgroup:file { getattr ioctl lock map open read setattr watch watch_reads };
+hal_server_domain(hal_mimd_default, hal_mimd)
+hwbinder_use(hal_mimd_default)
+init_daemon_domain(hal_mimd_default)
+
+allow hal_mimd_default cgroup:file { r_file_perms setattr };
 allow hal_mimd_default hal_mimd_default:capability { chown sys_resource };
 allow hal_mimd_default hal_mimd_default:capability2 block_suspend;
-allow hal_mimd_default hal_mimd_default_exec:file { entrypoint execute getattr map open read };
-allow hal_mimd_default hwservicemanager:binder { call transfer };
-allow hal_mimd_default proc:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_dirty:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_drop_caches:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_extra_free_kbytes:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_max_map_count:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_meminfo:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default proc_overcommit_memory:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_page_cluster:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_pagetypeinfo:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default proc_pressure_cpu:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default proc_pressure_io:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default proc_pressure_mem:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_slabinfo:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default proc_swaps:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default proc_vmallocinfo:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default proc_vmstat:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default proc_watermark_scale_factor:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default proc_zoneinfo:file { getattr ioctl lock map open read watch watch_reads };
-allow hal_mimd_default sysfs:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_mimd_default proc:file rw_file_perms;
+allow hal_mimd_default proc_dirty:file rw_file_perms;
+allow hal_mimd_default proc_drop_caches:file rw_file_perms;
+allow hal_mimd_default proc_extra_free_kbytes:file rw_file_perms;
+allow hal_mimd_default proc_max_map_count:file rw_file_perms;
+allow hal_mimd_default proc_meminfo:file r_file_perms;
+allow hal_mimd_default proc_overcommit_memory:file rw_file_perms;
+allow hal_mimd_default proc_page_cluster:file rw_file_perms;
+allow hal_mimd_default proc_pagetypeinfo:file r_file_perms;
+allow hal_mimd_default proc_pressure_cpu:file r_file_perms;
+allow hal_mimd_default proc_pressure_io:file r_file_perms;
+allow hal_mimd_default proc_pressure_mem:file rw_file_perms;
+allow hal_mimd_default proc_slabinfo:file r_file_perms;
+allow hal_mimd_default proc_swaps:file r_file_perms;
+allow hal_mimd_default proc_vmallocinfo:file r_file_perms;
+allow hal_mimd_default proc_vmstat:file r_file_perms;
+allow hal_mimd_default proc_watermark_scale_factor:file rw_file_perms;
+allow hal_mimd_default proc_zoneinfo:file r_file_perms;
+allow hal_mimd_default sysfs:file rw_file_perms;
 allow hal_mimd_default sysfs_mimdtrigger:dir search;
-allow hal_mimd_default sysfs_mimdtrigger:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default sysfs_wake_lock:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_mimd_default sysfs_mimdtrigger:file rw_file_perms;
+allow hal_mimd_default sysfs_wake_lock:file rw_file_perms;
 allow hal_mimd_default system_app:binder call;
-allow hal_mimd_default vendor_proc_global_reclaim:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_mimd_default vendor_proc_mimdlog:file { append lock map open write };
+allow hal_mimd_default vendor_proc_global_reclaim:file rw_file_perms;
+allow hal_mimd_default vendor_proc_mimdlog:file w_file_perms;

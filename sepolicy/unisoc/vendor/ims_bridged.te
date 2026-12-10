@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+allowxperm ims_bridged self:udp_socket ioctl { 0x8933 0x8946 };
 allow ims_bridged fs_bpf:dir search;
 allow ims_bridged ims_bridged:capability { net_admin net_raw sys_module };
 allow ims_bridged ims_bridged:netlink_generic_socket { bind create getattr read setattr setopt write };
@@ -17,7 +18,7 @@ allow ims_bridged radio:file { open read };
 allow ims_bridged radio:tcp_socket { getopt read setopt write };
 allow ims_bridged radio:udp_socket { getopt read setopt write };
 allow ims_bridged self:udp_socket { create getopt ioctl setopt };
-allow ims_bridged shell_exec:file { execute execute_no_trans getattr map open read };
+allow ims_bridged shell_exec:file { x_file_perms open read };
 allow ims_bridged sysfs:file getattr;
 allow ims_bridged sysfs_imsbrd:file { open write };
 allow ims_bridged system_app:dir search;
@@ -27,4 +28,3 @@ allow ims_bridged system_app:tcp_socket { getopt read setopt write };
 allow ims_bridged system_app:udp_socket { getopt read setopt write };
 allow ims_bridged system_file:file { execute_no_trans lock };
 allow ims_bridged toolbox_exec:file { execute execute_no_trans getattr open read };
-allowxperm ims_bridged self:udp_socket ioctl { 0x8933 0x8946 };

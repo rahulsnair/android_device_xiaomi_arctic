@@ -3,39 +3,39 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type hal_misys_default, domain, hal_allocator_client, hal_misys, hal_misys_server, halclientdomain, halserverdomain;
+type hal_misys_default, domain;
 type hal_misys_default_exec, exec_type, file_type, vendor_file_type;
 
-allow hal_misys_default blackbox_block_device:blk_file { getattr ioctl lock map open read watch watch_reads };
-allow hal_misys_default block_device:dir { getattr ioctl lock open read search watch watch_reads };
-allow hal_misys_default cust_block_device:blk_file { getattr ioctl lock map open read watch watch_reads };
-allow hal_misys_default expdb_block_device:blk_file { getattr ioctl lock map open read watch watch_reads };
+get_prop(hal_misys_default, vendor_default_prop)
+get_prop(hal_misys_default, vendor_mi_ric_prop)
+hal_client_domain(hal_misys_default, hal_allocator)
+hal_server_domain(hal_misys_default, hal_misys)
+hwbinder_use(hal_misys_default)
+init_daemon_domain(hal_misys_default)
+set_prop(hal_misys_default, vendor_mi_ic_prop)
+
+allow hal_misys_default blackbox_block_device:blk_file r_file_perms;
+allow hal_misys_default block_device:dir r_dir_perms;
+allow hal_misys_default cust_block_device:blk_file r_file_perms;
+allow hal_misys_default expdb_block_device:blk_file r_file_perms;
 allow hal_misys_default hal_allocator_server:binder call;
 allow hal_misys_default hal_allocator_server:fd use;
-allow hal_misys_default hal_misys_default_exec:file { entrypoint execute getattr map open read };
 allow hal_misys_default hidl_memory_hwservice:hwservice_manager find;
-allow hal_misys_default hwservicemanager:binder { call transfer };
-allow hal_misys_default init:unix_stream_socket connectto;
 allow hal_misys_default mi_ic_data_file:dir search;
 allow hal_misys_default mi_ic_data_file:file { getattr open read };
 allow hal_misys_default mnt_vendor_file:dir { add_name getattr open read remove_name rmdir search setattr write };
 allow hal_misys_default mnt_vendor_file:file { create getattr open read setattr unlink write };
-allow hal_misys_default oops_block_device:blk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_misys_default oops_block_device:blk_file r_file_perms;
 allow hal_misys_default platform_app:binder transfer;
 allow hal_misys_default proc:file { getattr open read setattr write };
 allow hal_misys_default proc_meminfo:file read;
 allow hal_misys_default prod_file:dir search;
 allow hal_misys_default prod_file:file { getattr open read };
-allow hal_misys_default property_socket:sock_file write;
-allow hal_misys_default rescue_block_device:blk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_misys_default rescue_block_device:blk_file r_file_perms;
 allow hal_misys_default su:binder { call transfer };
-allow hal_misys_default super_block_device:blk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_misys_default super_block_device:blk_file r_file_perms;
 allow hal_misys_default system_app:binder transfer;
 allow hal_misys_default vendor_data_file:dir { add_name write };
-allow hal_misys_default vendor_data_file:file { create getattr ioctl lock map open read setattr watch watch_reads write };
-allow hal_misys_default vendor_default_prop:file { getattr map open read };
-allow hal_misys_default vendor_mi_ic_prop:file { getattr map open read };
-allow hal_misys_default vendor_mi_ic_prop:property_service set;
-allow hal_misys_default vendor_mi_ric_prop:file { getattr map open read };
+allow hal_misys_default vendor_data_file:file { r_file_perms create setattr write };
 allow hal_misys_default vendor_mi_ric_prop:property_service set;
 allow hal_misys_default vendor_userdir_file:file { getattr ioctl map read write };

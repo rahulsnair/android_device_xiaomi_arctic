@@ -7,7 +7,7 @@ allow bluetooth ctl_default_prop:property_service set;
 allow bluetooth input_device:dir search;
 allow bluetooth media_prop:file read;
 allow bluetooth prod_file:dir search;
-allow bluetooth prod_file:file { append getattr ioctl lock map open read setattr watch watch_reads write };
+allow bluetooth prod_file:file { rw_file_perms setattr };
 allow bluetooth security_service:service_manager find;
 allow bluetooth serial_device:chr_file { ioctl open read write };
 allow bluetooth slogmodem_vendor_data:dir { add_name getattr open read remove_name search write };

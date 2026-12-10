@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow ueventd dm_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow ueventd dm_device:chr_file rw_file_perms;
 allow ueventd firmware_file:lnk_file read;
 allow ueventd media_data_file:dir search;
 allow ueventd media_data_file:file { getattr open read };

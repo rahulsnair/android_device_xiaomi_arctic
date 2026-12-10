@@ -3,16 +3,19 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(surfaceflinger, vendor_arm_prop)
+get_prop(surfaceflinger, vendor_gpu_prop)
+
 allow surfaceflinger ashmem_device:chr_file execute;
 allow surfaceflinger ashmem_libcutils_device:chr_file execute;
 allow surfaceflinger coredump_file:dir { add_name getattr read remove_name search write };
 allow surfaceflinger coredump_file:file { create getattr open read rename write };
 allow surfaceflinger debug_prop:property_service set;
-allow surfaceflinger device:dir { add_name getattr ioctl lock open read remove_name search watch watch_reads write };
+allow surfaceflinger device:dir rw_dir_perms;
 allow surfaceflinger gpu_device:chr_file { getattr ioctl open read write };
 allow surfaceflinger graphics_device:chr_file { getattr ioctl open read write };
-allow surfaceflinger input_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
-allow surfaceflinger input_device:dir { getattr ioctl lock open read search watch watch_reads };
+allow surfaceflinger input_device:chr_file rw_file_perms;
+allow surfaceflinger input_device:dir r_dir_perms;
 allow surfaceflinger ion_device:chr_file write;
 allow surfaceflinger media_prop:file { getattr open read };
 allow surfaceflinger mediacodec:binder call;
@@ -24,5 +27,3 @@ allow surfaceflinger sysfs:file getattr;
 allow surfaceflinger system_data_file:dir { add_name write };
 allow surfaceflinger system_file:file { open read };
 allow surfaceflinger systemheap_device:chr_file { ioctl open read write };
-allow surfaceflinger vendor_arm_prop:file { getattr map open read };
-allow surfaceflinger vendor_gpu_prop:file { getattr map open read };

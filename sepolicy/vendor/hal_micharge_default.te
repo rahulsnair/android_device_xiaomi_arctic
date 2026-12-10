@@ -3,23 +3,21 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type hal_micharge_default, domain, hal_micharge, hal_micharge_server, halserverdomain;
+type hal_micharge_default, domain;
 type hal_micharge_default_exec, exec_type, file_type, vendor_file_type;
 
-allow hal_micharge_default hal_micharge_default_exec:file { entrypoint execute getattr map open read };
-allow hal_micharge_default hwservicemanager:binder { call transfer };
+hal_server_domain(hal_micharge_default, hal_micharge)
+hwbinder_use(hal_micharge_default)
+init_daemon_domain(hal_micharge_default)
+r_dir_file(hal_micharge_default, sysfs_battery_supply)
+r_dir_file(hal_micharge_default, sysfs_batteryinfo)
+r_dir_file(hal_micharge_default, sysfs_power)
+r_dir_file(hal_micharge_default, sysfs_usb_supply)
+
 allow hal_micharge_default sysfs:dir { getattr open read search };
-allow hal_micharge_default sysfs:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_micharge_default sysfs_battery_supply:dir { getattr ioctl lock open read search watch watch_reads };
-allow hal_micharge_default sysfs_battery_supply:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_micharge_default sysfs_battery_supply:lnk_file { getattr ioctl lock map open read watch watch_reads };
-allow hal_micharge_default sysfs_batteryinfo:dir { getattr ioctl lock open read search watch watch_reads };
-allow hal_micharge_default sysfs_batteryinfo:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_micharge_default sysfs_batteryinfo:lnk_file { getattr ioctl lock map open read watch watch_reads };
-allow hal_micharge_default sysfs_power:dir { getattr ioctl lock open read search watch watch_reads };
-allow hal_micharge_default sysfs_power:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_micharge_default sysfs_power:lnk_file { getattr ioctl lock map open read watch watch_reads };
-allow hal_micharge_default sysfs_usb_supply:dir { getattr ioctl lock open read search watch watch_reads };
-allow hal_micharge_default sysfs_usb_supply:file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_micharge_default sysfs_usb_supply:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow hal_micharge_default sysfs:file rw_file_perms;
+allow hal_micharge_default sysfs_battery_supply:file { append write };
+allow hal_micharge_default sysfs_batteryinfo:file { append write };
+allow hal_micharge_default sysfs_power:file { append write };
+allow hal_micharge_default sysfs_usb_supply:file { append write };
 allow hal_micharge_default system_server:binder call;

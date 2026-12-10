@@ -4,6 +4,6 @@
 #
 
 allow logd kmsg_device:chr_file getattr;
-allow logd logcat_exec:file { execute execute_no_trans getattr map open read };
-allow logd shell_exec:file { execute execute_no_trans getattr map open read };
+allow logd logcat_exec:file { x_file_perms open read };
+allow logd shell_exec:file { x_file_perms open read };
 allow logd ylogbuffer_device:chr_file { getattr ioctl map open read write };

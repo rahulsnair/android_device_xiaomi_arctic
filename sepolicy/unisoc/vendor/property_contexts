@@ -81,7 +81,6 @@ persist.vendor.sys.provision.status u:object_r:vendor_payment_security_prop:s0
 persist.vendor.sys.rkp.status u:object_r:vendor_payment_security_prop:s0
 persist.vendor.wcn.log_dest u:object_r:vendor_engpc_prop:s0
 persist.vendor.wcnd. u:object_r:vendor_wcnd_prop:s0
-persist.vendor.ylog_lite. u:object_r:vendor_ylog_lite_pprop:s0
 ro.boot.chipid u:object_r:vendor_chipid_prop:s0
 ro.boot.cpuid u:object_r:vendor_cpuid_prop:s0
 ro.vendor.af.bt_fc_multiplier u:object_r:vendor_audio_prop:s0
@@ -159,7 +158,6 @@ vendor.bluetooth. u:object_r:vendor_bt_prop:s0
 vendor.cam. u:object_r:vendor_camera_prop:s0
 vendor.data. u:object_r:vendor_radio_prop:s0
 vendor.debug.camera.af. u:object_r:vendor_camera_prop:s0
-vendor.debug.nn.img.dump_path u:object_r:vendor_img_nnhal_debug_prop:s0
 vendor.dynamic_sensor. u:object_r:vendor_dynamic_sensor_prop:s0
 vendor.flag.engpc.onemodem.enable u:object_r:vendor_engpc_prop:s0
 vendor.flag.engpc.restart u:object_r:vendor_engpc_prop:s0
@@ -202,5 +200,4 @@ vendor.wifi.standard u:object_r:vendor_wifi_prop:s0
 vendor.wifisar.value u:object_r:vendor_wifi_Sar_prop:s0
 vendor.wlan.driver.version u:object_r:vendor_wifi_version:s0
 vendor.wlan.firmware.version u:object_r:vendor_wifi_version:s0
-vendor.ylog_lite. u:object_r:vendor_ylog_lite_prop:s0
 vendor.zram. u:object_r:vendor_zramwb_prop:s0

@@ -6,25 +6,25 @@
 type refnotify, domain;
 type refnotify_exec, exec_type, file_type, vendor_file_type;
 
+get_prop(refnotify, vendor_radio_prop)
+init_daemon_domain(refnotify)
+unix_socket_connect(refnotify, property, init)
+
 allow refnotify bm_device:chr_file { ioctl open read write };
 allow refnotify exported_default_prop:file { getattr open read };
-allow refnotify init:unix_stream_socket connectto;
 allow refnotify mnt_vendor_file:dir { open read search };
 allow refnotify mnt_vendor_file:file { open read };
 allow refnotify powerctl_prop:property_service set;
 allow refnotify prod_file:dir { open read search };
 allow refnotify prod_file:file { open read };
-allow refnotify property_socket:sock_file write;
 allow refnotify refnotify:netlink_kobject_uevent_socket { bind create getopt read setopt };
 allow refnotify refnotify_device:chr_file { ioctl open read write };
-allow refnotify refnotify_exec:file { entrypoint execute getattr map open read };
 allow refnotify rtc_device:chr_file { read write };
 allow refnotify self:capability { setgid setuid sys_time };
 allow refnotify spipe_device:chr_file { ioctl open read write };
 allow refnotify sprd_time_sync_device:chr_file { open read };
 allow refnotify sysfs:file { open read write };
 allow refnotify sysfs_iq:file { open read };
-allow refnotify vendor_radio_prop:file { getattr map open read };
 allow refnotify vendor_sys_prop:file read;
 allow refnotify vendor_sys_prop:property_service set;
 

@@ -6,8 +6,9 @@
 type wifiSarTool, domain, hal_audio;
 type wifiSarTool_exec, exec_type, file_type, vendor_file_type;
 
-allow wifiSarTool vendor_wifi_Sar_prop:file { getattr map open read };
-allow wifiSarTool vendor_wifi_prop:file { getattr map open read };
-allow wifiSarTool wifiSarTool:udp_socket { create getattr ioctl read setattr write };
-allow wifiSarTool wifiSarTool_exec:file { entrypoint execute getattr map open read };
+get_prop(wifiSarTool, vendor_wifi_Sar_prop)
+get_prop(wifiSarTool, vendor_wifi_prop)
+init_daemon_domain(wifiSarTool)
+
 allowxperm wifiSarTool wifiSarTool:udp_socket ioctl 0x89f4;
+allow wifiSarTool wifiSarTool:udp_socket { create getattr ioctl read setattr write };

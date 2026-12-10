@@ -3,10 +3,12 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type hal_keymint_unisoc, domain, hal_keymint, hal_keymint_server, halserverdomain;
+type hal_keymint_unisoc, domain;
 type hal_keymint_unisoc_exec, exec_type, file_type, vendor_file_type;
 
-allow hal_keymint_unisoc hal_keymint_unisoc_exec:file { entrypoint execute getattr map open read };
+get_prop(hal_keymint_unisoc, vendor_security_patch_level_prop)
+hal_server_domain(hal_keymint_unisoc, hal_keymint)
+init_daemon_domain(hal_keymint_unisoc)
+
 allow hal_keymint_unisoc servicemanager:binder { call transfer };
 allow hal_keymint_unisoc teetz_device:chr_file { ioctl open read write };
-allow hal_keymint_unisoc vendor_security_patch_level_prop:file { getattr map open read };

@@ -3,7 +3,4 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_networkaidl_default_exec init:unix_stream_socket connectto;
-allow hal_networkaidl_default_exec property_socket:sock_file write;
-allow hal_networkaidl_default_exec system_prop:file { getattr map open read };
-allow hal_networkaidl_default_exec system_prop:property_service set;
+set_prop(hal_networkaidl_default_exec, system_prop)

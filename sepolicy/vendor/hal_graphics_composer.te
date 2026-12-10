@@ -2,5 +2,3 @@
 # SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
-
-allow hal_graphics_composer vendor_hal_displayfeature_xiaomi:binder transfer;

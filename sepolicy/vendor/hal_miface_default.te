@@ -3,29 +3,26 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type hal_miface_default, binderservicedomain, domain, hal_face, hal_face_server, hal_graphics_allocator, hal_graphics_allocator_server, hal_miface, hal_miface_server, halserverdomain;
+type hal_miface_default, binderservicedomain, domain, hal_graphics_allocator, hal_graphics_allocator_server, hal_miface, hal_miface_server;
 type hal_miface_default_exec, exec_type, file_type, vendor_file_type;
 
-allow hal_miface_default camera_config_prop:file { getattr map open read };
-allow hal_miface_default cameraserver:binder { call transfer };
-allow hal_miface_default cameraserver:fd use;
-allow hal_miface_default face_vendor_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow hal_miface_default face_vendor_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+binder_call(hal_miface_default, cameraserver)
+binder_call(hal_miface_default, hal_graphics_allocator_default)
+binder_use(hal_miface_default)
+get_prop(hal_miface_default, camera_config_prop)
+hal_server_domain(hal_miface_default, hal_face)
+hwbinder_use(hal_miface_default)
+init_daemon_domain(hal_miface_default)
+set_prop(hal_miface_default, vendor_secure_camera_prop)
+
+allow hal_miface_default face_vendor_data_file:dir create_dir_perms;
+allow hal_miface_default face_vendor_data_file:file create_file_perms;
 allow hal_miface_default fwk_camera_hwservice:hwservice_manager find;
 allow hal_miface_default fwk_sensor_hwservice:hwservice_manager find;
-allow hal_miface_default hal_graphics_allocator_default:binder { call transfer };
-allow hal_miface_default hal_graphics_allocator_default:fd use;
-allow hal_miface_default hal_graphics_allocator_default_tmpfs:file { append getattr ioctl lock map open read watch watch_reads write };
+allow hal_miface_default hal_graphics_allocator_default_tmpfs:file rw_file_perms;
 allow hal_miface_default hal_graphics_mapper_hwservice:hwservice_manager find;
-allow hal_miface_default hal_miface_default_exec:file { entrypoint execute getattr map open read };
 allow hal_miface_default hidl_token_hwservice:hwservice_manager find;
-allow hal_miface_default hwservicemanager:binder { call transfer };
-allow hal_miface_default init:unix_stream_socket connectto;
-allow hal_miface_default property_socket:sock_file write;
-allow hal_miface_default servicemanager:binder { call transfer };
-allow hal_miface_default tee_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
-allow hal_miface_default vendor_secure_camera_prop:file { getattr map open read };
-allow hal_miface_default vendor_secure_camera_prop:property_service set;
+allow hal_miface_default tee_device:chr_file rw_file_perms;
 
 # A16 (not granted by stock):
 # mifaced (face unlock) allocates from /dev/systemheap and reads the fingerprint sensor props

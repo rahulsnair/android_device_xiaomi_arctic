@@ -6,27 +6,25 @@
 type insmod-sh_exec, exec_type, file_type, vendor_file_type;
 type insmod-sh, domain;
 
+init_daemon_domain(insmod-sh)
+set_prop(insmod-sh, vendor_device_prop)
+
 allow insmod-sh debugfs_bootreceiver_tracing:dir search;
 allow insmod-sh debugfs_ion:dir search;
 allow insmod-sh debugfs_mm_events_tracing:dir search;
-allow insmod-sh init:unix_stream_socket connectto;
 allow insmod-sh insmod-sh:key write;
-allow insmod-sh insmod-sh_exec:file { entrypoint execute getattr map open read };
 allow insmod-sh kernel:key search;
 allow insmod-sh kernel:process setsched;
 allow insmod-sh kmsg_device:chr_file { open write };
 allow insmod-sh proc_cmdline:file { getattr open read };
-allow insmod-sh property_socket:sock_file write;
 allow insmod-sh rootfs:dir { open read };
 allow insmod-sh self:capability { sys_module sys_nice };
 allow insmod-sh system_dlkm_file:dir { getattr read search };
 allow insmod-sh system_dlkm_file:file { getattr open read };
 allow insmod-sh system_dlkm_file:system module_load;
 allow insmod-sh system_file:system module_load;
-allow insmod-sh vendor_device_prop:file { getattr map open read };
-allow insmod-sh vendor_device_prop:property_service set;
 allow insmod-sh vendor_file:system module_load;
 allow insmod-sh vendor_kernel_modules:system module_load;
-allow insmod-sh vendor_shell_exec:file { execute execute_no_trans getattr ioctl lock map open read watch watch_reads };
+allow insmod-sh vendor_shell_exec:file rx_file_perms;
 allow insmod-sh vendor_toolbox_exec:file execute_no_trans;
-dontaudit insmod-sh proc_cmdline:file { getattr ioctl lock map open read watch watch_reads };
+dontaudit insmod-sh proc_cmdline:file r_file_perms;

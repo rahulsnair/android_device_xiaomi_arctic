@@ -6,9 +6,10 @@
 type wcn_chr, domain, mlstrustedsubject;
 type wcn_chr_exec, exec_type, file_type, vendor_file_type;
 
+init_daemon_domain(wcn_chr)
+
 allow wcn_chr proc:file { open read write };
 allow wcn_chr proc_minidump_gesture:file { open read write };
 allow wcn_chr slog_device:chr_file { open read };
 allow wcn_chr slogmodem_vendor_data:dir { add_name create getattr open read remove_name search setattr write };
 allow wcn_chr slogmodem_vendor_data:file { append create getattr map open read setattr unlink write };
-allow wcn_chr wcn_chr_exec:file { entrypoint execute getattr map open read };

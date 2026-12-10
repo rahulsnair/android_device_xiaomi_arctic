@@ -3,9 +3,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(untrusted_app_29, vendor_arm_prop)
+get_prop(untrusted_app_29, vendor_gpu_prop)
+get_prop(untrusted_app_29, vendor_hwui_prop)
+
 allow untrusted_app_29 security_service:service_manager find;
 allow untrusted_app_29 smartlink_service:service_manager find;
 allow untrusted_app_29 unisoc_ai_service:service_manager find;
-allow untrusted_app_29 vendor_arm_prop:file { getattr map open read };
-allow untrusted_app_29 vendor_gpu_prop:file { getattr map open read };
-allow untrusted_app_29 vendor_hwui_prop:file { getattr map open read };

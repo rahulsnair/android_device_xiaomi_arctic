@@ -3,39 +3,34 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+binder_call(dumpstate, hal_ai_engine_default)
+binder_call(dumpstate, hal_cplog_svcaidl_default)
+binder_call(dumpstate, hal_enhanceaidl_default)
+binder_call(dumpstate, hal_networkaidl_default)
+binder_call(dumpstate, hal_trustyclientaidl_default)
+binder_call(dumpstate, rild)
+
 allow dumpstate app_zygote:process signal;
 allow dumpstate coredump_file:dir { add_name getattr open read remove_name search write };
 allow dumpstate coredump_file:file { create getattr open read setattr unlink write };
 allow dumpstate debugfs_binder:file { open read };
 allow dumpstate debugfs_mmc:dir search;
 allow dumpstate debugfs_sprd_debug:dir { getattr open read search };
-allow dumpstate debugfs_sprd_debug:file { append getattr ioctl lock map open read watch watch_reads write };
-allow dumpstate hal_ai_engine_default:binder { call transfer };
-allow dumpstate hal_ai_engine_default:fd use;
-allow dumpstate hal_cplog_svcaidl_default:binder { call transfer };
-allow dumpstate hal_cplog_svcaidl_default:fd use;
-allow dumpstate hal_enhanceaidl_default:binder { call transfer };
-allow dumpstate hal_enhanceaidl_default:fd use;
+allow dumpstate debugfs_sprd_debug:file rw_file_perms;
 allow dumpstate hal_light_default:binder call;
-allow dumpstate hal_networkaidl_default:binder { call transfer };
-allow dumpstate hal_networkaidl_default:fd use;
 allow dumpstate hal_nfc_default:binder call;
 allow dumpstate hal_power_default:binder call;
 allow dumpstate hal_toolaidl_default:binder call;
-allow dumpstate hal_trustyclientaidl_default:binder { call transfer };
-allow dumpstate hal_trustyclientaidl_default:fd use;
 allow dumpstate mnt_expand_file:dir search;
 allow dumpstate mnt_media_rw_file:dir getattr;
-allow dumpstate procfs_memory:dir { getattr ioctl lock open read search watch watch_reads };
-allow dumpstate procfs_memory:file { getattr ioctl lock map open read watch watch_reads };
+allow dumpstate procfs_memory:dir r_dir_perms;
+allow dumpstate procfs_memory:file r_file_perms;
 allow dumpstate prod_file:dir { getattr search };
-allow dumpstate rild:binder { call transfer };
-allow dumpstate rild:fd use;
 allow dumpstate sysfs_block:file { getattr open read };
-allow dumpstate sysfs_memory:dir { getattr ioctl lock open read search watch watch_reads };
-allow dumpstate sysfs_memory:file { getattr ioctl lock map open read watch watch_reads };
+allow dumpstate sysfs_memory:dir r_dir_perms;
+allow dumpstate sysfs_memory:file r_file_perms;
 allow dumpstate unionpnp_service:binder call;
-allow dumpstate vendor_proc_mimdlog:file { getattr ioctl lock map open read watch watch_reads };
+allow dumpstate vendor_proc_mimdlog:file r_file_perms;
 allow dumpstate vold:binder call;
 dontaudit dumpstate mnt_vendor_file:dir getattr;
 dontaudit dumpstate sysfs:file read;

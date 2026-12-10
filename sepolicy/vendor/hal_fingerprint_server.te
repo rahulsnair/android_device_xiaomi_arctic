@@ -2,6 +2,3 @@
 # SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
-
-allow hal_fingerprint_server platform_app:binder { call transfer };
-allow hal_fingerprint_server platform_app:fd use;

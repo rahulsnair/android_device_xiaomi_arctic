@@ -3,8 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(hal_trusted_se, vendor_trusted_se_prop)
+
 allow hal_trusted_se vendor_data_file:dir { add_name read remove_name search write };
 allow hal_trusted_se vendor_data_file:file { append create getattr open read unlink write };
-allow hal_trusted_se vendor_trusted_se_prop:file { getattr map open read };
 allow hal_trusted_se vendor_userdir_file:dir { read search };
 allow hal_trusted_se vendor_userdir_file:file { append getattr read write };

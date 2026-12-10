@@ -3,6 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_mrm_client hal_mrm_server:binder { call transfer };
-allow hal_mrm_client hal_mrm_server:fd use;
+binder_call(hal_mrm_client, hal_mrm_server)
+
 allow hal_mrm_client hal_mrm_service:service_manager find;

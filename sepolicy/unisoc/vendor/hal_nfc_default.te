@@ -3,27 +3,24 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+add_hwservice(hal_nfc_default, hal_nfc_hwservice)
+set_prop(hal_nfc_default, vendor_nfc_prop)
+
 allow hal_nfc_default ctl_stop_prop:property_service set;
 allow hal_nfc_default dumpstate:fd use;
 allow hal_nfc_default hal_nfc_default:binder { call transfer };
 allow hal_nfc_default hal_nfc_default:process sigchld;
-allow hal_nfc_default hal_nfc_hwservice:hwservice_manager { add find };
 allow hal_nfc_default hal_secure_element_default:binder call;
-allow hal_nfc_default hidl_base_hwservice:hwservice_manager add;
-allow hal_nfc_default init:unix_stream_socket connectto;
 allow hal_nfc_default nfc_data_file:file getattr;
 allow hal_nfc_default nfc_device:chr_file { read write };
-allow hal_nfc_default nfc_vendor_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow hal_nfc_default nfc_vendor_data_file:file { append create getattr ioctl lock map open read setattr unlink watch watch_reads write };
-allow hal_nfc_default nfc_vendor_debug_data_file:dir { add_name getattr ioctl lock open read remove_name search watch watch_reads write };
-allow hal_nfc_default nfc_vendor_debug_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow hal_nfc_default nfc_vendor_data_file:dir create_dir_perms;
+allow hal_nfc_default nfc_vendor_data_file:file { rw_file_perms create setattr unlink };
+allow hal_nfc_default nfc_vendor_debug_data_file:dir rw_dir_perms;
+allow hal_nfc_default nfc_vendor_debug_data_file:file create_file_perms;
 allow hal_nfc_default nxpnfc_hwservice:hwservice_manager { add find };
-allow hal_nfc_default property_socket:sock_file write;
 allow hal_nfc_default secure_element_vendor_data_file:dir search;
 allow hal_nfc_default secure_element_vendor_data_file:file { create getattr open read setattr unlink write };
 allow hal_nfc_default self:process { fork signal };
 allow hal_nfc_default sysfs_chip_name:file { getattr open read };
 allow hal_nfc_default vendor_hal_nxpnfc_service:service_manager { add find };
-allow hal_nfc_default vendor_nfc_prop:file { getattr map open read };
-allow hal_nfc_default vendor_nfc_prop:property_service set;
 allow hal_nfc_default vendor_tms_nfc_prop:property_service set;

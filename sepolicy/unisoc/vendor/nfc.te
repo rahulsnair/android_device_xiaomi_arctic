@@ -4,11 +4,11 @@
 #
 
 allow nfc hal_nfc_hwservice:hwservice_manager find;
-allow nfc nfc_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow nfc nfc_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow nfc nfc_data_file:dir create_dir_perms;
+allow nfc nfc_data_file:file create_file_perms;
 allow nfc nfc_device:chr_file { getattr ioctl open read write };
-allow nfc nfc_vendor_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow nfc nfc_vendor_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow nfc nfc_vendor_data_file:dir create_dir_perms;
+allow nfc nfc_vendor_data_file:file create_file_perms;
 allow nfc nxpnfc_hwservice:hwservice_manager find;
 allow nfc sysfs_chip_name:file { getattr open read };
 allow nfc system_app_data_file:dir getattr;

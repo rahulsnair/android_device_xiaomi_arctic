@@ -6,9 +6,11 @@
 type charged, domain;
 type charged_exec, exec_type, file_type, vendor_file_type;
 
+get_prop(charged, vendor_hwrotation_prop)
+init_daemon_domain(charged)
+
 allow charged block_device:dir search;
 allow charged charge:capability { sys_admin sys_boot sys_tty_config };
-allow charged charged_exec:file { entrypoint execute getattr map open read };
 allow charged device:chr_file { create unlink };
 allow charged device:dir { open read write };
 allow charged kmsg_device:chr_file { open write };
@@ -28,5 +30,4 @@ allow charged sysfs_rtc:dir { open read search };
 allow charged sysfs_rtc:file { open read write };
 allow charged tty_device:chr_file { ioctl open read write };
 allow charged ufs_device:blk_file { getattr open read write };
-allow charged vendor_hwrotation_prop:file { getattr map open read };
 allow charged vendor_shell_exec:file { execute execute_no_trans open read };

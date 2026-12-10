@@ -3,11 +3,12 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(mediaextractor, media_prop)
+get_prop(mediaextractor, vendor_audio_prop)
+
 allow mediaextractor bootanim:fd use;
 allow mediaextractor debugfs_binder:file { open read };
 allow mediaextractor exfat:file { getattr open read };
 allow mediaextractor fuse:file { getattr open read };
-allow mediaextractor media_prop:file { getattr map open read };
 allow mediaextractor security_service:service_manager find;
-allow mediaextractor vendor_audio_prop:file { getattr map open read };
 allow mediaextractor vfat:file { getattr read };

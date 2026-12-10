@@ -5,11 +5,8 @@
 
 type vendor_charge_log_file, data_file_type, file_type;
 type charge_log_file, data_file_type, file_type;
-type fpc_data_file, data_file_type, file_type;
-type sysfs_fpc_dev, fs_type, sysfs_type;
 type sysfs_fpc_clk, fs_type, sysfs_type;
 type vendor_fingerprint_data_file, data_file_type, file_type;
-type vendor_fingerprint_data_file_fpdump, data_file_type, file_type;
 type sys_thermal_market_download_limit, fs_type, sysfs_type;
 type sysfs_thermal_boost, fs_type, sysfs_type;
 type proc_touchpad, fs_type, proc_type;

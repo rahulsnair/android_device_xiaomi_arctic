@@ -3,9 +3,15 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type wcnd, domain, mlstrustedsubject, netdomain;
+type wcnd, domain, mlstrustedsubject;
 type wcnd_exec, exec_type, file_type, vendor_file_type;
 
+get_prop(wcnd, vendor_radio_prop)
+get_prop(wcnd, vendor_sys_prop)
+init_daemon_domain(wcnd)
+net_domain(wcnd)
+
+allowxperm wcnd wcnd:udp_socket ioctl 0x8914;
 allow wcnd init:unix_stream_socket connectto;
 allow wcnd mnt_vendor_file:dir { add_name search write };
 allow wcnd mnt_vendor_file:file { create getattr open read write };
@@ -21,13 +27,9 @@ allow wcnd vendor_data_file:dir { add_name create write };
 allow wcnd vendor_data_file:file { create open read write };
 allow wcnd vendor_file:file execute_no_trans;
 allow wcnd vendor_file:system module_load;
-allow wcnd vendor_radio_prop:file { getattr map open read };
 allow wcnd vendor_shell_exec:file execute_no_trans;
-allow wcnd vendor_sys_prop:file { getattr map open read };
 allow wcnd vendor_toolbox_exec:file execute_no_trans;
 allow wcnd vendor_userdir_file:dir create;
 allow wcnd vendor_userdir_file:file { read write };
 allow wcnd wcnd:capability { net_admin sys_admin sys_module };
 allow wcnd wcnd:netlink_generic_socket { bind create getattr read setopt write };
-allow wcnd wcnd_exec:file { entrypoint execute getattr map open read };
-allowxperm wcnd wcnd:udp_socket ioctl 0x8914;

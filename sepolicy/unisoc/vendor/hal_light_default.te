@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_light_default init:unix_stream_socket connectto;
-allow hal_light_default property_socket:sock_file write;
+set_prop(hal_light_default, vendor_display_prop)
+
 allow hal_light_default sysfs:file { open read write };
 allow hal_light_default sysfs_ddr_dfs:dir { getattr open read search };
 allow hal_light_default sysfs_ddr_dfs:file { getattr open read write };
@@ -12,8 +12,6 @@ allow hal_light_default sysfs_power:dir { getattr open read search };
 allow hal_light_default sysfs_power:file { getattr open read write };
 allow hal_light_default sysfs_therm:dir search;
 allow hal_light_default sysfs_therm:file { open write };
-allow hal_light_default vendor_display_prop:file { getattr map open read };
-allow hal_light_default vendor_display_prop:property_service set;
 
 # A16 (not granted by stock):
 # RGB indicator LEDs, now labelled sysfs_leds (genfs_contexts).

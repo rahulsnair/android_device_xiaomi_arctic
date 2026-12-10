@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_mimd_server hal_mimd_client:binder { call transfer };
+add_hwservice(hal_mimd_server, hal_mimd_hwservice)
+
+allow hal_mimd_server hal_mimd_client:binder call;
 allow hal_mimd_server hal_mimd_client:fd use;
-allow hal_mimd_server hal_mimd_hwservice:hwservice_manager { add find };
-allow hal_mimd_server hidl_base_hwservice:hwservice_manager add;

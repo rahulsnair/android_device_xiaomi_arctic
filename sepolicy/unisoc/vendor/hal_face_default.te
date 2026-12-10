@@ -3,10 +3,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-typeattribute hal_face_default hal_graphics_allocator_client;
-typeattribute hal_face_default halclientdomain;
+binder_call(hal_face_default, hal_graphics_allocator_default)
+hal_client_domain(hal_face_default, hal_graphics_allocator)
 
-allow hal_face_default camera_service_server:binder { call transfer };
+allow hal_face_default camera_service_server:binder call;
 allow hal_face_default camera_service_server:fd use;
 allow hal_face_default cameraserver:binder { call transfer };
 allow hal_face_default dev_vdsp:chr_file { ioctl map open read write };
@@ -14,8 +14,6 @@ allow hal_face_default exported_camera_prop:file { getattr map open };
 allow hal_face_default fwk_camera_hwservice:hwservice_manager find;
 allow hal_face_default fwk_sensor_hwservice:hwservice_manager find;
 allow hal_face_default gpu_device:chr_file { ioctl map open read write };
-allow hal_face_default hal_graphics_allocator_default:binder { call transfer };
-allow hal_face_default hal_graphics_allocator_default:fd use;
 allow hal_face_default hal_graphics_allocator_hwservice:hwservice_manager find;
 allow hal_face_default hal_graphics_mapper_hwservice:hwservice_manager find;
 allow hal_face_default hidl_token_hwservice:hwservice_manager find;

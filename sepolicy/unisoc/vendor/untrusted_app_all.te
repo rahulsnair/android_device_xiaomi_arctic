@@ -3,8 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(untrusted_app_all, vendor_promotion_prop)
+
 allow untrusted_app_all smartlink_service:service_manager find;
-allow untrusted_app_all vendor_promotion_prop:file { getattr map open read };
 
 # A16 (not granted by stock):
 # The camera stack inside app processes (CXCP threads in the camera app) reads the camera props.

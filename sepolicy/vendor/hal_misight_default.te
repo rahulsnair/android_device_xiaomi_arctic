@@ -3,16 +3,18 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type hal_misight_default, domain, hal_misight, hal_misight_server, halserverdomain, mlstrustedsubject;
+type hal_misight_default, domain, mlstrustedsubject;
 type hal_misight_default_exec, exec_type, file_type, vendor_file_type;
 
-allow hal_misight_default abreuse_prop:file { getattr map open read };
+binder_use(hal_misight_default)
+get_prop(hal_misight_default, abreuse_prop)
+hal_server_domain(hal_misight_default, hal_misight)
+init_daemon_domain(hal_misight_default)
+
 allow hal_misight_default hal_misight_default:capability2 block_suspend;
-allow hal_misight_default hal_misight_default_exec:file { entrypoint execute getattr map open read };
-allow hal_misight_default servicemanager:binder { call transfer };
-allow hal_misight_default vendor_bsp_data_log_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow hal_misight_default vendor_bsp_data_log_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
-allow hal_misight_default vendor_ramdump_vendor_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow hal_misight_default vendor_ramdump_vendor_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
-allow hal_misight_default vfat:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow hal_misight_default vfat:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow hal_misight_default vendor_bsp_data_log_file:dir create_dir_perms;
+allow hal_misight_default vendor_bsp_data_log_file:file create_file_perms;
+allow hal_misight_default vendor_ramdump_vendor_data_file:dir create_dir_perms;
+allow hal_misight_default vendor_ramdump_vendor_data_file:file create_file_perms;
+allow hal_misight_default vfat:dir create_dir_perms;
+allow hal_misight_default vfat:file create_file_perms;

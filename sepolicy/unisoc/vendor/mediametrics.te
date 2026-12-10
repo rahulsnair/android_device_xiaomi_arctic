@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow mediametrics media_prop:file { getattr map open read };
+get_prop(mediametrics, media_prop)
+
 allow mediametrics security_service:service_manager find;
 allow mediametrics vendor_audio_prop:file read;

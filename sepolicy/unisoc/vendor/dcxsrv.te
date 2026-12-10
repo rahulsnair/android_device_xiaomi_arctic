@@ -6,9 +6,10 @@
 type dcxsrv, domain;
 type dcxsrv_exec, exec_type, file_type, vendor_file_type;
 
-allow dcxsrv dcxsrv_exec:file { entrypoint execute getattr map open read };
+init_daemon_domain(dcxsrv)
+
 allow dcxsrv mnt_vendor_file:dir { add_name open read remove_name search write };
-allow dcxsrv mnt_vendor_file:file { append create getattr ioctl lock map open read setattr unlink watch watch_reads write };
+allow dcxsrv mnt_vendor_file:file { rw_file_perms create setattr unlink };
 allow dcxsrv prod_file:dir { add_name open read remove_name search write };
-allow dcxsrv prod_file:file { append create getattr ioctl lock map open read setattr unlink watch watch_reads write };
+allow dcxsrv prod_file:file { rw_file_perms create setattr unlink };
 allow dcxsrv sysfs:file { ioctl open read write };

@@ -3,5 +3,5 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_wired_se_server hal_wired_se_client:binder { call transfer };
+allow hal_wired_se_server hal_wired_se_client:binder call;
 allow hal_wired_se_server hal_wired_se_client:fd use;

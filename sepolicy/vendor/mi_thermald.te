@@ -6,45 +6,38 @@
 type mi_thermald, domain, mlstrustedsubject;
 type mi_thermald_exec, exec_type, file_type, vendor_file_type;
 
+get_prop(mi_thermald, vendor_thermal_normal_prop)
+get_prop(mi_thermald, vendor_thermald_prop)
+init_daemon_domain(mi_thermald)
+r_dir_file(mi_thermald, sysfs)
+r_dir_file(mi_thermald, sysfs_batteryinfo)
+r_dir_file(mi_thermald, sysfs_leds)
+r_dir_file(mi_thermald, sysfs_thermal)
+set_prop(mi_thermald, vendor_sys_prop)
+
 allow mi_thermald default_prop:file { getattr map };
-allow mi_thermald init:unix_stream_socket connectto;
 allow mi_thermald mi_thermald:capability { chown fowner };
 allow mi_thermald mi_thermald:capability2 { block_suspend wake_alarm };
-allow mi_thermald mi_thermald_exec:file { entrypoint execute getattr map open read };
-allow mi_thermald property_socket:sock_file write;
 allow mi_thermald self:capability { fsetid sys_boot };
-allow mi_thermald sys_thermal_market_download_limit:file { append getattr ioctl lock map open read watch watch_reads write };
-allow mi_thermald sys_thermal_wifi_limit:file { append getattr ioctl lock map open read watch watch_reads write };
-allow mi_thermald sysfs:dir { getattr ioctl lock open read search watch watch_reads };
-allow mi_thermald sysfs:file { append getattr ioctl lock map open read watch watch_reads write };
-allow mi_thermald sysfs:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow mi_thermald sys_thermal_market_download_limit:file rw_file_perms;
+allow mi_thermald sys_thermal_wifi_limit:file rw_file_perms;
+allow mi_thermald sysfs:file { append write };
 allow mi_thermald sysfs_battery_supply:dir { open read search };
 allow mi_thermald sysfs_battery_supply:file { getattr open read write };
-allow mi_thermald sysfs_batteryinfo:dir { getattr ioctl lock open read search watch watch_reads };
-allow mi_thermald sysfs_batteryinfo:file { append getattr ioctl lock map open read watch watch_reads write };
-allow mi_thermald sysfs_batteryinfo:lnk_file { getattr ioctl lock map open read watch watch_reads };
-allow mi_thermald sysfs_devices_system_cpu:file { append getattr ioctl lock map open read watch watch_reads write };
-allow mi_thermald sysfs_leds:dir { getattr ioctl lock open read search watch watch_reads };
-allow mi_thermald sysfs_leds:file { getattr ioctl lock map open read watch watch_reads };
-allow mi_thermald sysfs_leds:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow mi_thermald sysfs_batteryinfo:file { append write };
+allow mi_thermald sysfs_devices_system_cpu:file rw_file_perms;
 allow mi_thermald sysfs_power:dir search;
 allow mi_thermald sysfs_power:file { getattr open read write };
 allow mi_thermald sysfs_poweraware:dir { getattr open read search };
 allow mi_thermald sysfs_poweraware:file { getattr open read write };
 allow mi_thermald sysfs_therm:dir { getattr open read search };
 allow mi_thermald sysfs_therm:file { getattr open read watch write };
-allow mi_thermald sysfs_thermal:dir { getattr ioctl lock open read search watch watch_reads };
-allow mi_thermald sysfs_thermal:file { append getattr ioctl lock map open read watch watch_reads write };
-allow mi_thermald sysfs_thermal:lnk_file { getattr ioctl lock map open read watch watch_reads };
+allow mi_thermald sysfs_thermal:file { append write };
 allow mi_thermald thermal_core_data_file:dir { add_name open read remove_name search watch write };
 allow mi_thermald thermal_core_data_file:file { create getattr open read rename setattr unlink write };
 allow mi_thermald thermal_data_file:dir { add_name open read remove_name search watch write };
 allow mi_thermald thermal_data_file:file { create getattr open read rename setattr unlink write };
-allow mi_thermald vendor_sys_prop:file { getattr map open read };
-allow mi_thermald vendor_sys_prop:property_service set;
-allow mi_thermald vendor_thermal_normal_prop:file { getattr map open read };
 allow mi_thermald vendor_thermal_normal_prop:property_service set;
-allow mi_thermald vendor_thermald_prop:file { getattr map open read };
 
 # A16 (not granted by stock):
 # mi_thermald reads the display feature sysfs (brightness_clone).

@@ -6,12 +6,13 @@
 type lightsensor, domain;
 type lightsensor_exec, exec_type, file_type, vendor_file_type;
 
+get_prop(lightsensor, hwservicemanager_prop)
+hwbinder_use(lightsensor)
+init_daemon_domain(lightsensor)
+
 allow lightsensor fwk_sensor_hwservice:hwservice_manager find;
 allow lightsensor hal_enhanceaidl_default:binder call;
 allow lightsensor hal_enhanceaidl_service:service_manager find;
-allow lightsensor hwservicemanager:binder { call transfer };
-allow lightsensor hwservicemanager_prop:file { getattr map open read };
-allow lightsensor lightsensor_exec:file { entrypoint execute getattr map open read };
 allow lightsensor servicemanager:binder call;
 allow lightsensor sysfs:file { open read };
 allow lightsensor system_server:binder { call transfer };

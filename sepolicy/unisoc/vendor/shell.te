@@ -3,10 +3,21 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(shell, vendor_btmac_prop)
+get_prop(shell, vendor_display_prop)
+get_prop(shell, vendor_faceid_prop)
+get_prop(shell, vendor_factoryid_prop)
+get_prop(shell, vendor_initprop_prop)
+get_prop(shell, vendor_lmk_prop)
+get_prop(shell, vendor_payment_security_prop)
+get_prop(shell, vendor_soc_prop)
+get_prop(shell, vendor_wallpaper_prop)
+get_prop(shell, vendor_wifimac_prop)
+
 allow shell coredump_file:dir { getattr open read search };
 allow shell coredump_file:file { getattr open read };
 allow shell ddr_loading_exec:dir getattr;
-allow shell ddr_loading_exec:file { execute execute_no_trans getattr map open read };
+allow shell ddr_loading_exec:file { x_file_perms open read };
 allow shell hal_cplog_svcaidl_default:binder { call transfer };
 allow shell hal_cplog_svcaidl_service:service_manager find;
 allow shell log_reboot_file:dir { getattr open read remove_name rmdir search write };
@@ -16,7 +27,7 @@ allow shell proc_sprd_dmc:dir { getattr open read search };
 allow shell proc_sprd_dmc:file { getattr open read write };
 allow shell proc_trace_bd_r:file { getattr open read };
 allow shell proc_trace_bd_rw:file { getattr open read setattr write };
-allow shell serial_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow shell serial_device:chr_file rw_file_perms;
 allow shell shell:netlink_generic_socket { bind create getattr read setopt write };
 allow shell slogmodem_config_file:dir search;
 allow shell slogmodem_vendor_data:dir { getattr open read remove_name rmdir search write };
@@ -29,19 +40,9 @@ allow shell sysfs_wake_lock:file read;
 allow shell tombstone_data_file:dir getattr;
 allow shell uniview_file:dir { getattr open read remove_name rmdir search write };
 allow shell uniview_file:file { getattr open read unlink write };
-allow shell vendor_btmac_prop:file { getattr map open read };
-allow shell vendor_display_prop:file { getattr map open read };
-allow shell vendor_faceid_prop:file { getattr map open read };
-allow shell vendor_factoryid_prop:file { getattr map open read };
-allow shell vendor_file:file { execute execute_no_trans getattr map open read };
-allow shell vendor_initprop_prop:file { getattr map open read };
-allow shell vendor_lmk_prop:file { getattr map open read };
-allow shell vendor_payment_security_prop:file { getattr map open read };
-allow shell vendor_soc_prop:file { getattr map open read };
-allow shell vendor_wallpaper_prop:file { getattr map open read };
-allow shell vendor_wifimac_prop:file { getattr map open read };
+allow shell vendor_file:file { x_file_perms open read };
 allow shell ylog_file:dir { getattr open read remove_name rmdir search write };
 allow shell ylog_file:fifo_file { append create getattr open read rename setattr unlink write };
 allow shell ylog_file:file { getattr open read unlink write };
-allow shell ylog_lite_cli_exec:file { execute execute_no_trans getattr map open read };
+allow shell ylog_lite_cli_exec:file { x_file_perms open read };
 allow shell ylog_prop:file { getattr open read };

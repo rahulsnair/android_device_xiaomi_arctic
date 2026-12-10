@@ -3,10 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+unix_socket_connect(logpersist, logdr, logd)
+
 allow logpersist device:dir { open read };
 allow logpersist kmsg_device:chr_file { append getattr ioctl open };
-allow logpersist logcat_exec:file { entrypoint execute getattr map open read };
-allow logpersist logd:unix_stream_socket connectto;
-allow logpersist logdr_socket:sock_file write;
 allow logpersist qemu_cmdline:file { getattr map open read };
 allow logpersist serial_device:chr_file { open write };

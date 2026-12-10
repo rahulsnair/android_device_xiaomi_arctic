@@ -3,5 +3,4 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow traced_probes init:unix_stream_socket connectto;
-allow traced_probes property_socket:sock_file write;
+unix_socket_connect(traced_probes, property, init)

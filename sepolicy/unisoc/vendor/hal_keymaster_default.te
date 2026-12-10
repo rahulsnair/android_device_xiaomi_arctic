@@ -3,13 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-typeattribute hal_keymaster_default hal_secure_element_client;
-typeattribute hal_keymaster_default halclientdomain;
+hal_client_domain(hal_keymaster_default, hal_secure_element)
+set_prop(hal_keymaster_default, vendor_strongbox_prop)
 
 allow hal_keymaster_default hal_secure_element_default:binder call;
-allow hal_keymaster_default init:unix_stream_socket connectto;
-allow hal_keymaster_default property_socket:sock_file write;
 allow hal_keymaster_default self:capability2 wake_alarm;
 allow hal_keymaster_default teetz_device:chr_file { ioctl open read write };
-allow hal_keymaster_default vendor_strongbox_prop:file { getattr map open read };
-allow hal_keymaster_default vendor_strongbox_prop:property_service set;

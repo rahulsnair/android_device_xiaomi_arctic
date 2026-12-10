@@ -2,5 +2,3 @@
 # SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
-
-allow system_suspend_server charge_logger:binder transfer;

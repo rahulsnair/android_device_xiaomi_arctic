@@ -3,6 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_miface_client hal_miface_server:binder { call transfer };
-allow hal_miface_client hal_miface_server:fd use;
+binder_call(hal_miface_client, hal_miface_server)
+
 allow hal_miface_client hal_miface_service:service_manager find;

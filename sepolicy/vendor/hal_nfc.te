@@ -3,5 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow hal_nfc vendor_nfc_mi_prop:file { getattr map open read };
+get_prop(hal_nfc, vendor_nfc_mi_prop)
+
 allow hal_nfc vendor_nfc_mi_prop:property_service set;

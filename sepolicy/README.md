@@ -22,6 +22,11 @@ shared Unisoc repo later (like `device/mediatek/sepolicy_vndr`) by moving the di
 
 ## Origin
 Converted from the stock OS3.0.5.0.WBVINXM vendor/odm policy (compiled CIL, translated through the
-33.0 compat mapping). The domains that have no process on this build (their binaries or apps are
-not shipped) were removed in A5 batch 1 (2026-12-10). Many rules are still raw `allow` lines in the
-stock form; they are being rewritten with the platform macros domain by domain.
+33.0 compat mapping), in A5 (2026-12-10):
+- domains with no process on this build (binaries or apps not shipped) removed, with their types,
+  rules and contexts;
+- the stock rules rewritten with the platform macros (init_daemon_domain, hal_server_domain,
+  binder_call, get_prop, ...; permission sets as r_file_perms etc.) where a macro expands to
+  exactly rules stock had; what is left is stock rules no macro covers;
+- unused types (no rule, or only labelling files of removed daemons) removed.
+Each step was checked against the compiled policy (no permission added or lost except where stated).

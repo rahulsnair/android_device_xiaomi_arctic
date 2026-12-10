@@ -3,9 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-typeattribute hal_fingerprint_default hal_power_client;
-typeattribute hal_fingerprint_default halclientdomain;
-
 allow hal_fingerprint_default android_fp_hwservice:hwservice_manager { add find };
 allow hal_fingerprint_default hal_power_default:binder call;
 allow hal_fingerprint_default hal_power_service:service_manager find;

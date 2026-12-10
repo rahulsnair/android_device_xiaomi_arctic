@@ -3,6 +3,16 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+binder_call(system_app, vendor_displayfeature)
+get_prop(system_app, vendor_displayfeature_prop)
+get_prop(system_app, vendor_fp_prop)
+get_prop(system_app, vendor_fpsensor_prop)
+get_prop(system_app, vendor_mi_ic_prop)
+get_prop(system_app, vendor_mi_ric_prop)
+get_prop(system_app, vendor_nfc_mi_prop)
+get_prop(system_app, vendor_systemdebuggerd_prop)
+get_prop(system_app, vendor_thermal_normal_prop)
+
 allow system_app charge_log_file:dir search;
 allow system_app charge_log_file:file { getattr open read write };
 allow system_app hal_fingerprint_default:binder { call transfer };
@@ -12,30 +22,20 @@ allow system_app hal_mimd_default:binder { call transfer };
 allow system_app hal_mimd_hwservice:hwservice_manager find;
 allow system_app hal_misys_default:binder { call transfer };
 allow system_app hal_misys_hwservice:hwservice_manager find;
-allow system_app hal_miweaver_default:binder { call transfer };
+allow system_app hal_miweaver_default:binder call;
 allow system_app hal_miweaver_default:fd use;
-allow system_app mi_ic_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow system_app mi_ic_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
-allow system_app proc_touchpad:file { append getattr ioctl lock map open read watch watch_reads write };
+allow system_app mi_ic_data_file:dir create_dir_perms;
+allow system_app mi_ic_data_file:file create_file_perms;
+allow system_app proc_touchpad:file rw_file_perms;
 allow system_app sys_thermal_flash_state:file { getattr open read watch watch_reads };
-allow system_app sysfs_mimdtrigger:file { append getattr ioctl lock map open read watch watch_reads write };
-allow system_app thermal_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow system_app thermal_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
+allow system_app sysfs_mimdtrigger:file rw_file_perms;
+allow system_app thermal_data_file:dir create_dir_perms;
+allow system_app thermal_data_file:file create_file_perms;
 allow system_app vendor_charge_log_file:dir search;
 allow system_app vendor_charge_log_file:file { getattr open read };
-allow system_app vendor_data_touchpad:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow system_app vendor_data_touchpad:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
-allow system_app vendor_displayfeature:binder { call transfer };
-allow system_app vendor_displayfeature:fd use;
-allow system_app vendor_displayfeature_prop:file { getattr map open read };
-allow system_app vendor_fp_prop:file { getattr map open read };
-allow system_app vendor_fpsensor_prop:file { getattr map open read };
+allow system_app vendor_data_touchpad:dir create_dir_perms;
+allow system_app vendor_data_touchpad:file create_file_perms;
 allow system_app vendor_hal_citsensorservice_xiaomi_default:binder call;
 allow system_app vendor_hal_citsensorservice_xiaomi_service:service_manager find;
-allow system_app vendor_mi_ic_prop:file { getattr map open read };
-allow system_app vendor_mi_ric_prop:file { getattr map open read };
-allow system_app vendor_nfc_mi_prop:file { getattr map open read };
 allow system_app vendor_sysfs_displayfeature:dir search;
 allow system_app vendor_sysfs_displayfeature:file { getattr open read };
-allow system_app vendor_systemdebuggerd_prop:file { getattr map open read };
-allow system_app vendor_thermal_normal_prop:file { getattr map open read };

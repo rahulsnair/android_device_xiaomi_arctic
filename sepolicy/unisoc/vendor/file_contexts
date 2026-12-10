@@ -62,12 +62,10 @@
 /cache/mqsas(/.*)? u:object_r:mqsas_data_file:s0
 /data/.battery_nv u:object_r:self_system_data_file:s0
 /data/cg(/.*)? u:object_r:cg_file:s0
-/data/local/factorytest_log(/.*)? u:object_r:mmitest_file:s0
 /data/local/maintenance_mode(/.*)? u:object_r:auto_test_file:s0
 /data/local/slogmodem(/.*)? u:object_r:slogmodem_config_file:s0
 /data/log(/.*)? u:object_r:log_reboot_file:s0
 /data/misc/cameraserver(/.*)? u:object_r:camera_data_file:s0
-/data/misc/dhcp6c(/.*)? u:object_r:dhcp6c_data_file:s0
 /data/oppo(/.*)? u:object_r:log_reboot_file:s0
 /data/userinfo(/.*)? u:object_r:userinfo_file:s0
 /data/vendor/audio(/.*)? u:object_r:vendor_audio_data_file:s0

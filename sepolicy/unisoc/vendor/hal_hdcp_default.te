@@ -6,12 +6,12 @@
 type hal_hdcp_default, domain;
 type hal_hdcp_default_exec, exec_type, file_type, vendor_file_type;
 
-allow hal_hdcp_default hal_default_hdcp_hwservice:hwservice_manager { add find };
-allow hal_hdcp_default hal_hdcp_default_exec:file { entrypoint execute getattr map open read };
+add_hwservice(hal_hdcp_default, hal_default_hdcp_hwservice)
+get_prop(hal_hdcp_default, hwservicemanager_prop)
+init_daemon_domain(hal_hdcp_default)
+
 allow hal_hdcp_default hal_hdcp_service:service_manager { add find };
-allow hal_hdcp_default hidl_base_hwservice:hwservice_manager add;
 allow hal_hdcp_default hwservicemanager:binder { call transfer };
-allow hal_hdcp_default hwservicemanager_prop:file { getattr map open read };
 allow hal_hdcp_default mediaserver:binder call;
 allow hal_hdcp_default port:tcp_socket name_connect;
 allow hal_hdcp_default self:tcp_socket { connect create getopt read setopt write };

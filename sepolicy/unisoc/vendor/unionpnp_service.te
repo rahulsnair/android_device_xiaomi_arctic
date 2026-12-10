@@ -6,6 +6,9 @@
 type unionpnp_service, domain, mlstrustedsubject;
 type unionpnp_service_exec, exec_type, file_type, vendor_file_type;
 
+get_prop(unionpnp_service, unipnp_prop)
+init_daemon_domain(unionpnp_service)
+
 allow unionpnp_service cgroup:file { getattr open read write };
 allow unionpnp_service hal_unionpnp_service:service_manager add;
 allow unionpnp_service kernel:process { getsched setsched };
@@ -25,11 +28,9 @@ allow unionpnp_service sysfs_gpu_boost:file { open write };
 allow unionpnp_service sysfs_jit_can_reclaim:file { open write };
 allow unionpnp_service system_app:process setsched;
 allow unionpnp_service unionpnp_service:capability { sys_admin sys_nice };
-allow unionpnp_service unionpnp_service_exec:file { entrypoint execute getattr map open read };
-allow unionpnp_service unipnp_prop:file { getattr map open read };
 allow unionpnp_service untrusted_app_all:process { getsched setsched };
 allow unionpnp_service userlog_device:chr_file { open write };
-allow unionpnp_service vendor_data_file:dir { add_name create getattr ioctl lock open read remove_name rename reparent rmdir search setattr watch watch_reads write };
-allow unionpnp_service vendor_data_file:file { append create getattr ioctl lock map open read rename setattr unlink watch watch_reads write };
-allow unionpnp_service vendor_userdir_file:dir { create getattr ioctl lock open read rename reparent rmdir search setattr watch watch_reads };
+allow unionpnp_service vendor_data_file:dir create_dir_perms;
+allow unionpnp_service vendor_data_file:file create_file_perms;
+allow unionpnp_service vendor_userdir_file:dir { r_dir_perms create rename reparent rmdir setattr };
 allow unionpnp_service vendor_userdir_file:file { append getattr ioctl map read write };

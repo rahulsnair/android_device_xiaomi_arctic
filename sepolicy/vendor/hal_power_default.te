@@ -3,8 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(hal_power_default, vendor_thermald_prop)
+
 allow hal_power_default hal_fingerprint_default:dir { getattr search };
 allow hal_power_default hal_fingerprint_default:file { open read };
 allow hal_power_default sysfs_thermal_boost:file { getattr open write };
-allow hal_power_default vendor_thermald_prop:file { getattr map open read };
 allow hal_power_default vendor_thermald_prop:property_service set;

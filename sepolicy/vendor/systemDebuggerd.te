@@ -6,19 +6,17 @@
 type systemDebuggerd, domain;
 type systemDebuggerd_exec, exec_type, file_type, vendor_file_type;
 
+get_prop(systemDebuggerd, vendor_product_prop)
+get_prop(systemDebuggerd, vendor_systemdebuggerd_prop)
+init_daemon_domain(systemDebuggerd)
+set_prop(systemDebuggerd, vendor_eng_prop)
+
 allow systemDebuggerd block_device:dir search;
-allow systemDebuggerd init:unix_stream_socket connectto;
 allow systemDebuggerd mmcblk_device:blk_file { getattr open read write };
 allow systemDebuggerd proc:file { getattr open read write };
-allow systemDebuggerd property_socket:sock_file write;
 allow systemDebuggerd sysdumpdb_data:dir { add_name create getattr open read remove_name rename rmdir search setattr unlink write };
 allow systemDebuggerd sysdumpdb_data:file { append create getattr open read rename setattr unlink write };
-allow systemDebuggerd systemDebuggerd_exec:file { entrypoint execute getattr map open read };
 allow systemDebuggerd ufs_device:blk_file { append create getattr open read setattr unlink write };
 allow systemDebuggerd userdata_block_device:blk_file { getattr open read write };
-allow systemDebuggerd vendor_eng_prop:file { getattr map open read };
-allow systemDebuggerd vendor_eng_prop:property_service set;
-allow systemDebuggerd vendor_product_prop:file { getattr map open read };
 allow systemDebuggerd vendor_product_prop:property_service set;
-allow systemDebuggerd vendor_systemdebuggerd_prop:file { getattr map open read };
 allow systemDebuggerd vendor_systemdebuggerd_prop:property_service set;

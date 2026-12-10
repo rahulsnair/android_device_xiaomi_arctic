@@ -3,23 +3,25 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-type gpsd_tmpfs, file_type;
 type gpsd, domain;
 type gpsd_exec, exec_type, file_type, vendor_file_type;
 
-allow gpsd dnsproxyd_socket:sock_file write;
+get_prop(gpsd, hwservicemanager_prop)
+get_prop(gpsd, vendor_audio_prop)
+get_prop(gpsd, vendor_media_prop)
+get_prop(gpsd, vendor_radio_prop)
+init_daemon_domain(gpsd)
+unix_socket_connect(gpsd, dnsproxyd, netd)
+unix_socket_connect(gpsd, fwmarkd, wcnd)
+
 allow gpsd fwk_sensor_hwservice:hwservice_manager find;
-allow gpsd fwmarkd_socket:sock_file write;
 allow gpsd gnss_file:dir { add_name create open read remove_name search write };
 allow gpsd gnss_file:file { append create getattr open read setattr unlink write };
 allow gpsd gpsd:netlink_kobject_uevent_socket { bind create getopt read setopt };
-allow gpsd gpsd_exec:file { entrypoint execute getattr map open read };
 allow gpsd hal_gnss_ext_default:unix_dgram_socket sendto;
 allow gpsd hwservicemanager:binder call;
-allow gpsd hwservicemanager_prop:file { getattr map open read };
 allow gpsd mnt_vendor_file:dir { add_name create open remove_name search write };
 allow gpsd mnt_vendor_file:file { append create getattr open read setattr write };
-allow gpsd netd:unix_stream_socket connectto;
 allow gpsd port:tcp_socket name_connect;
 allow gpsd prod_file:dir { add_name create open remove_name search write };
 allow gpsd prod_file:file { append create getattr open read setattr write };
@@ -39,9 +41,5 @@ allow gpsd sysfs_wcn:file { open read };
 allow gpsd system_server:binder { call transfer };
 allow gpsd tmpfs:dir { add_name write };
 allow gpsd tty_device:chr_file { ioctl open read write };
-allow gpsd vendor_audio_prop:file { getattr map open read };
-allow gpsd vendor_media_prop:file { getattr map open read };
-allow gpsd vendor_radio_prop:file { getattr map open read };
 allow gpsd vendor_shell_exec:file execute;
 allow gpsd wcn_device:chr_file { ioctl open read write };
-allow gpsd wcnd:unix_stream_socket connectto;

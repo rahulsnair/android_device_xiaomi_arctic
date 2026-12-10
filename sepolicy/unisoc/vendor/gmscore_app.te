@@ -3,5 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(gmscore_app, vendor_arm_prop)
+
 allow gmscore_app systemheap_device:chr_file { ioctl open read write };
-allow gmscore_app vendor_arm_prop:file { getattr map open read };

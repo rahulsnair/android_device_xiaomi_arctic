@@ -3,13 +3,13 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+unix_socket_connect(adbd, property, init)
+
 allow adbd coredump_file:dir { getattr open read search };
 allow adbd coredump_file:file { getattr open read };
 allow adbd ctl_mdnsd_prop:file { getattr map };
 allow adbd ctl_mdnsd_prop:property_service set;
-allow adbd init:unix_stream_socket connectto;
 allow adbd oemfs:dir search;
-allow adbd property_socket:sock_file write;
 allow adbd slogmodem_vendor_data:file { getattr read };
 allow adbd system_data_file:dir { open read };
 allow adbd system_data_file:file open;

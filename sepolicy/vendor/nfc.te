@@ -3,5 +3,5 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-allow nfc vendor_fp_prop:file { getattr map open read };
-allow nfc vendor_nfc_mi_prop:file { getattr map open read };
+get_prop(nfc, vendor_fp_prop)
+get_prop(nfc, vendor_nfc_mi_prop)

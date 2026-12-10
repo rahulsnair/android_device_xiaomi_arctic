@@ -3,25 +3,32 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(rild, net_eth0_prop)
+get_prop(rild, vendor_bt_prop)
+get_prop(rild, vendor_factoryid_prop)
+get_prop(rild, vendor_initprop_prop)
+get_prop(rild, vendor_product_prop)
+get_prop(rild, vendor_radio_prop)
+get_prop(rild, vendor_sys_prop)
+get_prop(rild, vendor_wifimac_prop)
+set_prop(rild, vendor_btmac_prop)
+unix_socket_connect(rild, rild, hal_networkaidl_default)
+
 typeattribute rild hal_secure_element;
 typeattribute rild hal_secure_element_server;
 typeattribute rild mlstrustedsubject;
-
 allow rild block_device:dir search;
 allow rild ctl_default_prop:property_service set;
 allow rild device:dir remove_name;
 allow rild device:lnk_file unlink;
-allow rild dumpstate:binder transfer;
 allow rild ext_radio_service:service_manager { add find };
 allow rild hal_extRadio_hwservice:hwservice_manager { add find };
 allow rild hal_extthermal_hwservice:hwservice_manager find;
 allow rild hal_networkaidl_default:binder call;
-allow rild hal_networkaidl_default:unix_stream_socket connectto;
 allow rild hal_networkaidl_service:service_manager find;
 allow rild hal_power_default:binder { call transfer };
 allow rild hal_secure_element_hwservice:hwservice_manager add;
 allow rild hal_thermal_ext:binder call;
-allow rild init:unix_stream_socket connectto;
 allow rild kernel:dir search;
 allow rild kernel:file { open read write };
 allow rild mmcblk_device:blk_file { open read write };
@@ -30,14 +37,11 @@ allow rild mnt_vendor_file:file { getattr open read };
 allow rild modem_control:dir search;
 allow rild modem_control:file { open read write };
 allow rild modem_control:unix_stream_socket { connectto read sendto write };
-allow rild net_eth0_prop:file { getattr map open read };
 allow rild platform_app:binder { call transfer };
 allow rild powerctl_prop:file { open read };
 allow rild proc_cmdline:file { open read };
 allow rild prod_file:dir search;
 allow rild prod_file:file { getattr open read };
-allow rild property_socket:sock_file write;
-allow rild rild_socket:sock_file write;
 allow rild sdcardd:dir search;
 allow rild sdcardd:file { open read write };
 allow rild self:netlink_xfrm_socket { bind create getattr nlmsg_read nlmsg_write read setopt write };
@@ -56,22 +60,13 @@ allow rild untrusted_app:dir search;
 allow rild untrusted_app:file { open read write };
 allow rild untrusted_app_32:dir search;
 allow rild untrusted_app_32:file { open read write };
-allow rild vendor_bt_prop:file { getattr map open read };
-allow rild vendor_btmac_prop:file { getattr map open read };
-allow rild vendor_btmac_prop:property_service set;
-allow rild vendor_factoryid_prop:file { getattr map open read };
 allow rild vendor_factoryid_prop:property_service set;
-allow rild vendor_initprop_prop:file { getattr map open read };
 allow rild vendor_initprop_prop:property_service set;
-allow rild vendor_product_prop:file { getattr map open read };
 allow rild vendor_product_prop:property_service set;
-allow rild vendor_radio_prop:file { getattr map open read };
 allow rild vendor_radio_prop:property_service set;
 allow rild vendor_shell_exec:file execute_no_trans;
-allow rild vendor_sys_prop:file { getattr map open read };
 allow rild vendor_sys_prop:property_service set;
 allow rild vendor_toolbox_exec:file execute_no_trans;
-allow rild vendor_wifimac_prop:file { getattr map open read };
 allow rild vendor_wifimac_prop:property_service set;
 allow rild vold:dir search;
 allow rild vold:file { open read write };

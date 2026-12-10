@@ -5,4 +5,4 @@
 
 allow vendor_shell init:unix_stream_socket { connectto read write };
 allow vendor_shell slogmodem_vendor_data:fifo_file { append create getattr open read rename setattr unlink write };
-allow vendor_shell ylog_lite_cli_exec:file { execute execute_no_trans getattr map open read };
+allow vendor_shell ylog_lite_cli_exec:file { x_file_perms open read };

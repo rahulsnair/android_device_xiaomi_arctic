@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(untrusted_app, vendor_arm_prop)
+get_prop(untrusted_app, vendor_sys_prop)
+
 allow untrusted_app app_data_file:dir { add_name open read remove_name search };
 allow untrusted_app app_data_file:file { open read rename setattr unlink };
 allow untrusted_app asec_apk_file:dir { getattr search };
@@ -22,6 +25,4 @@ allow untrusted_app system_userdir_file:dir { open read };
 allow untrusted_app systemheap_device:chr_file { ioctl open read write };
 allow untrusted_app unisoc_ai_service:service_manager find;
 allow untrusted_app unisocaiengine_service:service_manager find;
-allow untrusted_app vendor_arm_prop:file { getattr map open read };
 allow untrusted_app vendor_framework_file:file { getattr map open read };
-allow untrusted_app vendor_sys_prop:file { getattr map open read };

@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+get_prop(netd, vendor_radio_prop)
+
+allowxperm netd self:rawip_socket ioctl 0x8927;
 allow netd coredump_file:dir { getattr open read search };
 allow netd coredump_file:file { getattr open read };
 allow netd gpsd:fd use;
@@ -17,10 +20,8 @@ allow netd sysfs_netd:file { create open read write };
 allow netd sysfs_netd:lnk_file read;
 allow netd sysfs_pamu3:file { open write };
 allow netd system_security_cacerts_file:dir add_name;
-allow netd toolbox_exec:file { execute execute_no_trans getattr map open read };
-allow netd vendor_radio_prop:file { getattr map open read };
+allow netd toolbox_exec:file { x_file_perms open read };
 allow netd wcn_chr:fd use;
 allow netd wcn_chr:tcp_socket { getopt read setopt write };
 allow netd wifi_data_file:dir { add_name remove_name search write };
 allow netd wifi_data_file:file { create getattr ioctl open read setattr unlink write };
-allowxperm netd self:rawip_socket ioctl 0x8927;

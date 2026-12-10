@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+allowxperm recovery mmcblk_device:blk_file ioctl { 0x1278 0x127a 0x127b };
+allowxperm recovery ubootlog_block_device:blk_file ioctl { 0x125d-0x125e 0x1272 0x1277 0x127c-0x127d 0x127f };
+allowxperm recovery userdata_block_device:blk_file ioctl { 0x1278 0x127a };
 allow recovery cache_file:dir search;
 allow recovery devpts:chr_file { open read write };
 allow recovery exfat:dir { add_name create open read remove_name search write };
@@ -24,6 +27,3 @@ allow recovery ubootlog_block_device:blk_file { getattr ioctl open read write };
 allow recovery userdata_block_device:blk_file ioctl;
 allow recovery vfat:dir { add_name create open read remove_name search write };
 allow recovery vfat:file { create getattr map open read rename setattr unlink write };
-allowxperm recovery mmcblk_device:blk_file ioctl { 0x1278 0x127a 0x127b };
-allowxperm recovery ubootlog_block_device:blk_file ioctl { 0x125d-0x125e 0x1272 0x1277 0x127c-0x127d 0x127f };
-allowxperm recovery userdata_block_device:blk_file ioctl { 0x1278 0x127a };

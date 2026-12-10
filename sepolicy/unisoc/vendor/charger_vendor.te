@@ -1,0 +1,13 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Off-mode charging: the health HAL's charger mode (same battery nodes as hal_health_default)
+allow charger_vendor sysfs:file { getattr open read };
+allow charger_vendor sysfs_power:dir r_dir_perms;
+allow charger_vendor sysfs_power:file rw_file_perms;
+
+# minui draws through DRM (/dev/dri/card0)
+allow charger_vendor gpu_device:dir search;
+allow charger_vendor gpu_device:chr_file rw_file_perms;

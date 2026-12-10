@@ -4,10 +4,23 @@
 #
 
 # Same as the stock health rc (no BLOCK_SUSPEND: the stock vendor policy does not grant it).
-# No vendor.charger service: off-mode charging is the stock Unisoc charge (charge.rc).
 service vendor.health-default /vendor/bin/hw/android.hardware.health-service.arctic
     class hal
     user system
     group system
     capabilities WAKE_ALARM
     file /dev/kmsg w
+
+# Off-mode charging UI. Started by the stock charge.rc once the charger modules and the battery
+# node are up (not by class_start charger, which runs before that).
+service vendor.charger /vendor/bin/hw/android.hardware.health-service.arctic --charger
+    class charger
+    disabled
+    seclabel u:r:charger_vendor:s0
+    user system
+    group system wakelock input
+    capabilities SYS_BOOT
+    file /dev/kmsg w
+    file /sys/fs/pstore/console-ramoops-0 r
+    file /sys/fs/pstore/console-ramoops r
+    file /proc/last_kmsg r

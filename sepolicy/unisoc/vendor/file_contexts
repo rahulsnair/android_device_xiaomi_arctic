@@ -1,5 +1,4 @@
 /(vendor|sustem/vendor)/bin/hw/android\.hardware\.confirmationui@1\.0-service u:object_r:hal_confirmationui_default_exec:s0
-/(vendor|system/vendor)/bin/charge u:object_r:charge_exec:s0
 /(vendor|system/vendor)/bin/charged u:object_r:charged_exec:s0
 /(vendor|system/vendor)/bin/connmgr u:object_r:wcnd_exec:s0
 /(vendor|system/vendor)/bin/cp_diskserver u:object_r:cp_diskserver_exec:s0

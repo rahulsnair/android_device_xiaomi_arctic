@@ -4,8 +4,8 @@
 //
 
 // AIDL health HAL: the AOSP default implementation (libhealth_aidl_impl, BatteryMonitor on
-// /sys/class/power_supply) without the charger mode. Off-mode charging is the stock Unisoc
-// /vendor/bin/charge (charge.rc), as on stock, where the health HAL's charger service is disabled.
+// /sys/class/power_supply), with its charger mode for off-mode charging (--charger; Lineage
+// charger images in /vendor/etc/res).
 //
 // Linked statically apart from LLNDK libraries: /vendor/lib* holds the libraries the stock A13
 // blobs share (some of them v33 copies), so the source-built HALs depend on none of them.
@@ -19,6 +19,12 @@ cc_binary {
         "libhealth_aidl_impl",
         "libbatterymonitor",
         "libhealthloop",
+        "libhealthd_charger_ui",
+        "libhealthd_draw",
+        "libminui",
+        "libpng",
+        "libz",
+        "libsuspend",
         "android.hardware.health-translate-ndk",
         "android.hardware.health-V4-ndk",
         "android.hardware.health@1.0",
@@ -32,6 +38,7 @@ cc_binary {
     shared_libs: [
         "libbinder_ndk",
         "liblog",
+        "libsync",
     ],
     init_rc: ["android.hardware.health-service.arctic.rc"],
     vintf_fragments: ["android.hardware.health-service.arctic.xml"],

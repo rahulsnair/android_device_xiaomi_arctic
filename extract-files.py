@@ -688,6 +688,12 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/permissions/unisoc.camerax.extensions.xml': blob_fixup()
         .regex_replace('/vendor/framework/androidx.camera.extensions.impl.jar',
                        '/vendor/framework/androidx.camera.extensions.impl.unisoc.jar'),
+    # Off-mode charging: the AOSP health HAL charger mode (health/) replaces the stock charge UI;
+    # the stock thermald is not shipped
+    'vendor/etc/init/charge.rc': blob_fixup()
+    .regex_replace(r'(?m)^    start vendor\.charge$', '    start vendor.charger')
+    .regex_replace(r'(?m)^    class_start thermal\n', '')
+    .regex_replace(r'(?m)^service vendor\.(?:charge|thermald\.chg) [^\n]*\n(?:    [^\n]*\n)*\n*', ''),
     'vendor/etc/init/connmgr.rc': add_user_root('vendor.wcnd_eng'),
     'vendor/etc/init/hw/init.arctic.rc': add_user_root('watchdogd'),
     'vendor/etc/init/init.md.rc': add_user_root(

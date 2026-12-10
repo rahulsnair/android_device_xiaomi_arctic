@@ -10,7 +10,6 @@ get_prop(charged, vendor_hwrotation_prop)
 init_daemon_domain(charged)
 
 allow charged block_device:dir search;
-allow charged charge:capability { sys_admin sys_boot sys_tty_config };
 allow charged device:chr_file { create unlink };
 allow charged device:dir { open read write };
 allow charged kmsg_device:chr_file { open write };

@@ -23,7 +23,6 @@ prebuilt_etc {
         "libreference-ril",
         "libril",
         "rild",
-        "lineage_charger_animation_vendor",
     ],
 }
 

@@ -86,7 +86,7 @@ ARCTIC_TOUCH_FW := \
 PRODUCT_COPY_FILES += \
     $(foreach f,$(ARCTIC_TOUCH_FW),vendor/xiaomi/arctic/proprietary/odm/firmware/$(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/firmware/$(f))
 
-# Health (AOSP default implementation; off-mode charging stays the stock Unisoc charge, health/)
+# Health (AOSP default implementation with its off-mode charger, health/)
 PRODUCT_PACKAGES += \
     android.hardware.health-service.arctic
 

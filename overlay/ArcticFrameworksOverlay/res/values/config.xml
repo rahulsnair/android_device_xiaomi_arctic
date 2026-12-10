@@ -18,6 +18,11 @@
     <dimen name="rounded_corner_radius_top">86px</dimen>
     <dimen name="rounded_corner_radius_bottom">86px</dimen>
 
+    <!-- Backlight range in configs/displayconfig units: minimum = 8-bit level 2 (raw 8, ~2 nits,
+         the stock minimum). Both must be set, else the framework uses the int defaults (min 10). -->
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.003937008</item>
+    <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
+
     <!-- Auto-brightness (camera-based light sensor, sampled at screen-on) -->
     <integer-array name="config_autoBrightnessLevels">
         <item>2</item>

@@ -666,10 +666,17 @@ blob_fixups: blob_fixups_user_type = {
         .apktool_patch('blob-patches/radio_interactor_common'),
     'vendor/etc/init/android.hardware.wifi.supplicant-service.rc': add_user_root('wpa_supplicant'),
     # Backlight: the stock HAL writes a raw 12-bit value only when the color's alpha is 0 (HyperOS);
-    # AOSP sends 0xff + 8-bit gray, which it turned into luminance 0..255 (max 255 of 4095, ~80 nits).
-    # (77R + 150G + 29B) >> 8 -> >> 4: 8-bit level x16 = 0..4080 (display map in configs/displayconfig)
+    # AOSP sends 0xff + 8-bit gray level L, which it turned into luminance 0..255 (max 255 of 4095).
+    # Replace the luminance code (10 instructions) with a 12-bit curve: (24 L^2 + 1022 L) >> 8 up to
+    # L 128 (L 2 = raw 8, the stock minimum; L 128 = raw 2047, 650 nits), 16 L above (255 = 4080).
+    # Display map in configs/displayconfig.
     'vendor/bin/hw/vendor.sprd.hardware.lights-service': blob_fixup()
-        .binary_regex_replace(b'\x08\x25\x0a\x1b\x14\x7d\x08\x53', b'\x08\x25\x0a\x1b\x14\x7d\x04\x53'),
+        .sig_replace(
+            '09 1d 00 12 aa 03 80 52 0b 3d 08 53 cc 12 80 52 29 7d 0a 1b '
+            '08 5d 10 53 aa 09 80 52 69 25 0c 1b 08 25 0a 1b 14 7d 08 53',
+            '08 1d 00 12 1f 01 02 71 e8 00 00 54 0a 03 80 52 09 7d 0a 1b '
+            '29 f9 0f 11 29 7d 08 1b 34 7d 08 53 02 00 00 14 14 6d 1c 53',
+        ),
     # Volume steps + curves: stock HyperOS used the Xiaomi (_mi) engine files from /odm; AOSP reads
     # this file and its includes from /vendor/etc
     'vendor/etc/audio_policy_engine_configuration.xml': blob_fixup()

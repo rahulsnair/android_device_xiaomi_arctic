@@ -3,29 +3,99 @@
     SPDX-FileCopyrightText: The LineageOS Project
     SPDX-License-Identifier: Apache-2.0
 
-    Stock HyperOS product map (product/etc/displayconfig, same file name): 12-bit backlight,
-    2047 = 650 nits (normal max), 4095 = 800 nits (sunlight). The light HAL is patched to scale the
-    framework's 8-bit level x16 (extract-files.py). AOSP high-brightness mode keeps the slider at
-    650 nits and lets auto-brightness reach 800 nits from 7500 lux, where the stock curve passes
-    650 nits.
+    Panel: stock HyperOS product map (product/etc/displayconfig, same file name), 12-bit backlight
+    7 = 2 nits, 2047 = 650 nits (normal max), 4095 = 800 nits (sunlight), linear in between.
+    The framework sends an 8-bit level L = round(1 + 254 x value); the patched light HAL
+    (extract-files.py) writes raw (24 L^2 + 1022 L) >> 8 up to L 128 and 16 L above. Points: value
+    of L, nits of its raw value (L 2 = raw 8, the stock minimum; L 128 = 650 nits). AOSP
+    high-brightness mode keeps the slider at 650 nits and lets auto-brightness reach 800 nits from
+    7500 lux, where the stock curve passes 650 nits.
 -->
 <displayConfiguration>
     <screenBrightnessMap>
         <point>
-            <value>0.001709819</value>
-            <nits>2.0</nits>
+            <value>0.003937008</value>
+            <nits>2.3</nits>
         </point>
         <point>
-            <value>0.49975574</value>
+            <value>0.007874016</value>
+            <nits>3.6</nits>
+        </point>
+        <point>
+            <value>0.011811024</value>
+            <nits>5.2</nits>
+        </point>
+        <point>
+            <value>0.015748031</value>
+            <nits>6.8</nits>
+        </point>
+        <point>
+            <value>0.019685039</value>
+            <nits>8.4</nits>
+        </point>
+        <point>
+            <value>0.027559055</value>
+            <nits>11.5</nits>
+        </point>
+        <point>
+            <value>0.035433071</value>
+            <nits>15.3</nits>
+        </point>
+        <point>
+            <value>0.043307087</value>
+            <nits>19.2</nits>
+        </point>
+        <point>
+            <value>0.059055118</value>
+            <nits>27.4</nits>
+        </point>
+        <point>
+            <value>0.074803150</value>
+            <nits>36.9</nits>
+        </point>
+        <point>
+            <value>0.090551181</value>
+            <nits>47.1</nits>
+        </point>
+        <point>
+            <value>0.122047244</value>
+            <nits>70.6</nits>
+        </point>
+        <point>
+            <value>0.153543307</value>
+            <nits>98.0</nits>
+        </point>
+        <point>
+            <value>0.185039370</value>
+            <nits>129.1</nits>
+        </point>
+        <point>
+            <value>0.248031496</value>
+            <nits>202.8</nits>
+        </point>
+        <point>
+            <value>0.311023622</value>
+            <nits>291.8</nits>
+        </point>
+        <point>
+            <value>0.374015748</value>
+            <nits>396.0</nits>
+        </point>
+        <point>
+            <value>0.437007874</value>
+            <nits>515.4</nits>
+        </point>
+        <point>
+            <value>0.500000000</value>
             <nits>650.0</nits>
         </point>
         <point>
-            <value>1.0</value>
-            <nits>800.0</nits>
+            <value>1.000000000</value>
+            <nits>798.9</nits>
         </point>
     </screenBrightnessMap>
     <highBrightnessMode enabled="true">
-        <transitionPoint>0.49975574</transitionPoint>
+        <transitionPoint>0.500000000</transitionPoint>
         <minimumLux>7500</minimumLux>
         <timing>
             <timeWindowSecs>600</timeWindowSecs>

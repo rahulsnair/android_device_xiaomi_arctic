@@ -708,7 +708,15 @@ blob_fixups: blob_fixups_user_type = {
     # The kernel has no uscfreq (Unisoc schedutil fork): run upstream schedutil after boot and
     # drop the uscfreq tunable writes
     .regex_replace(r'(?m)^(    write /sys/devices/system/cpu/cpufreq/policy\d/scaling_governor) uscfreq$', r'\1 schedutil')
-    .regex_replace(r'(?m)^    write /sys/devices/system/cpu/cpufreq/policy\d/uscfreq/[^\n]*\n', ''),
+    .regex_replace(r'(?m)^    write /sys/devices/system/cpu/cpufreq/policy\d/uscfreq/[^\n]*\n', '')
+    # AOSP task_profiles.json defines no vip-sched cgroup; avoid Invalid argument on boot
+    .regex_replace(r'(?m)^    write /proc/sys/unisched/group_ctl/vip-sched/[^\n]*\n', ''),
+    # ZRAM: avoid 8-page swap-in readahead (match init.ram.native.rc) and increase ZRAM size
+    # from 62% (~2.26 GiB) to 75% (~2.73 GiB) on 4 GiB RAM
+    'vendor/etc/init/hw/init.ram.gms.rc': blob_fixup()
+        .regex_replace(r'(?m)^(    write /proc/sys/vm/page-cluster)\s+3$', r'\1 0'),
+    'vendor/etc/fstab.enableswap': blob_fixup()
+        .regex_replace(r'zramsize=62%', 'zramsize=75%'),
     'vendor/etc/init/rpmbserver.rc': add_user_root('vendor.rpmbsvr'),
     'vendor/etc/init/storageproxyd_android.rc': add_user_root(
         'vendor.rpmbproxy', 'vendor.nsproxy', 'vendor.prodproxy', 'vendor.teensproxy'

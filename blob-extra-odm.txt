@@ -1,0 +1,37 @@
+# GENERATED: stock odm files that extract-files.py installs with modules of its own
+# (vendor repo Android.bp, Android.mk, arctic-vendor.mk):
+# symlink<TAB>module<TAB>path<TAB>target    install_symlink, stock target verbatim
+# multilib<TAB>module<TAB>path32<TAB>path64  one AOSP module name for two stock binaries
+# prebuilt<TAB>module<TAB>path              make prebuilt, installed byte-exact
+# package<TAB>module                        PRODUCT_PACKAGES only
+prebuilt	arctic_odm_etc_camera_3rdpool_jg_bokeh_bokeh_cap_bin_singlebokeh_mecp_bin	etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/singlebokeh_mecp.bin
+prebuilt	arctic_odm_etc_camera_3rdpool_jg_bokeh_bokeh_cap_bin_singlebokeh_mecp_in_bin	etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/singlebokeh_mecp_in.bin
+prebuilt	arctic_odm_etc_camera_3rdpool_jg_bokeh_bokeh_pre_bin_singlebokeh_mecp_bin	etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/singlebokeh_mecp.bin
+prebuilt	arctic_odm_etc_camera_3rdpool_jg_bokeh_bokeh_pre_bin_singlebokeh_mecp_in_bin	etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/singlebokeh_mecp_in.bin
+prebuilt	arctic_odm_etc_vintf_manifest_xml	etc/vintf/manifest.xml
+prebuilt	arctic_odm_etc_vintf_manifest_android_hardware_weaver_xml	etc/vintf/manifest/android.hardware.weaver.xml
+prebuilt	arctic_odm_etc_vintf_manifest_manifest_vendor_xiaomi_hardware_aidl_mtdservice_xml	etc/vintf/manifest/manifest_vendor.xiaomi.hardware.aidl.mtdservice.xml
+prebuilt	arctic_odm_etc_vintf_manifest_manifest_vendor_xiaomi_hardware_mlipay_xml	etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml
+prebuilt	arctic_odm_etc_vintf_manifest_mrm_xml	etc/vintf/manifest/mrm.xml
+prebuilt	arctic_odm_etc_vintf_manifest_vendor_xiaomi_sensor_citsensorservice_aidl_xml	etc/vintf/manifest/vendor.xiaomi.sensor.citsensorservice.aidl.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25aae_xml	etc/vintf/manifest_p25aae.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25aae_ss_xml	etc/vintf/manifest_p25aae_ss.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25aaep_xml	etc/vintf/manifest_p25aaep.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25aaep_ss_xml	etc/vintf/manifest_p25aaep_ss.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25agl_xml	etc/vintf/manifest_p25agl.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25agl_ss_xml	etc/vintf/manifest_p25agl_ss.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25aglp_xml	etc/vintf/manifest_p25aglp.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25aglp_ss_xml	etc/vintf/manifest_p25aglp_ss.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25ain_xml	etc/vintf/manifest_p25ain.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25ain_ss_xml	etc/vintf/manifest_p25ain_ss.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25ainp_xml	etc/vintf/manifest_p25ainp.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25ainp_ss_xml	etc/vintf/manifest_p25ainp_ss.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25ala_xml	etc/vintf/manifest_p25ala.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25ala_ss_xml	etc/vintf/manifest_p25ala_ss.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25alap_xml	etc/vintf/manifest_p25alap.xml
+prebuilt	arctic_odm_etc_vintf_manifest_p25alap_ss_xml	etc/vintf/manifest_p25alap_ss.xml
+prebuilt	arctic_odm_etc_vintf_manifest_wifionly_xml	etc/vintf/manifest_wifionly.xml
+prebuilt	arctic_odm_overlay_DualSimOverlay_apk	overlay/DualSimOverlay.apk
+prebuilt	arctic_odm_overlay_WifiOnlyOverlay_apk	overlay/WifiOnlyOverlay.apk
+prebuilt	arctic_odm_overlay_WifiOnlySettingsOverlay_apk	overlay/WifiOnlySettingsOverlay.apk
+prebuilt	arctic_odm_overlay_unisoc_overlay_core_max_cached_processed_28_apk	overlay/unisoc_overlay_core_max_cached_processed_28.apk

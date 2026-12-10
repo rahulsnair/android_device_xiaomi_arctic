@@ -156,12 +156,8 @@ PRODUCT_CHARACTERISTICS := nosdcard
 # unisoc_ims_common calls TelephonyMetrics (gone in Android 16) on every IMS RIL response.
 $(call inherit-product, hardware/lineage/compat/frameworks/compat.mk)
 
+# vendor + odm from the stock files (vendor/xiaomi/arctic, extract-files.py)
 $(call inherit-product, vendor/xiaomi/arctic/arctic-vendor.mk)
-
-# vendor + odm = every stock file (vendor/xiaomi/arctic). The repo's
-# extra-*/ adds the stock symlinks and the files installed by prebuilt_any (apk, jar, vintf, odex).
-$(call inherit-product, vendor/xiaomi/arctic/extra-vendor/extra.mk)
-$(call inherit-product, vendor/xiaomi/arctic/extra-odm/extra.mk)
 
 # Keep the AOSP/Lineage default vendor HALs/rild out of /vendor, next to the stock ones (see
 # Android.bp). No VNDK APEX: the stock blobs load the A16 vendor variants of the

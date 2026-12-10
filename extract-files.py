@@ -5,6 +5,7 @@
 #
 
 import os
+from functools import partial
 
 from extract_utils.fixups_blob import (
     blob_fixup,
@@ -17,6 +18,10 @@ from extract_utils.fixups_lib import (
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
+)
+from extract_utils.makefiles import (
+    MakefilesCtx,
+    ProductPackagesCtx,
 )
 
 
@@ -427,6 +432,53 @@ def add_v33_fixups(fixups: blob_fixups_user_type):
 
 add_v33_fixups(blob_fixups)
 
+
+def write_extra_modules(partition: str, ctx: MakefilesCtx, _: ProductPackagesCtx):
+    # Generated list blob-extra-<partition>.txt: stock files installed by modules of our own,
+    # because extract_utils would package them under clashing names (apk/jar/vintf/odex, bin data,
+    # names of AOSP modules) or cannot express them (symlink targets verbatim, one AOSP module
+    # name for a 32 + 64-bit pair of stock binaries).
+    spec = 'vendor: true' if partition == 'vendor' else 'device_specific: true'
+    out_var = {'vendor': 'TARGET_OUT_VENDOR', 'odm': 'TARGET_OUT_ODM'}[partition]
+    path = os.path.join(os.path.dirname(os.path.realpath(__file__)),
+                        f'blob-extra-{partition}.txt')
+    names, mk = [], []
+    for line in open(path):
+        if line.startswith('#') or not line.strip():
+            continue
+        kind, name, *rest = line.rstrip('\n').split('\t')
+        names.append(name)
+        if kind == 'symlink':
+            location, target = rest
+            ctx.bp_out.write(f'\ninstall_symlink {{\n    name: "{name}",\n    {spec},\n'
+                             f'    installed_location: "{location}",\n'
+                             f'    symlink_target: "{target}",\n}}\n')
+        elif kind == 'multilib':
+            bins = dict(zip(('lib32', 'lib64'), rest))
+            sub = os.path.dirname(bins['lib64'])[len('bin'):].lstrip('/')
+            ctx.bp_out.write(f'\ncc_prebuilt_binary {{\n    name: "{name}",\n    owner: "xiaomi",\n'
+                             f'    {spec},\n    prefer: true,\n    check_elf_files: false,\n'
+                             '    strip: {\n        none: true,\n    },\n'
+                             '    compile_multilib: "both",\n    multilib: {\n')
+            for ml, rel in bins.items():
+                ctx.bp_out.write(f'        {ml}: {{\n'
+                                 f'            srcs: ["proprietary/{partition}/{rel}"],\n'
+                                 f'            stem: "{os.path.basename(rel)}",\n        }},\n')
+            ctx.bp_out.write('    },\n' + (f'    relative_install_path: "{sub}",\n' if sub else '') + '}\n')
+        elif kind == 'prebuilt':
+            (rel,) = rest
+            d, b = os.path.split(rel)
+            mk.append(f'\ninclude $(CLEAR_VARS)\nLOCAL_MODULE := {name}\nLOCAL_MODULE_OWNER := xiaomi\n'
+                      'LOCAL_MODULE_TAGS := optional\nLOCAL_MODULE_CLASS := ETC\n'
+                      f'LOCAL_SRC_FILES := proprietary/{partition}/{rel}\n'
+                      f'LOCAL_MODULE_PATH := $({out_var})' + (f'/{d}' if d else '') + '\n'
+                      f'LOCAL_MODULE_STEM := {b}\ninclude $(BUILD_PREBUILT)\n')
+        else:
+            assert kind == 'package' and not rest, line
+    if mk:
+        ctx.mk_out.write('\nifeq ($(TARGET_DEVICE),arctic)\n' + ''.join(mk) + '\nendif\n')
+    ctx.product_mk_out.write('\nPRODUCT_PACKAGES +=' + ''.join(f' \\\n    {n}' for n in names) + '\n')
+
 module = ExtractUtilsModule(
     'arctic',
     'xiaomi',
@@ -435,10 +487,11 @@ module = ExtractUtilsModule(
     namespace_imports=['device/xiaomi/arctic'],
 )
 
-# vendor + odm: stock files (sha1-pinned). The vendor repo's extra-vendor/ and extra-odm/ add the
-# stock symlinks and the files installed by prebuilt_any.
-module.add_proprietary_file('proprietary-files-vendor.txt')
-module.add_proprietary_file('proprietary-files-odm.txt')
+# vendor + odm: stock files (sha1-pinned), plus the modules of blob-extra-<partition>.txt
+for partition in ('vendor', 'odm'):
+    module.add_proprietary_file(f'proprietary-files-{partition}.txt').add_post_makefile_generation_fn(
+        partial(write_extra_modules, partition)
+    )
 
 if __name__ == '__main__':
     utils = ExtractUtils.device(module)

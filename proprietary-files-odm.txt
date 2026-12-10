@@ -573,7 +573,7 @@ odm/lib/libSprduniscedec.so|b62b250e25f05b7e80917a991e827c520de52825
 odm/lib/libanc_night.so|884cd9ca545a706c40cf9d66e05b0afb1ef05574
 odm/lib/libanc_single_bokeh.so|0755376714c4b168aea2e1070908cdede664e7e2
 odm/lib/libanc_single_rt_bokeh.so|380dba202ddc8b2b49ace3c7af44d003ec513e02
-odm/lib/libarcsoft_beautyshot.so|6e904a9d771e15e263354de30c6deaf9d7c201a6
+odm/lib/libarcsoft_beautyshot.so;DISABLE_CHECKELF|6e904a9d771e15e263354de30c6deaf9d7c201a6
 odm/lib/libbt-vendor.so|92305b01ea373d492cfae0467f7601ad8a038abd
 odm/lib/libc++_shared.so|80788710d55e7bbf4018c423370b406b714ae853
 odm/lib/libcam_otp_parser.so|757852e1d44b5b4b6dad6946f28eb788654cac0f

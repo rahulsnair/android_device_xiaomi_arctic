@@ -18,7 +18,7 @@ allow charged mnt_vendor_file:dir { getattr open read search };
 allow charged mnt_vendor_file:file { getattr ioctl lock open read setattr unlink write };
 allow charged prod_file:dir { getattr open read search };
 allow charged prod_file:file { getattr ioctl lock open read setattr unlink write };
-allow charged refnotify_device:chr_file { entrypoint execute getattr ioctl map open read write };
+allow charged refnotify_device:chr_file { getattr ioctl map open read write };
 allow charged sysfs:dir { open read };
 allow charged sysfs:file { open read write };
 allow charged sysfs_extdata:dir { open read search };

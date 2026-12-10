@@ -5,8 +5,8 @@
 # Stock fstab.arctic without the mi_ext mount, the Xiaomi overlays onto /system /product
 # /system_ext (mi_ext/pangu) and the formattable /cache (stock maps it to "rescue").
 # rescue is latemount: vold unmounts /mnt/* at start (VolumeManager::unmountAll) and races the --early mount.
-system /system erofs ro wait,avb=vbmeta_system,logical,first_stage_mount,avb_keys=/avb/q-gsi.avbpubkey:/avb/r-gsi.avbpubkey:/avb/s-gsi.avbpubkey,slotselect
-system /system ext4 ro,barrier=1 wait,avb=vbmeta_system,logical,first_stage_mount,avb_keys=/avb/q-gsi.avbpubkey:/avb/r-gsi.avbpubkey:/avb/s-gsi.avbpubkey,slotselect
+system /system erofs ro wait,logical,first_stage_mount,slotselect
+system /system ext4 ro,barrier=1 wait,logical,first_stage_mount,slotselect
 /dev/block/by-name/prodnv /mnt/vendor ext4 noatime,nosuid,nodev,nomblk_io_submit,noauto_da_alloc wait,first_stage_mount,check
 system_ext /system_ext erofs ro wait,avb=vbmeta_system,logical,first_stage_mount,slotselect
 vendor /vendor erofs ro wait,avb=vbmeta_vendor,logical,first_stage_mount,slotselect

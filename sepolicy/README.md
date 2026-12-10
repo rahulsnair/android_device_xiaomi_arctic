@@ -9,8 +9,7 @@
 | `system_ext/` | system_ext | Stock (HyperOS) system-side property labels the stock vendor reads. |
 
 Everything under `unisoc/` must not name a type or attribute declared outside it, so it can become a
-shared Unisoc repo later (like `device/mediatek/sepolicy_vndr`) by moving the directory
-(Workdir `tools/sepolicy-harness.py` checks this).
+shared Unisoc repo later (like `device/mediatek/sepolicy_vndr`) by moving the directory.
 
 ## Conventions
 - One `<domain>.te` per source domain. Types that belong to a domain (`X`, `X_exec`, `X_tmpfs`) are
@@ -22,7 +21,7 @@ shared Unisoc repo later (like `device/mediatek/sepolicy_vndr`) by moving the di
 
 ## Origin
 Converted from the stock OS3.0.5.0.WBVINXM vendor/odm policy (compiled CIL, translated through the
-33.0 compat mapping), in A5 (2026-12-10):
+33.0 compat mapping):
 - domains with no process on this build (binaries or apps not shipped) removed, with their types,
   rules and contexts;
 - the stock rules rewritten with the platform macros (init_daemon_domain, hal_server_domain,

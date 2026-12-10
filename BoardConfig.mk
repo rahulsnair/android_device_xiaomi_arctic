@@ -419,7 +419,7 @@ VENDOR_SECURITY_PATCH := 2026-03-05
 BOOT_SECURITY_PATCH := 2026-03-05
 
 # SELinux vendor + odm policy (sepolicy/README.md): unisoc/vendor = Unisoc-generic part (kept free of
-# arctic types so it can become a shared repo, PLAN D50), vendor = arctic (Xiaomi/Longcheer) part.
+# arctic types so it can become a shared repo), vendor = arctic (Xiaomi/Longcheer) part.
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/vendor $(DEVICE_PATH)/sepolicy/vendor
 BOARD_ODM_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/odm
 

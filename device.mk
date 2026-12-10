@@ -14,7 +14,7 @@ DEVICE_PATH := device/xiaomi/arctic
 PRODUCT_SHIPPING_API_LEVEL := 36
 
 # The stock A13 vendor/odm ELFs are 4K-aligned (kernel page size 4K); shipping level 36 would make
-# check_elf demand 16K alignment of every prebuilt (D55: the blobs now have check_elf).
+# check_elf demand 16K alignment of every prebuilt (the blobs have check_elf).
 PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
 
 # HIDL runtime for the A13 vendor (HIDL audio 7.1 etc.). AOSP adds these only when the shipping
@@ -169,7 +169,7 @@ $(call inherit-product, vendor/xiaomi/arctic/extra-vendor/extra.mk)
 $(call inherit-product, vendor/xiaomi/arctic/extra-odm/extra.mk)
 
 # Keep the AOSP/Lineage default vendor HALs/rild out of /vendor, next to the stock ones (see
-# Android.bp). No VNDK APEX (PLAN.md D55): the stock blobs load the A16 vendor variants of the
+# Android.bp). No VNDK APEX: the stock blobs load the A16 vendor variants of the
 # former VNDK libs from /vendor/lib*, which the blob modules pull in as shared_libs.
 PRODUCT_PACKAGES += \
     arctic_vendor_base_overrides
@@ -180,7 +180,7 @@ PRODUCT_PACKAGES += \
     mkshrc_vendor
 
 # Former VNDK libs needed only by stock blobs without soong deps (-v33 stock libs and blobs
-# replacing an AOSP module, D55); found by Workdir tools/check-vendor-needed.py on build p8d
+# replacing an AOSP module): DT_NEEDED entries no module provides
 PRODUCT_PACKAGES += \
     android.hardware.graphics.bufferqueue@1.0.vendor \
     android.hardware.graphics.bufferqueue@2.0.vendor \

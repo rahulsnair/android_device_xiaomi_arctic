@@ -20,7 +20,7 @@ copy() {  # arch lib
 copy arm libstagefright_bufferqueue_helper
 # libui: A16's GraphicBuffer grew from ~0x100 to ~0xd30 bytes; stock blobs allocate GraphicBuffer
 # objects themselves (new GraphicBuffer) -> the A16 constructor overran the heap (camera provider
-# crashes on p8d-4). All stock libui users, and the v33 bqhelper, get the v33 libui.
+# crashes). All stock libui users, and the v33 bqhelper, get the v33 libui.
 for arch in arm arm64; do
   copy $arch libui
   "$PATCHELF" --replace-needed libbase.so libbase-v33.so compat/v33/$arch/libui-v33.so
@@ -28,7 +28,7 @@ done
 "$PATCHELF" --replace-needed libui.so libui-v33.so compat/v33/arm/libstagefright_bufferqueue_helper-v33.so
 "$PATCHELF" --replace-needed libstagefright_foundation.so libstagefright_foundation-v33.so compat/v33/arm/libstagefright_bufferqueue_helper-v33.so
 # libtinyxml2: A16's newer tinyxml2 changed the class layout; stock users crash parsing XML
-# (enhance.unisoc.so VersionXmlParser, cplog_svc-service: null deref on p8d)
+# (enhance.unisoc.so VersionXmlParser, cplog_svc-service: null deref)
 copy arm libtinyxml2
 copy arm64 libtinyxml2
 # libssl: BoringSSL changed struct layouts (ASN1_ITEM 56 -> 48 bytes); stock libcrypto users go to

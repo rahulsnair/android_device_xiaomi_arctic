@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-// Compat libs for the stock A13 vendor blobs on the A16 vendor variants of the former VNDK libs
-// (PLAN.md D55). Most gaps are covered by hardware/lineage/compat; these are the rest.
+// Compat libs for the stock A13 vendor blobs on the A16 vendor variants of the former VNDK libs.
+// Most gaps are covered by hardware/lineage/compat; these are the rest.
 
 // compat/copy-v33-libs.sh
 cc_prebuilt_library_shared {

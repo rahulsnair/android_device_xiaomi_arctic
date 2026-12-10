@@ -20,3 +20,7 @@ allow vendor_hal_citsensorservice_xiaomi_default unisoc_dfs_file:file { append c
 allow vendor_hal_citsensorservice_xiaomi_default vendor_hal_citsensorservice_xiaomi_default_exec:file { entrypoint execute getattr map open read };
 allow vendor_hal_citsensorservice_xiaomi_default vendor_mischeck_prop:file { getattr map open read };
 allow vendor_hal_citsensorservice_xiaomi_default vendor_mischeck_prop:property_service set;
+
+# A16 (not granted by stock):
+# MIUI event reporting to /dev/miev: denied on stock as well, not wanted (device.te).
+dontaudit vendor_hal_citsensorservice_xiaomi_default vendor_miev_device:chr_file { open write };

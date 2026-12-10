@@ -12,3 +12,10 @@ allow hal_fingerprint_default hal_power_service:service_manager find;
 allow hal_fingerprint_default platform_app:binder call;
 allow hal_fingerprint_default system_app:binder call;
 allow hal_fingerprint_default teetz_device:chr_file { ioctl open read write };
+
+# A16 (not granted by stock):
+# MIUI event reporting to /dev/miev: denied on stock as well, not wanted (device.te).
+dontaudit hal_fingerprint_default vendor_miev_device:chr_file { open write };
+
+# The fingerprint HAL lists / while probing for its sensor config (harmless, nothing read).
+dontaudit hal_fingerprint_default rootfs:dir read;

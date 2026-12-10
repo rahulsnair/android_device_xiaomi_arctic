@@ -25,3 +25,11 @@ allow vendor_init vendor_thermald_prop:property_service set;
 # vendor init.md.rc triggers on persist.audio.headset.plug.status (touch panel earphone mode);
 # A16 init rejects the trigger ("unexported property") unless vendor_init can read audio_prop.
 get_prop(vendor_init, audio_prop)
+
+# Stock init.arctic.rc: chmod 0662 + restorecon /dev/miev.
+allow vendor_init vendor_miev_device:chr_file { getattr setattr };
+
+# Stock init.arctic.rc: restorecon_recursive /mnt/rescue (Xiaomi rescue partition, root labelled
+# cache_file by its filesystem). vendor_init may not touch cache_file (AOSP neverallow, domain.te),
+# and the stock rc line has nothing to relabel there: silence it.
+dontaudit vendor_init cache_file:dir { getattr open read search };

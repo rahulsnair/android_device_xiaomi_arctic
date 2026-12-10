@@ -18,3 +18,7 @@ allow mediaserver ssense_service:service_manager find;
 allow mediaserver system_app_data_file:file { getattr read write };
 allow mediaserver vendor_audio_prop:file read;
 allow mediaserver vendor_codec_prop:file { getattr map open read };
+
+# A16 (not granted by stock):
+# The Mali gralloc mapper, loaded in-process, allocates from /dev/systemheap.
+allow mediaserver systemheap_device:chr_file rw_file_perms;

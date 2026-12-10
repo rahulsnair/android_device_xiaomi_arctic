@@ -48,3 +48,7 @@ allow hal_codec2_unisoc video_device:chr_file { append getattr ioctl lock map op
 allow hal_codec2_unisoc video_device:dir search;
 allow hal_codec2_unisoc vndbinder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
 allow hal_codec2_unisoc vndservicemanager:binder { call transfer };
+
+# A16 (not granted by stock):
+# The Mali gralloc mapper, loaded in-process, allocates from /dev/systemheap.
+allow hal_codec2_unisoc systemheap_device:chr_file rw_file_perms;

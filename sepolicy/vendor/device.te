@@ -7,3 +7,8 @@ type rescue_block_device, dev_type;
 type blackbox_block_device, dev_type;
 type vendor_displayfeature_device, dev_type;
 type silead_fpd_device, dev_type;
+
+# A16 (not granted by stock):
+# /dev/miev: Xiaomi MIUI event (telemetry) node. Unlabelled on stock too, where its writers were
+# denied; kept that way (no MIUI event reporting on Lineage), but labelled and the writes silenced.
+type vendor_miev_device, dev_type;

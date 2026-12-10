@@ -428,3 +428,7 @@
 sys/devices/virtual/misc/sprd_qvga/qvga_dev_bv u:object_r:sysfs_qvga:s0
 sys/devices/virtual/misc/sprd_qvga/qvga_dev_name u:object_r:sysfs_qvga:s0
 sys/devices/virtual/misc/sprd_qvga/qvga_dev_status u:object_r:sysfs_qvga:s0
+
+# misc (bootloader message): its own label, as AOSP expects (misctrl, kcmdlinectrl, boot HAL,
+# recovery, update_engine). Stock labelled it ufs_device with every other partition.
+/dev/block/by-name/misc u:object_r:misc_block_device:s0

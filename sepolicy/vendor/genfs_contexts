@@ -6,3 +6,9 @@ genfscon proc /tp_lockdown_info u:object_r:proc_touchpad:s0
 genfscon proc /tp_selftest u:object_r:proc_touchpad:s0
 genfscon proc /tp_work u:object_r:proc_touchpad:s0
 genfscon sysfs /sys/devices/virtual/touch/touch_dev/palm_sensor u:object_r:sysfs_tp_virtual_prox:s0
+
+# Wakeup sources of board power supplies (system_suspend / system_server read wakeupN/name;
+# AOSP expects every wakeup node labelled sysfs_wakeup).
+genfscon sysfs /devices/virtual/power_supply/batt_verify/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/soc:ap-apb/20110000.i2c/i2c-4/4-001a/power_supply/sgm41513_charger/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/charger-manager/power_supply/bms/wakeup u:object_r:sysfs_wakeup:s0

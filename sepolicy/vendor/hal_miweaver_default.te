@@ -19,3 +19,7 @@ allow hal_miweaver_default system_app:fd use;
 allow hal_miweaver_default system_server:binder { call transfer };
 allow hal_miweaver_default system_server:fd use;
 allow hal_miweaver_default tee_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+
+# A16 (not granted by stock):
+# MIUI event reporting to /dev/miev: denied on stock as well, not wanted (device.te).
+dontaudit hal_miweaver_default vendor_miev_device:chr_file { open write };

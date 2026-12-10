@@ -44,6 +44,7 @@ genfscon proc /sprd_dmc/property u:object_r:proc_sprd_dmc:s0
 genfscon proc /sprd_dmc/status u:object_r:proc_sprd_dmc:s0
 genfscon proc /sprd_hwfeature u:object_r:hwfeature:s0
 genfscon proc /sprd_pdbg/engpc_deep_en u:object_r:proc_pdbg:s0
+genfscon proc /sprd_pdbg/regs_info u:object_r:proc_pdbg:s0
 genfscon proc /sys/unisched u:object_r:proc_unisched:s0
 genfscon proc /sys/vm/swappiness u:object_r:proc_swappiness:s0
 genfscon proc /sys/vm/writeback_swapcache u:object_r:proc_writeback_swapcache:s0

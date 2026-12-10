@@ -9,6 +9,7 @@ allow hal_fingerprint_default init:unix_stream_socket connectto;
 allow hal_fingerprint_default madev_fp_device:chr_file { ioctl map open read write };
 allow hal_fingerprint_default property_socket:sock_file write;
 allow hal_fingerprint_default self:netlink_socket { bind create getattr getopt read setopt write };
+allow hal_fingerprint_default sysfs_sensor:dir search;
 allow hal_fingerprint_default sysfs_fpc_clk:file { getattr open read write };
 allow hal_fingerprint_default system_app:binder { call transfer };
 allow hal_fingerprint_default system_app:fd use;

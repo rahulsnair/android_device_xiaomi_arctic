@@ -28,3 +28,6 @@ allow create_spl_link sysfs_leds:dir r_dir_perms;
 allow create_spl_link sysfs_leds:file getattr;
 allow create_spl_link sysfs_extcon:dir r_dir_perms;
 allow create_spl_link sysfs_extcon:file getattr;
+# The GPU devfreq, DPHY and display PQ dirs carry their own sysfs labels; the find walk lists them.
+allow create_spl_link { sysfs_gpufreq sysfs_dphy sysfs_dispc_pq }:dir r_dir_perms;
+allow create_spl_link { sysfs_gpufreq sysfs_dphy sysfs_dispc_pq }:file getattr;

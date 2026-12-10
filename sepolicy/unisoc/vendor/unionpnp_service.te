@@ -15,6 +15,7 @@ allow unionpnp_service kernel:process { getsched setsched };
 allow unionpnp_service platform_app:process setsched;
 allow unionpnp_service priv_app:process setsched;
 allow unionpnp_service proc:dir search;
+allow unionpnp_service proc_pdbg:file r_file_perms;
 allow unionpnp_service proc_sprd_dmc:file { getattr open read };
 allow unionpnp_service proc_unisched:dir r_dir_perms;
 allow unionpnp_service proc_unisched:file { getattr open read watch watch_reads write };

@@ -23,7 +23,10 @@ allow refnotify rtc_device:chr_file { read write };
 allow refnotify self:capability { setgid setuid sys_time };
 allow refnotify spipe_device:chr_file { ioctl open read write };
 allow refnotify sprd_time_sync_device:chr_file { open read };
-allow refnotify sysfs:file { open read write };
+allow refnotify sysfs:file { open read };
+allow refnotify sysfs_dphy:dir search;
+allow refnotify sysfs_dphy:file rw_file_perms;
+r_dir_file(refnotify, sysfs_leds)
 allow refnotify sysfs_iq:file { open read };
 allow refnotify vendor_sys_prop:file read;
 allow refnotify vendor_sys_prop:property_service set;

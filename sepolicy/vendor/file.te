@@ -19,3 +19,5 @@ type mi_ic_data_file, data_file_type, file_type;
 type sys_thermal_flash_state, fs_type, sysfs_type;
 type thermal_core_data_file, data_file_type, file_type;
 type sys_thermal_wifi_limit, fs_type, sysfs_type;
+
+type sysfs_touchpanel, fs_type, sysfs_type;

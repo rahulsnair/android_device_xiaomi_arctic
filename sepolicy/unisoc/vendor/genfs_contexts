@@ -32,6 +32,8 @@ genfscon proc /cptl/mini_dump u:object_r:proc_mini_dump:s0
 genfscon proc /cptl/pubcp-iram u:object_r:proc_pubcpiram:s0
 genfscon proc /emem_trigger u:object_r:proc_emem_trigger:s0
 genfscon proc /global_reclaim u:object_r:vendor_proc_global_reclaim:s0
+genfscon proc /mdbg/wcn_chr_v2 u:object_r:proc_wcn_chr:s0
+genfscon proc /mtrack u:object_r:proc_mtrack:s0
 genfscon proc /mv u:object_r:procfs_memory:s0
 genfscon proc /pmic/mem u:object_r:proc_pmicmem:s0
 genfscon proc /pmic/pm_sys u:object_r:proc_pmicpmsys:s0
@@ -42,6 +44,7 @@ genfscon proc /sprd_dmc/property u:object_r:proc_sprd_dmc:s0
 genfscon proc /sprd_dmc/status u:object_r:proc_sprd_dmc:s0
 genfscon proc /sprd_hwfeature u:object_r:hwfeature:s0
 genfscon proc /sprd_pdbg/engpc_deep_en u:object_r:proc_pdbg:s0
+genfscon proc /sys/unisched u:object_r:proc_unisched:s0
 genfscon proc /sys/vm/swappiness u:object_r:proc_swappiness:s0
 genfscon proc /sys/vm/writeback_swapcache u:object_r:proc_writeback_swapcache:s0
 genfscon proc /tp_proximity_switch u:object_r:virtual_proximity_file:s0
@@ -107,8 +110,14 @@ genfscon sysfs /devices/platform/charger-manager/power_supply/usb/wakeup u:objec
 genfscon sysfs /devices/platform/charger-manager/power_supply/wireless/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/charger-manager/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/charger-manager/wakeup/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/cpp-dvfs/devfreq/cpp-dvfs/cpp_governor u:object_r:sysfs_camera:s0
+genfscon sysfs /devices/platform/dcam-if-dvfs/devfreq/dcam-if-dvfs/dcam-if_governor u:object_r:sysfs_camera:s0
+genfscon sysfs /devices/platform/fd-dvfs/devfreq/fd-dvfs/fd_governor u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/platform/gpio-keys/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/gpio-keys/wakeup/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/isp-dvfs/devfreq/isp-dvfs/isp_governor u:object_r:sysfs_camera:s0
+genfscon sysfs /devices/platform/jpg-dvfs/devfreq/jpg-dvfs/jpg_governor u:object_r:sysfs_camera:s0
+genfscon sysfs /devices/platform/mmsys-dvfs/devfreq/mmsys-dvfs/mmsys_governor u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/platform/scene-frequency/devfreq/scene-frequency/sprd-governor u:object_r:sysfs_ddr_dfs:s0
 genfscon sysfs /devices/platform/scene-frequency/devfreq/scene-frequency/sprd-governor/auto_dfs_on_off u:object_r:sysfs_ddr_dfs:s0
 genfscon sysfs /devices/platform/scene-frequency/devfreq/scene-frequency/sprd-governor/backdoor u:object_r:sysfs_ddr_dfs:s0
@@ -126,6 +135,7 @@ genfscon sysfs /devices/platform/scene-frequency/devfreq/scene-frequency/sprd-go
 genfscon sysfs /devices/platform/scene-frequency/devfreq/scene-frequency/sprd-governor/scene_dfs_list u:object_r:sysfs_ddr_dfs:s0
 genfscon sysfs /devices/platform/scene-frequency/devfreq/scene-frequency/sprd-governor/scene_freq_set u:object_r:sysfs_ddr_dfs:s0
 genfscon sysfs /devices/platform/scene-frequency/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/sensorhub u:object_r:sysfs_sensor:s0
 genfscon sysfs /devices/platform/sipa-eth0/gro_enable u:object_r:sysfs_netbox:s0
 genfscon sysfs /devices/platform/sipa-eth1/gro_enable u:object_r:sysfs_netbox:s0
 genfscon sysfs /devices/platform/sipa-eth10/gro_enable u:object_r:sysfs_netbox:s0
@@ -301,7 +311,10 @@ genfscon sysfs /devices/platform/soc/soc:ap-ahb/222a0000.i2c/i2c-6/6-0065/wakeup
 genfscon sysfs /devices/platform/soc/soc:ap-ahb/222a0000.i2c/i2c-6/6-006b/power_supply/bq2560x_charger/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/soc:ap-ahb/222a0000.i2c/i2c-6/6-006b/power_supply/sgm41511_charger/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/soc:ap-ahb/222a0000.i2c/i2c-6/6-006b/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/soc:ap-ahb/31000000.dpu/display/dispc0/PQ u:object_r:sysfs_dispc_pq:s0
 genfscon sysfs /devices/platform/soc/soc:ap-ahb/31000000.dpu/display/dispc0/frame_count u:object_r:sysfs_dpu:s0
+genfscon sysfs /devices/platform/soc/soc:ap-ahb/31100000.dphy/display/dphy0 u:object_r:sysfs_dphy:s0
+genfscon sysfs /devices/platform/soc/soc:ap-ahb/31100000.dsi/31100000.dsi.0/display/panel0/sprd_backlight u:object_r:sysfs_leds:s0
 genfscon sysfs /devices/platform/soc/soc:ap-apb/200f0000.i2c/i2c-2/2-0028/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/soc:ap-apb/20110000.i2c/i2c-4/4-001a/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/soc:ap-apb/20110000.i2c/i2c-4/4-005b/wakeup u:object_r:sysfs_wakeup:s0
@@ -347,6 +360,7 @@ genfscon sysfs /devices/platform/soc/soc:ipa-apb/25220000.sipa/wakeup u:object_r
 genfscon sysfs /devices/platform/soc/soc:ipa-apb/soc:ipa-apb:sipa-dele/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/soc:mm/20300000.dpu/display/dispc0/frame_count u:object_r:sysfs_dpu:s0
 genfscon sysfs /devices/platform/soc/soc:mm/20800000.dpu/display/dispc0/frame_count u:object_r:sysfs_dpu:s0
+genfscon sysfs /devices/platform/soc/soc:mm/23100000.gpu/devfreq/23100000.gpu u:object_r:sysfs_gpufreq:s0
 genfscon sysfs /devices/platform/soc/soc:mm/23140000.gpu u:object_r:sysfs_gpu:s0
 genfscon sysfs /devices/platform/soc/soc:mm/63000000.dispc/display/dispc0/bg_color u:object_r:sysfs_lcd:s0
 genfscon sysfs /devices/platform/soc/soc:mm/63000000.dispc/display/dispc0/disable_flip u:object_r:sysfs_lcd:s0
@@ -358,6 +372,7 @@ genfscon sysfs /devices/platform/sprd-mtty/dumpmem u:object_r:sysfs_bluetooth_fi
 genfscon sysfs /devices/platform/sprd-uid/misc/sprd_uid/uid u:object_r:sysfs_nv:s0
 genfscon sysfs /devices/platform/sprd-wlan/net/wlan0/mtu u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/sprd_bcl/power_supply/sprd_bcl/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/vsp-dvfs/devfreq/vsp-dvfs/vsp_governor u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/platform/wcn_bt/dumpmem u:object_r:sysfs_bluetooth_file:s0
 genfscon sysfs /devices/pnp0/00:00/rtc u:object_r:sysfs_rtc:s0
 genfscon sysfs /devices/soc0/soc_manufacturer u:object_r:sysfs_manufacturer:s0
@@ -371,6 +386,7 @@ genfscon sysfs /devices/virtual/misc/sprd_flash/test u:object_r:sysfs_sensor:s0
 genfscon sysfs /devices/virtual/misc/sprd_qvga/enable u:object_r:sysfs_qvga:s0
 genfscon sysfs /devices/virtual/misc/sprd_qvga/light u:object_r:sysfs_qvga:s0
 genfscon sysfs /devices/virtual/misc/sprd_qvga/qvga_dev_name u:object_r:sysfs_qvga:s0
+genfscon sysfs /devices/virtual/misc/sprd_sensor u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/virtual/misc/wcn/devices u:object_r:sysfs_wcn:s0
 genfscon sysfs /devices/virtual/net/seth_lte0/queues u:object_r:sysfs_extdata:s0
 genfscon sysfs /devices/virtual/net/seth_lte1/queues u:object_r:sysfs_extdata:s0
@@ -387,6 +403,7 @@ genfscon sysfs /devices/virtual/net/seth_lte7/queues u:object_r:sysfs_extdata:s0
 genfscon sysfs /devices/virtual/net/seth_lte8/queues u:object_r:sysfs_extdata:s0
 genfscon sysfs /devices/virtual/net/seth_lte9/queues u:object_r:sysfs_extdata:s0
 genfscon sysfs /devices/virtual/net/wlan0/mtu u:object_r:sysfs_net:s0
+genfscon sysfs /devices/virtual/sprd_sensorhub/sensor_hub u:object_r:sysfs_sensor:s0
 genfscon sysfs /devices/virtual/sprd_sensorhub/sensor_hub/batch u:object_r:sysfs_sensor:s0
 genfscon sysfs /devices/virtual/sprd_sensorhub/sensor_hub/calibrator_cmd u:object_r:sysfs_sensor:s0
 genfscon sysfs /devices/virtual/sprd_sensorhub/sensor_hub/calibrator_data u:object_r:sysfs_sensor:s0
@@ -405,6 +422,7 @@ genfscon sysfs /module/mali_kbase/parameters/jit_can_reclaim u:object_r:sysfs_ji
 genfscon sysfs /module/seth/parameters/gro_enable u:object_r:sysfs_extdata:s0
 genfscon sysfs /module/sprd_dpu/parameters/frame_count u:object_r:sysfs_dpu:s0
 genfscon sysfs /module/sprd_hwfeature u:object_r:hwfeature:s0
+genfscon sysfs /module/sprd_iq/parameters/iq_base u:object_r:sysfs_iq:s0
 genfscon sysfs /module/sprd_iq/parameters/iq_size u:object_r:sysfs_iq:s0
 genfscon sysfs /sys/devices/virtual/misc/sprd_qvga/qvga_dev_bv u:object_r:sysfs_qvga:s0
 genfscon sysfs /sys/devices/virtual/misc/sprd_qvga/qvga_dev_name u:object_r:sysfs_qvga:s0

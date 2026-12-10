@@ -29,7 +29,6 @@ allow mi_ric mi_ic_data_file:file { append create getattr open read setattr unli
 allow mi_ric mnt_user_file:dir { getattr search };
 allow mi_ric mnt_user_file:lnk_file read;
 allow mi_ric mnt_vendor_file:dir { getattr search };
-allow mi_ric proc:file { getattr open read };
 allow mi_ric proc_meminfo:file { getattr open read };
 allow mi_ric proc_perf:file write;
 allow mi_ric proc_uptime:file { open read };

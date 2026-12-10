@@ -19,7 +19,9 @@ allow hal_enhanceaidl_default prod_file:dir { add_name create getattr open read 
 allow hal_enhanceaidl_default prod_file:file { create getattr open read setattr write };
 allow hal_enhanceaidl_default self:capability fowner;
 allow hal_enhanceaidl_default servicemanager:binder { call transfer };
-allow hal_enhanceaidl_default sysfs:file { open read write };
+allow hal_enhanceaidl_default sysfs:file { open read };
+allow hal_enhanceaidl_default sysfs_dispc_pq:dir search;
+allow hal_enhanceaidl_default sysfs_dispc_pq:file rw_file_perms;
 allow hal_enhanceaidl_default sysfs_dpu_vendor:file { open read };
 allow hal_enhanceaidl_default sysfs_dpu_vsp:file { open read };
 allow hal_enhanceaidl_default sysfs_multipanel:file { getattr open read };

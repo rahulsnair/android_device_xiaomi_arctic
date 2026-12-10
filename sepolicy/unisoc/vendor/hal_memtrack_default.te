@@ -4,7 +4,8 @@
 #
 
 allow hal_memtrack_default debugfs_ion:dir { open read search };
-allow hal_memtrack_default proc:file { getattr open read };
+allow hal_memtrack_default proc_mtrack:dir search;
+allow hal_memtrack_default proc_mtrack:file r_file_perms;
 allow hal_memtrack_default sysfs:file { getattr open read };
 allow hal_memtrack_default sysfs_gpu:dir search;
 allow hal_memtrack_default sysfs_gpu:file { getattr open read };

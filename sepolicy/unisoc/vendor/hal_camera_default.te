@@ -56,7 +56,10 @@ allow hal_camera_default sprd_img_device:chr_file { create ioctl map open read w
 allow hal_camera_default sysfile:dir search;
 allow hal_camera_default sysfile:file { getattr open write };
 allow hal_camera_default sysfs:dir { open read };
-allow hal_camera_default sysfs:file { getattr open read write };
+allow hal_camera_default sysfs:file { getattr open read };
+allow hal_camera_default sysfs_camera:dir search;
+allow hal_camera_default sysfs_camera:file rw_file_perms;
+r_dir_file(hal_camera_default, sysfs_leds)
 allow hal_camera_default sysfs_ddr_dfs:dir { getattr open read search };
 allow hal_camera_default sysfs_ddr_dfs:file { getattr open read write };
 allow hal_camera_default sysfs_lcd:file { open read write };

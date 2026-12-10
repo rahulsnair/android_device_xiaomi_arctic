@@ -18,7 +18,6 @@ allow hal_bluetooth_default prod_file:dir search;
 allow hal_bluetooth_default prod_file:file { rw_file_perms setattr };
 allow hal_bluetooth_default self:tcp_socket { connect create getopt name_connect read setopt shutdown write };
 allow hal_bluetooth_default serial_device:chr_file { ioctl open read write };
-allow hal_bluetooth_default sysfs:file { ioctl open read write };
 allow hal_bluetooth_default sysfs_bluetooth_file:file { open read write };
 allow hal_bluetooth_default tty_device:chr_file { ioctl open read write };
 allow hal_bluetooth_default vendor_data_file:dir { add_name create getattr open read remove_name search write };

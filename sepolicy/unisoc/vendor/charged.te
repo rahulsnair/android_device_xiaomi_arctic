@@ -20,7 +20,7 @@ allow charged prod_file:dir { getattr open read search };
 allow charged prod_file:file { getattr ioctl lock open read setattr unlink write };
 allow charged refnotify_device:chr_file { getattr ioctl map open read write };
 allow charged sysfs:dir { open read };
-allow charged sysfs:file { open read write };
+allow charged sysfs:file { open read };
 allow charged sysfs_extdata:dir { open read search };
 allow charged sysfs_extdata:file { getattr open read write };
 allow charged sysfs_power:dir { open read search };

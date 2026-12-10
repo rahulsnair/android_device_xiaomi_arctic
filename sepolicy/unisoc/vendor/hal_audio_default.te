@@ -27,7 +27,7 @@ allow hal_audio_default spipe_device:chr_file { ioctl open read write };
 allow hal_audio_default sprd_audio_file:dir { add_name getattr open search write };
 allow hal_audio_default sprd_audio_file:fifo_file { create getattr open read setattr write };
 allow hal_audio_default sprd_audio_file:file { append create getattr open read setattr write };
-allow hal_audio_default sysfs:file { getattr open read write };
+allow hal_audio_default sysfs:file { getattr open read };
 allow hal_audio_default sysfs_power:dir search;
 allow hal_audio_default sysfs_power:file { getattr open read };
 allow hal_audio_default sysfs_soundpa:dir search;

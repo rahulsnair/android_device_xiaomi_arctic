@@ -35,10 +35,10 @@ allow hal_sensors_default sensorhub_data_file:dir { add_name getattr open read s
 allow hal_sensors_default sensorhub_data_file:file { create getattr open read setattr write };
 allow hal_sensors_default sensors_device:chr_file { ioctl open read };
 allow hal_sensors_default sysfs:dir { open read search };
-allow hal_sensors_default sysfs:file { getattr open read write };
+allow hal_sensors_default sysfs:file { getattr open read };
 allow hal_sensors_default sysfs_dt_firmware_android:file { getattr open read };
 allow hal_sensors_default sysfs_sensor:dir { open read search };
-allow hal_sensors_default sysfs_sensor:file { open read write };
+allow hal_sensors_default sysfs_sensor:file { getattr open read write };
 allow hal_sensors_default sysfs_sensor:lnk_file { create open read write };
 allow hal_sensors_default system_server:binder call;
 allow hal_sensors_default vendor_codec_prop:file { getattr open read };

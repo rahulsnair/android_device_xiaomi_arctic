@@ -335,7 +335,6 @@ PRODUCT_PACKAGES += \
     android.hardware.security.rkp-V2-ndk.vendor \
     android.hardware.wifi.supplicant-V1-ndk.vendor \
     libminijail.vendor \
-    libstagefright_bufferqueue_helper-v33 \
     libcrypto-v33 \
     libssl-v33 \
     libtinyxml2-v33 \

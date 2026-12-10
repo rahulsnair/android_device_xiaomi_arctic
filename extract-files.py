@@ -271,12 +271,8 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup().replace_needed('libui.so', 'libui-v33.so'),
     # BoringSSL: struct layouts changed since v33 (ASN1_ITEM 56 -> 48 bytes; the stock keymaster/
     # keymint libs and hostapd/wpa_supplicant build their own ASN.1 templates): every stock user
-    # gets the v33 libcrypto/libssl. The vendor boringssl_self_test too: it self-tests (and flags
-    # as tested) the libcrypto the vendor uses, and with no A16 user left A16's is not installed
-    # (missing lib = reboot_on_failure at early-init)
+    # gets the v33 libcrypto/libssl
     (
-        'vendor/bin/boringssl_self_test32',
-        'vendor/bin/boringssl_self_test64',
         'odm/lib/liboemcrypto.so',
         'odm/lib64/liboemcrypto.so',
         'vendor/lib/libteec.so',
@@ -680,9 +676,6 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('href="sprd_audio_policy_engine_criteria.xml"', 'href="/odm/etc/sprd_audio_policy_engine_criteria_mi.xml"')
         .regex_replace('href="audio_policy_engine_stream_volumes.xml"', 'href="/odm/etc/audio_policy_engine_stream_volumes_mi.xml"')
         .regex_replace('href="audio_policy_engine_default_stream_volumes.xml"', 'href="/odm/etc/audio_policy_engine_default_stream_volumes_mi.xml"'),
-    'vendor/etc/init/boringssl_self_test.arctic.rc': add_user_root(
-        'boringssl_self_test32_vendor', 'boringssl_self_test64_vendor'
-    ),
     # The stock CameraX extensions jar is installed as ...impl.unisoc.jar: AOSP's sample
     # androidx.camera.extensions.impl module owns the stock path
     'vendor/etc/permissions/unisoc.camerax.extensions.xml': blob_fixup()

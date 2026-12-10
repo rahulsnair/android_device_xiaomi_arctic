@@ -8,8 +8,7 @@ soong_namespace {
 
 // Not installed; only drops the AOSP/Lineage base vendor modules
 // below from the product (make honours LOCAL_OVERRIDES_MODULES of ETC modules). The stock vendor
-// has its own A13 build of each of these (or nothing at that path; boringssl_self_test_vendor:
-// the stock 32/64-bit binaries, which test the stock libcrypto the stock blobs use).
+// has its own A13 build of each of these (or nothing at that path).
 // Modules whose stock file the blobs replace under the AOSP name are not listed:
 // overriding them would drop the stock file.
 prebuilt_etc {
@@ -18,7 +17,6 @@ prebuilt_etc {
     vendor: true,
     installable: false,
     overrides: [
-        "boringssl_self_test_vendor",
         "com.android.hardware.cas",
         "filterPowerSupplyEvents.o",
         "gralloc.default",

@@ -15,8 +15,6 @@ vendor/app/UASetting/UASetting.apk;PRESIGNED;SKIPAPKCHECKS|c9c12d9edf9c1ef2a3985
 # vendor/bin
 vendor/bin/MI_IC|7244f717dc25758f75f3699e9230e5176ce4d0dc
 vendor/bin/MI_RIC|3171c64840bd67c50b94e92b0afa93fbde7cc560
-vendor/bin/boringssl_self_test32|74db2d2eddbc2e1d3644507f11086e9ba05627da
-vendor/bin/boringssl_self_test64|4a698a09c9eaca5013975a8f062fcb2ba11ffd43
 vendor/bin/cam_als_tool|9ff71e921e564fe3e41fb8e79da146d0dbb6addf
 vendor/bin/charge|6a893df6ed08f6abd653198edd79622c9253c6b1
 vendor/bin/charged|fc93420c2d0e070f606773d5170ef29ec8cd33e0
@@ -288,7 +286,6 @@ vendor/etc/init/android.hardware.security.keymint@2.0-unisoc.service.trusty.rc|3
 vendor/etc/init/android.hardware.wifi.hostapd-service.rc|26c43d4e7f78acebf40c0be95d845ecdedb5eb38
 vendor/etc/init/android.hardware.wifi.supplicant-service.rc|aafd0b5ee666f1621abebf520c879f87cbb864a3
 vendor/etc/init/android.hardware.wifi@1.0-service.rc|9a3dae9fae49a721d329aea450aa69ad93805ca7
-vendor/etc/init/boringssl_self_test.rc:vendor/etc/init/boringssl_self_test.arctic.rc|2bdb4653416c63baaf04589ddb4116d291b50615
 vendor/etc/init/charge.rc|1101cb13dbfd4da2e274b52dc2bbe47b1417a3d8
 vendor/etc/init/charged.rc|b4b21272d0c8d63b5a16dac315a0c538da1fbf7b
 vendor/etc/init/cit.rc|58ca306517865bc25da906e7a3423ca21b95fb5f

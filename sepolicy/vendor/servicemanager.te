@@ -6,9 +6,6 @@
 allow servicemanager charge_logger:dir search;
 allow servicemanager charge_logger:file { open read };
 allow servicemanager charge_logger:process getattr;
-allow servicemanager hal_miface_default:dir search;
-allow servicemanager hal_miface_default:file { open read };
-allow servicemanager hal_miface_default:process getattr;
 allow servicemanager hal_misight_default:dir search;
 allow servicemanager hal_misight_default:file { open read };
 allow servicemanager hal_misight_default:process getattr;

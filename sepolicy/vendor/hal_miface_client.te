@@ -1,8 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-binder_call(hal_miface_client, hal_miface_server)
-
-allow hal_miface_client hal_miface_service:service_manager find;

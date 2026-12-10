@@ -58,7 +58,6 @@ libDefog	libDefog_arctic
 libDispatchAdap	libDispatchAdap_arctic
 libDualCam_OnliCalib	libDualCam_OnliCalib_arctic
 libFaceDetectV3_SDK	libFaceDetectV3_SDK_arctic
-libFaceUnlock	libFaceUnlock_arctic
 libGLES_mali	libGLES_mali_arctic
 libMFNR_OCL	libMFNR_OCL_arctic
 libMNN	libMNN_arctic
@@ -211,7 +210,6 @@ libmfnr6_2	libmfnr6_2_arctic
 libmfnr_SD	libmfnr_SD_arctic
 libmiXmlParser	libmiXmlParser_arctic
 libmi_dspp	libmi_dspp_arctic
-libmiface	libmiface_arctic
 libmis6_legacyap	libmis6_legacyap_arctic
 libmisight	libmisight_arctic
 libmisoundfx_hidl_ext	libmisoundfx_hidl_ext_arctic

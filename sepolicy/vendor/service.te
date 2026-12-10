@@ -18,5 +18,4 @@ type vendor_hal_citsensorservice_xiaomi_service, hal_service_type, protected_ser
 type hal_mtdservice_service, hal_service_type, protected_service, service_manager_type, vendor_service;
 type hal_mlipay_service, hal_service_type, service_manager_type, vendor_service;
 type hal_mrm_service, hal_service_type, service_manager_type, vendor_service;
-type hal_miface_service, hal_service_type, protected_service, service_manager_type, vendor_service;
 type hal_miweaver_service, hal_service_type, service_manager_type, vendor_service;

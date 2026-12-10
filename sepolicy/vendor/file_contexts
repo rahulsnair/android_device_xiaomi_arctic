@@ -4,7 +4,6 @@
 /(odm|vendor|system/vendor)/bin/init_thh u:object_r:hal_mtdservice_default_exec:s0
 /(odm|vendor|system/vendor)/bin/mlipayd_trusty u:object_r:hal_mlipay_default_exec:s0
 /(odm|vendor|system/vendor)/bin/mtd_trusty u:object_r:hal_mtdservice_default_exec:s0
-/(vendor|odm)/bin/hw/mifaced u:object_r:hal_miface_default_exec:s0
 /(vendor|system/vendor)/bin/MI_IC u:object_r:mi_ic_exec:s0
 /(vendor|system/vendor)/bin/MI_RIC u:object_r:mi_ric_exec:s0
 /(vendor|system/vendor)/bin/charge_logger u:object_r:charge_logger_exec:s0

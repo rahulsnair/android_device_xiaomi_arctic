@@ -2,6 +2,8 @@
 # the ones nothing on this device uses (generated from the stock dump, sha1-pinned).
 # lib/bin ELFs: shared_libs from DT_NEEDED (A16 vendor variants of the former VNDK libs).
 # <name>-v33.so: stock copy of an AOSP lib kept for its stock users (extract-files.py).
+# framework/*.jar unpinned: the build stores the dex_import jar uncompressed, so an
+# installed copy differs from stock in zip compression only.
 
 # vendor
 vendor/libnfc-nxp_RF.conf|b4bba9a47fa095bcc24d0e30934a52dc812145fd
@@ -6101,7 +6103,7 @@ vendor/firmware/p25a_tr_sc820cs_f_i_normal/whatsapp_prv0/TRG_YUV_PRECDN_24606.bi
 vendor/firmware/p25a_tr_sc820cs_f_i_normal/whatsapp_prv1/BLC_16386.bin|722d6be231286c7c876ba1e6bde26061482051f9
 
 # vendor/framework
-vendor/framework/androidx.camera.extensions.impl.jar:vendor/framework/androidx.camera.extensions.impl.unisoc.jar|ddc885ea4457b390f9b92292e04ac81da4bb532c
+vendor/framework/androidx.camera.extensions.impl.jar:vendor/framework/androidx.camera.extensions.impl.unisoc.jar
 
 # vendor/lib
 vendor/lib/a2dpoffload.so|4cdc6a96635be6642ea645a71150dfd6ff99c011

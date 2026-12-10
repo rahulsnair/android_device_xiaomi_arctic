@@ -1,0 +1,20 @@
+SPDX-FileCopyrightText: The LineageOS Project
+SPDX-License-Identifier: Apache-2.0
+
+minSdkVersion 29: the jar has no manifest, and smali needs API >= 29 to keep the dex's
+hidden API flags. A separate patch: apktool decodes any copy of the jar as 28, so this one
+never reverses and an already patched jar still gets the smali patch reversed and reapplied.
+
+diff --git a/apktool.yml b/apktool.yml
+index c1a384b..87fd233 100644
+--- a/apktool.yml
++++ b/apktool.yml
+@@ -5,7 +5,7 @@ usesFramework:
+   ids:
+   tag: null
+ sdkInfo:
+-  minSdkVersion: 28
++  minSdkVersion: 29
+ packageInfo:
+   forcedPackageId: null
+   renameManifestPackage: null

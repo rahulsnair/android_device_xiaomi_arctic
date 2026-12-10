@@ -3,22 +3,7 @@ SPDX-License-Identifier: Apache-2.0
 
 com.android.internal.telephony.UniFrameworkTelephonyManager is a Unisoc framework addition that
 Lineage does not have: make RadioInteractorUtils.startUpdateState a no-op.
-minSdkVersion 29: the jar has no manifest, and smali needs API >= 29 to keep the dex's
-hidden API flags.
 
-diff --git a/apktool.yml b/apktool.yml
-index c1a384b..87fd233 100644
---- a/apktool.yml
-+++ b/apktool.yml
-@@ -5,7 +5,7 @@ usesFramework:
-   ids:
-   tag: null
- sdkInfo:
--  minSdkVersion: 28
-+  minSdkVersion: 29
- packageInfo:
-   forcedPackageId: null
-   renameManifestPackage: null
 diff --git a/smali/com/android/unisoc/telephony/RadioInteractorUtils.smali b/smali/com/android/unisoc/telephony/RadioInteractorUtils.smali
 index 3ddbb3b..970f4dd 100644
 --- a/smali/com/android/unisoc/telephony/RadioInteractorUtils.smali

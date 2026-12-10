@@ -7,10 +7,10 @@
 vendor/libnfc-nxp_RF.conf|b4bba9a47fa095bcc24d0e30934a52dc812145fd
 
 # vendor/app/ProxyNFwLocation
-vendor/app/ProxyNFwLocation/ProxyNFwLocation.apk;PRESIGNED;SKIPAPKCHECKS|e4160688f1fb9cf93260a3780f204c200228c3fa
+vendor/app/ProxyNFwLocation/ProxyNFwLocation.apk;PRESIGNED|e4160688f1fb9cf93260a3780f204c200228c3fa
 
 # vendor/app/UASetting
-vendor/app/UASetting/UASetting.apk;PRESIGNED;SKIPAPKCHECKS|c9c12d9edf9c1ef2a398576cd9e7c467f4100427
+vendor/app/UASetting/UASetting.apk;PRESIGNED|c9c12d9edf9c1ef2a398576cd9e7c467f4100427
 
 # vendor/bin
 vendor/bin/MI_IC|7244f717dc25758f75f3699e9230e5176ce4d0dc

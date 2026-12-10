@@ -4,8 +4,9 @@
 #
 # Redmi A7 Pro / POCO C81 (Pro): arctic, Unisoc T7250 (ums9230 / qogirl6).
 # Layout: vendor/odm from stock OS3.0.5.0.WBVINXM blobs; kernel, modules, dtbo, vendor_dlkm and
-# system_dlkm built from source; vendor_boot built with Lineage recovery. Built: boot, init_boot, vendor_boot, dtbo, system, system_ext, product, vendor,
-# odm, vendor_dlkm, system_dlkm, vbmeta and our chained vbmeta_* images (all in the OTA).
+# system_dlkm built from source; vendor_boot built with Lineage recovery. Built: boot, init_boot,
+# vendor_boot, dtbo, system, system_ext, product, vendor, odm, vendor_dlkm, system_dlkm, vbmeta and
+# our chained vbmeta_* images (all in the OTA except the top vbmeta, see BoardConfig.mk).
 
 DEVICE_PATH := device/xiaomi/arctic
 
@@ -124,7 +125,7 @@ PRODUCT_PACKAGES += \
 TARGET_SCREEN_HEIGHT := 1600
 TARGET_SCREEN_WIDTH := 720
 
-# Overlays (RRO): added from first-boot findings
+# Overlays (RRO)
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
 # Stock device config (HyperOS product overlays): display cutout, corners, status bar, auto-brightness
@@ -203,12 +204,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vndservice
 
-# Stock vendor_dlkm module loading config + bootmode load lists (init.insmod.sh reads these via
-# /vendor/lib/modules -> /vendor_dlkm/lib/modules; kernel.mk generates modules.load/dep/alias/softdep).
 # Display: stock product brightness map + high-brightness mode (product wins over vendor)
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/displayconfig/display_id_4619827259835644672.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/displayconfig/display_id_4619827259835644672.xml
 
+# Stock vendor_dlkm module loading config + bootmode load lists (init.insmod.sh reads these via
+# /vendor/lib/modules -> /vendor_dlkm/lib/modules; kernel.mk generates modules.load/dep/alias/softdep).
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/modules/init.insmod.cfg:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/init.insmod.cfg \
     $(DEVICE_PATH)/configs/modules/modules.load.cali:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.load.cali \

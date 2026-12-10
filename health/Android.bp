@@ -7,9 +7,8 @@
 // /sys/class/power_supply) without the charger mode. Off-mode charging is the stock Unisoc
 // /vendor/bin/charge (charge.rc), as on stock, where the health HAL's charger service is disabled.
 //
-// Linked statically apart from LLNDK libraries: the stock vendor loads libbase, libutils,
-// libcutils, libhidlbase and libc++ from the VNDK v33 APEX, and an A16 vendor variant of any of
-// them installed into /vendor/lib* would be found first by every stock blob.
+// Linked statically apart from LLNDK libraries: /vendor/lib* holds the libraries the stock A13
+// blobs share (some of them v33 copies), so the source-built HALs depend on none of them.
 cc_binary {
     name: "android.hardware.health-service.arctic",
     vendor: true,

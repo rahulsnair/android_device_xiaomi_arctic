@@ -70,7 +70,6 @@ lib_fixups: lib_fixups_user_type = {
 # A16 builds no longer export.
 # libbase: WriteStringToFd, Trim, Basename, Join<vector<string>, char>
 libbase_v33 = ('libbase.so', 'libbase-v33.so')
-# libui: GraphicBufferMapper::lock / unlock (old signatures)
 
 blob_fixups: blob_fixups_user_type = {
     (
@@ -397,7 +396,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor.rpmbproxy', 'vendor.nsproxy', 'vendor.prodproxy', 'vendor.teensproxy'
     ),
 }  # fmt: skip
-
 
 
 def add_v33_fixups(fixups: blob_fixups_user_type):

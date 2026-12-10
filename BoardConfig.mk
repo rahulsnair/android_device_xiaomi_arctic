@@ -240,7 +240,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     chipone_icnl9916x_spi_ts.ko \
     musb_hdrc.ko \
     musb_sprd.ko \
-    cpufreq_userspace.ko \
     sprd_cp_dvfs.ko \
     agdsp_pd.ko \
     audio-dsp-dump.ko \

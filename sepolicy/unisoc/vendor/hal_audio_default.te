@@ -38,3 +38,6 @@ allow hal_audio_default ufs_device:blk_file { open read };
 allow hal_audio_default userdata_block_device:blk_file { open read };
 allow hal_audio_default vendor_audio_data_file:dir rw_dir_perms;
 allow hal_audio_default vendor_audio_data_file:file create_file_perms;
+
+# The AOSP audio service rc grants SYS_NICE (RT priority for the audio threads)
+allow hal_audio_default self:capability sys_nice;

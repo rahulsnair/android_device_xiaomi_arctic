@@ -1,23 +1,153 @@
 # Stock odm files of OS3.0.5.0.WBVINXM, except the files the build makes itself and
-# the ones nothing on this device uses.
+# the ones nothing on this device uses (generated from the stock dump, sha1-pinned).
 # lib/bin ELFs: shared_libs from DT_NEEDED (A16 vendor variants of the former VNDK libs).
-# Symlinks, apk/jar/apex/VINTF/other ELFs: blob-extra-odm.txt.
+# <name>-v33.so: stock copy of an AOSP lib kept for its stock users (extract-files.py).
 
-# odm/bin/fm_tools
-odm/bin/fm_tools;MODULE_SUFFIX=_arctic_odm|8013a444382ce017eb60775ce5283b891c02bc3a
+# odm/bin
+odm/bin/fm_tools|8013a444382ce017eb60775ce5283b891c02bc3a
+odm/bin/mlipayd_trusty;DISABLE_CHECKELF|0d1d0bc85de61efd6fc12b7dbb9b1a0d5a9b42b3
+odm/bin/mrmd_trusty|0c3eedf1cab4ebd6d72994b3d837c18e8b9f8dc0
 
 # odm/bin/hw
-odm/bin/hw/android.hardware.weaver;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|ced870bbf330b125ae52517522dbae50e20c3a5f
-odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|ced73374a375bc83b3e6f6b6da4994d50ae8df6f
+odm/bin/hw/android.hardware.weaver;DISABLE_CHECKELF|ced870bbf330b125ae52517522dbae50e20c3a5f
+odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl;DISABLE_CHECKELF|ced73374a375bc83b3e6f6b6da4994d50ae8df6f
 
-# odm/bin/mlipayd_trusty
-odm/bin/mlipayd_trusty;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|0d1d0bc85de61efd6fc12b7dbb9b1a0d5a9b42b3
-
-# odm/bin/mrmd_trusty
-odm/bin/mrmd_trusty;MODULE_SUFFIX=_arctic_odm|0c3eedf1cab4ebd6d72994b3d837c18e8b9f8dc0
-
-# odm/etc/NOTICE_GPL.html.gz
+# odm/etc
 odm/etc/NOTICE_GPL.html.gz|e0338c48664b1d730c39aeba83fca9d6ef039b56
+odm/etc/audio_pcm.xml|7473bd74bfb9b6856bddd51397af0f6e15c961f2
+odm/etc/audio_policy_configuration.xml|2c03880ebf2f2b55f799899d525d0573b8eca007
+odm/etc/audio_policy_configuration_a2dp_offload_disabled.xml|f539a95c490e03e538d411001410a065225901ba
+odm/etc/audio_policy_engine_configuration.xml|15d9d809aef05f49213eb4191ce40011a847cac2
+odm/etc/audio_policy_engine_configuration_mi.xml|99429149e720cacb8f4b3e0af2c7d78e91d491f0
+odm/etc/audio_policy_engine_configuration_non_phone.xml|65a63c08d928cec419d37567e7b03d72171f92f7
+odm/etc/audio_policy_engine_criterion_types.xml|c72efd88fe62bcdbeea4d48a4f34d706dff8aacc
+odm/etc/audio_policy_engine_default_stream_volumes.xml|3ba5e228ab2e79fd4b3062fc16fbe498cd94bcde
+odm/etc/audio_policy_engine_default_stream_volumes_mi.xml|3b0833a2aaed2f7ffcdec2dc01d54c27d2b8e129
+odm/etc/audio_policy_engine_product_strategies.xml|10f112a2daedec26e0d1632f2721901ca9a6693a
+odm/etc/audio_policy_engine_stream_volumes.xml|5f83358effb79c11f67345c59c3c027be3a7a423
+odm/etc/audio_policy_engine_stream_volumes_mi.xml|a729df1a494b60cc8754eb723a46d379b9bb53c1
+odm/etc/audio_policy_engine_stream_volumes_non_phone.xml|aabb154b1cec8cc295a6c3e2236a4ef18cca01f3
+odm/etc/audio_reg_diagnose.xml|8880d1ccb1b6dd3bd8552be85f993cc4737ffe96
+odm/etc/audio_route.xml|8ea0ce8be42bf6d95cd33a71e43f702e7e53cc70
+odm/etc/device_info_qr_config.yml|dcd37604c11b0e42b4c636b6483f01d737e2a424
+odm/etc/media_codecs_c2_secure.xml|dbc9cc7814f302bddd28e47ca9cae34f3dcf2dce
+odm/etc/media_codecs_performance_c2_secure.xml|761881890725fd5e9159e0349d410b7d23a4d6d4
+odm/etc/p25aae_eea_build.prop|5d127094f25ab5ca89dbd37c91205fcfff22d3b5
+odm/etc/p25aae_global_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
+odm/etc/p25aae_global_dc_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
+odm/etc/p25aae_lm_cr_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
+odm/etc/p25aae_mx_telcel_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
+odm/etc/p25aae_ss_eea_build.prop|5d127094f25ab5ca89dbd37c91205fcfff22d3b5
+odm/etc/p25aae_ss_global_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
+odm/etc/p25aae_ss_global_dc_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
+odm/etc/p25aae_ss_lm_cr_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
+odm/etc/p25aae_ss_mx_telcel_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
+odm/etc/p25aae_ss_tr_build.prop|9b9cc340dd392e91527ae165ab27b08111dfa3a3
+odm/etc/p25aae_tr_build.prop|9b9cc340dd392e91527ae165ab27b08111dfa3a3
+odm/etc/p25aaep_eea_build.prop|59b1764dbaef4d1fec4e4494a73c47abe7b6c98d
+odm/etc/p25aaep_global_build.prop|4a96f7b93ed85979f4d99d08cbfc0e8c8fcf64bc
+odm/etc/p25aaep_ss_eea_build.prop|59b1764dbaef4d1fec4e4494a73c47abe7b6c98d
+odm/etc/p25aaep_ss_global_build.prop|4a96f7b93ed85979f4d99d08cbfc0e8c8fcf64bc
+odm/etc/p25agl_global_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
+odm/etc/p25agl_global_dc_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
+odm/etc/p25agl_global_watu_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
+odm/etc/p25agl_id_build.prop|6ba1e7027db6f1c644a7c3c061864383d88cb509
+odm/etc/p25agl_ru_build.prop|672084296d8166a17b673eb68b1167ff244b4a7e
+odm/etc/p25agl_ss_global_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
+odm/etc/p25agl_ss_global_dc_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
+odm/etc/p25agl_ss_global_watu_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
+odm/etc/p25agl_ss_id_build.prop|6ba1e7027db6f1c644a7c3c061864383d88cb509
+odm/etc/p25agl_ss_ru_build.prop|672084296d8166a17b673eb68b1167ff244b4a7e
+odm/etc/p25aglp_eea_build.prop|2ab72b6cc0f5fc470e44f2d65452b59cedd9dd6d
+odm/etc/p25aglp_global_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
+odm/etc/p25aglp_global_dc_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
+odm/etc/p25aglp_global_watu_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
+odm/etc/p25aglp_id_build.prop|44388238bd8a46863d4f6131a0b4b6bc33d17cb8
+odm/etc/p25aglp_ru_build.prop|4b9bc3c56d135b2327f62c879aa6d441bfcd41b1
+odm/etc/p25aglp_ss_eea_build.prop|2ab72b6cc0f5fc470e44f2d65452b59cedd9dd6d
+odm/etc/p25aglp_ss_global_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
+odm/etc/p25aglp_ss_global_dc_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
+odm/etc/p25aglp_ss_global_watu_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
+odm/etc/p25aglp_ss_id_build.prop|44388238bd8a46863d4f6131a0b4b6bc33d17cb8
+odm/etc/p25aglp_ss_ru_build.prop|4b9bc3c56d135b2327f62c879aa6d441bfcd41b1
+odm/etc/p25aglp_ss_tr_build.prop|5595fc951f8a6e5a11566b310d03384909508876
+odm/etc/p25aglp_tr_build.prop|5595fc951f8a6e5a11566b310d03384909508876
+odm/etc/p25ain_in_build.prop|c4e2c67d17a35ace1301b37a82e14d882d67db7f
+odm/etc/p25ain_ss_in_build.prop|c4e2c67d17a35ace1301b37a82e14d882d67db7f
+odm/etc/p25ainp_in_build.prop|f330f053fe93e4c36fad87d6c8fb4721d903c2ef
+odm/etc/p25ainp_ss_in_build.prop|f330f053fe93e4c36fad87d6c8fb4721d903c2ef
+odm/etc/p25ala_global_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
+odm/etc/p25ala_global_dc_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
+odm/etc/p25ala_lm_cr_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
+odm/etc/p25ala_mx_telcel_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
+odm/etc/p25ala_ss_global_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
+odm/etc/p25ala_ss_global_dc_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
+odm/etc/p25ala_ss_lm_cr_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
+odm/etc/p25ala_ss_mx_telcel_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
+odm/etc/p25alap_global_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
+odm/etc/p25alap_global_dc_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
+odm/etc/p25alap_lm_cr_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
+odm/etc/p25alap_mx_telcel_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
+odm/etc/p25alap_ss_global_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
+odm/etc/p25alap_ss_global_dc_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
+odm/etc/p25alap_ss_lm_cr_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
+odm/etc/p25alap_ss_mx_telcel_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
+odm/etc/scene_temp.xml|bd60171af3d96ff9095fa5fce425b57a54eba144
+odm/etc/sensor_config.xml|e6ce1202b63c09a1f8b1f5488eea1476522dd78d
+odm/etc/setting.xml|c8c937aa940c1ebef8014f00c925116c4c7da269
+odm/etc/sprd_audio_policy_engine_criteria.xml|89c8b05c3848cfc3da273e2556d862a6eaf3aff5
+odm/etc/sprd_audio_policy_engine_criteria_mi.xml|89c8b05c3848cfc3da273e2556d862a6eaf3aff5
+odm/etc/thermal-camera.conf|986090ea6d6797347877c98996d24ed1eb3ac927
+odm/etc/thermal-cclassvideo.conf|b89e7f3b50ceb24956daafd3716302956bf5027c
+odm/etc/thermal-cgame.conf|6f39ce05efe9b901c3633322f042adac5de3078a
+odm/etc/thermal-chg-only.conf|2bcf54c587067d119c4b65d02833d6fc33417678
+odm/etc/thermal-class0.conf|ac58b70c8e7ec5013135450131af5d401bed4f11
+odm/etc/thermal-demo.conf|c5f0d2264cd9bf0fb282222ee7331d1456811453
+odm/etc/thermal-hp-mgame.conf|e0d8efdcdee576495c26bcdcdf56a30b38f2e225
+odm/etc/thermal-hp-normal.conf|c5637b9febfdced1aa82120ab181b88787a08e3e
+odm/etc/thermal-huanji.conf|8728d102ea2dbd8dd18eccc547c28ad4b0fb0b86
+odm/etc/thermal-in-camera.conf|f797c83d95b8983ada90a2f46ce8420cdb1b669d
+odm/etc/thermal-in-cclassvideo.conf|5e8b091d18e189f36a7290128c6df7150bab8742
+odm/etc/thermal-in-cgame.conf|59333ae79ad7c9b45a7ee924d37634baa8b9ca0d
+odm/etc/thermal-in-chg-only.conf|8b8b2e5088637181c6e5b52e0860f86af611d1d9
+odm/etc/thermal-in-class0.conf|7e757ba2a9da01ab88e6973feb2224f9fd518172
+odm/etc/thermal-in-demo-camera.conf|7d5f8d848bff3e10735ac65ab2f2eaa8c5c6baf4
+odm/etc/thermal-in-demo-cclassvideo.conf|3b8bf170875f2903802729895522a07983a708ba
+odm/etc/thermal-in-demo-cgame.conf|100b5b29135fc4afe9bb08d8b8ccd3e99c788429
+odm/etc/thermal-in-demo-chg-only.conf|8b8b2e5088637181c6e5b52e0860f86af611d1d9
+odm/etc/thermal-in-demo-class0.conf|9024c2b7bc76d72a0b88aad7acc32055941d7688
+odm/etc/thermal-in-demo-demo.conf|1a3b1d4bcccc1ed33c1f369953fd48da6709c898
+odm/etc/thermal-in-demo-hp-mgame.conf|71e6abf77b115b1b087b935329131542f1101461
+odm/etc/thermal-in-demo-hp-normal.conf|e777c54b7b4123d44fb98a0f5369d1c75792fa6e
+odm/etc/thermal-in-demo-huanji.conf|4fd77fc1ca6a3ca2cb1061d20dc173e692929d6f
+odm/etc/thermal-in-demo-mgame.conf|40d7d29f1f97675c52c186595f63af1bbc566eb6
+odm/etc/thermal-in-demo-navigation.conf|36a24be1672fe558f683d37f4d2530b11b5580b0
+odm/etc/thermal-in-demo-nolimits.conf|32caa9d2863a4c364ad649c2543a8885c7b69749
+odm/etc/thermal-in-demo-normal.conf|76638832eda4ff8e915b851b30a8ba71c87af51c
+odm/etc/thermal-in-demo-phone.conf|e18918f70674d4913357eaa1ab3a9ac371fbd166
+odm/etc/thermal-in-demo-tgame.conf|5fb708f507bc5c7556746582e946a6ef7ca16a28
+odm/etc/thermal-in-demo-videochat.conf|04b3e6b91a21333d5b5eee82535eac03f3d39f7d
+odm/etc/thermal-in-hp-mgame.conf|121ddfbc2b96b0a00efe650571f131efa717308b
+odm/etc/thermal-in-hp-normal.conf|5d7e20ea81e8749e6c7d3f3b499794fd8591a04a
+odm/etc/thermal-in-huanji.conf|0a19ae24a8155f84447a97e1a23cc370df4f7f40
+odm/etc/thermal-in-mgame.conf|0562d8e84ecedf5a76b85d1e7f13bcf09a10badd
+odm/etc/thermal-in-navigation.conf|a3ee64a5febd91112ebdc97e28f1f3130deeff36
+odm/etc/thermal-in-nolimits.conf|138ed894bdb34906f767dd9f20c8a56d9d57bbdb
+odm/etc/thermal-in-normal.conf|b949aef28dc6d987f2bcc68eeb5874a1e0486f8f
+odm/etc/thermal-in-phone.conf|83d8cf6a2ab57f2f5797f9aed124c10c9d2b4020
+odm/etc/thermal-in-tgame.conf|29095b1b7f6eab5750ae0d35ab5289b726c3bd3c
+odm/etc/thermal-in-video.conf|bac589cd0f38ae70ffc9b191be18f72477bdb8a1
+odm/etc/thermal-livestream.conf|985c9b6d11b1f0f5573ad5aa503a905cc603b656
+odm/etc/thermal-mgame.conf|828b39ff2ee0c72b73ed43847aa456a9d29f2935
+odm/etc/thermal-navigation.conf|9b78f817d4aeafdd4afe0ab13ad700d4cff582a5
+odm/etc/thermal-nolimits.conf|364456ad0916cecafb879a2a286b3911719d4cdd
+odm/etc/thermal-normal.conf|53b06ce1c6461586bc6f77f0093d3a97d982d4db
+odm/etc/thermal-phone.conf|39ac0ad1f50e42081a0d934e49790f1d55f401b2
+odm/etc/thermal-tgame.conf|365a33c2e1d84971a773f05b3d6a7034c39920d6
+odm/etc/thermal-video.conf|734901f46dc7749366adfcbc42ede340de7d5ea3
+odm/etc/thermal-videochat.conf|8d8b5f15a1dcc66e658e3b5e80628dbcfc0bc485
+odm/etc/ueventd.rc|da39a3ee5e6b4b0d3255bfef95601890afd80709
+odm/etc/zoom_config.json|5639a557c43351aeac9e8bdeb70873bc58024241
 
 # odm/etc/ScanStruct
 odm/etc/ScanStruct/SPRD_TAG_AE_RESULT_INFO.txt|3bffc416292851c029b3848376a32d474b548c71
@@ -73,51 +203,6 @@ odm/etc/audio_params/sprd/version2/codec.xml|647ef08fed74beb68bef85e84aaf9ae8271
 odm/etc/audio_params/sprd/version2/cvs.xml|f08d95171a594d10fc05beb3df48d26cc6c904ba
 odm/etc/audio_params/sprd/version2/dsp_vbc.xml|287d6e2cf8db3a5495d899a5d8a893e7fb786cdc
 
-# odm/etc/audio_pcm.xml
-odm/etc/audio_pcm.xml|7473bd74bfb9b6856bddd51397af0f6e15c961f2
-
-# odm/etc/audio_policy_configuration.xml
-odm/etc/audio_policy_configuration.xml|2c03880ebf2f2b55f799899d525d0573b8eca007
-
-# odm/etc/audio_policy_configuration_a2dp_offload_disabled.xml
-odm/etc/audio_policy_configuration_a2dp_offload_disabled.xml|f539a95c490e03e538d411001410a065225901ba
-
-# odm/etc/audio_policy_engine_configuration.xml
-odm/etc/audio_policy_engine_configuration.xml|15d9d809aef05f49213eb4191ce40011a847cac2
-
-# odm/etc/audio_policy_engine_configuration_mi.xml
-odm/etc/audio_policy_engine_configuration_mi.xml|99429149e720cacb8f4b3e0af2c7d78e91d491f0
-
-# odm/etc/audio_policy_engine_configuration_non_phone.xml
-odm/etc/audio_policy_engine_configuration_non_phone.xml|65a63c08d928cec419d37567e7b03d72171f92f7
-
-# odm/etc/audio_policy_engine_criterion_types.xml
-odm/etc/audio_policy_engine_criterion_types.xml|c72efd88fe62bcdbeea4d48a4f34d706dff8aacc
-
-# odm/etc/audio_policy_engine_default_stream_volumes.xml
-odm/etc/audio_policy_engine_default_stream_volumes.xml|3ba5e228ab2e79fd4b3062fc16fbe498cd94bcde
-
-# odm/etc/audio_policy_engine_default_stream_volumes_mi.xml
-odm/etc/audio_policy_engine_default_stream_volumes_mi.xml|3b0833a2aaed2f7ffcdec2dc01d54c27d2b8e129
-
-# odm/etc/audio_policy_engine_product_strategies.xml
-odm/etc/audio_policy_engine_product_strategies.xml|10f112a2daedec26e0d1632f2721901ca9a6693a
-
-# odm/etc/audio_policy_engine_stream_volumes.xml
-odm/etc/audio_policy_engine_stream_volumes.xml|5f83358effb79c11f67345c59c3c027be3a7a423
-
-# odm/etc/audio_policy_engine_stream_volumes_mi.xml
-odm/etc/audio_policy_engine_stream_volumes_mi.xml|a729df1a494b60cc8754eb723a46d379b9bb53c1
-
-# odm/etc/audio_policy_engine_stream_volumes_non_phone.xml
-odm/etc/audio_policy_engine_stream_volumes_non_phone.xml|aabb154b1cec8cc295a6c3e2236a4ef18cca01f3
-
-# odm/etc/audio_reg_diagnose.xml
-odm/etc/audio_reg_diagnose.xml|8880d1ccb1b6dd3bd8552be85f993cc4737ffe96
-
-# odm/etc/audio_route.xml
-odm/etc/audio_route.xml|8ea0ce8be42bf6d95cd33a71e43f702e7e53cc70
-
 # odm/etc/camera
 odm/etc/camera/3rdpool/facebeauty/beautyconfig/arcbeauty_param_config.json|63f9fcbab7f91da0698afd65adda6bcf478b9a9e
 odm/etc/camera/3rdpool/facebeauty/beautyconfig/beauty_config_cn.json|4a877cc25000c811101e3e6624cb15168e73baa0
@@ -132,16 +217,16 @@ odm/etc/camera/3rdpool/facebeauty/style/eyelineblush.cng|f85c3388ab3112ad8963e00
 odm/etc/camera/3rdpool/icontrolnode/xml/morpho_hdr_checker_params_config.xml|c73f6bcded8de71436d0250cec77a316285be1e0
 odm/etc/camera/3rdpool/icontrolnode/xml/sceneDetection.xml|1d3f78cee0b28e6cf51ccca2bd07a80bcdad45bf
 odm/etc/camera/3rdpool/icontrolnode/xml/xiaomiSceneDetection.xml|ee7e5bec32b8bebb33a5cd23afa30f265467deee
-odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/singlebokeh_mecp.bin;EXTRACT_ONLY|3c67140d77cb3c23ad1d07f386eae75871ffc23b
-odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/singlebokeh_mecp_in.bin;EXTRACT_ONLY|b4915c84eb73532affd5e6a2ca845154a61a1da2
+odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/singlebokeh_mecp.bin;MAKE_COPY_RULE_ONLY|3c67140d77cb3c23ad1d07f386eae75871ffc23b
+odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/singlebokeh_mecp_in.bin;MAKE_COPY_RULE_ONLY|b4915c84eb73532affd5e6a2ca845154a61a1da2
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/front/sg_cap_cache|5178359ee411d14c584a1991e5779e5053b90705
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/front/sg_cap_model|3c549d82e2ba2275d2f735c09424ae1cbaac40a2
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/front/sg_cap_policy|7e39b0eaea8675ec4a020d8013daa5f27b3bf913
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/rear/capture_cache|5082c9b3c3112c544502f9dbe35c26337de42132
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/rear/capture_model|e3d212f7f093246f4f2242fa7ce8df6d9066113f
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/rear/capture_policy|a0224652b9c329ada5014220a98dff44adea38b2
-odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/singlebokeh_mecp.bin;EXTRACT_ONLY|3c67140d77cb3c23ad1d07f386eae75871ffc23b
-odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/singlebokeh_mecp_in.bin;EXTRACT_ONLY|b4915c84eb73532affd5e6a2ca845154a61a1da2
+odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/singlebokeh_mecp.bin;MAKE_COPY_RULE_ONLY|3c67140d77cb3c23ad1d07f386eae75871ffc23b
+odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/singlebokeh_mecp_in.bin;MAKE_COPY_RULE_ONLY|b4915c84eb73532affd5e6a2ca845154a61a1da2
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/front/sg_pre_cache|86759e4e52ce0d58235c36019b6bfed8f09bbda3
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/front/sg_pre_model|0ee0dfbe55917e11aaf0c57268672b1d8d19070b
 odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/front/sg_pre_policy|506b08c4216ff155a2c8bc805128275937ee0f60
@@ -245,9 +330,6 @@ odm/etc/camera/3rdpool/videofilter/png/165_C50D.png|0b75b9b07ce3f4c97e5de6893e27
 odm/etc/camera/3rdpool/videofilter/png/166_F50.png|ecba7556bcf3e34b79ace9a2fe9797106e8d5d36
 odm/etc/camera/cameraopt_reclaim.json|2555afec01bcb48c7d5463d372b53840e4f9384a
 odm/etc/camera/profiles/cameraSettingProfiles.xml|c4743f6c0b2df133414825262d03fa8a1e020fca
-
-# odm/etc/device_info_qr_config.yml
-odm/etc/device_info_qr_config.yml|dcd37604c11b0e42b4c636b6483f01d737e2a424
 
 # odm/etc/init
 odm/etc/init/android.hardware.weaver.rc|45abcfe6db9d219fc056e137aac119c294144828
@@ -381,12 +463,6 @@ odm/etc/lwp/Topology/session/Session_Xiaomi_Single_Portrait.json|74b150785686bff
 odm/etc/lwp/Topology/target/board.json|7601fd583f2621f269528cbd6cda0bb7f1db174f
 odm/etc/lwp/Topology/target/common_board.json|7187966bbfbe651a301e85c8df5319434c1a68c0
 
-# odm/etc/media_codecs_c2_secure.xml
-odm/etc/media_codecs_c2_secure.xml|dbc9cc7814f302bddd28e47ca9cae34f3dcf2dce
-
-# odm/etc/media_codecs_performance_c2_secure.xml
-odm/etc/media_codecs_performance_c2_secure.xml|761881890725fd5e9159e0349d410b7d23a4d6d4
-
 # odm/etc/otpdata
 odm/etc/otpdata/input_parameters_values.txt|34aa98567d7b8226177de1fe5fb13969a0e0f112
 odm/etc/otpdata/obj_disc.txt|ba7fd968eb49888863506de97df6ddd2865cc20f
@@ -397,186 +473,6 @@ odm/etc/otpdata/sale_after_input_parameters_values.txt|a97dfecbec55b0ee3e4a8e81c
 odm/etc/otpdata/sell_aft_cali.txt|cca5d39e31b8258f28ffdffd321ed4ddc5640fbb
 odm/etc/otpdata/spw_input_parameters_values.txt|39aba2774ea2e8d0703c0b54a2b450e8446603e1
 odm/etc/otpdata/spw_input_parameters_values_planar.txt|bbf5daac522798dff891b82fc6ff0a6f06d2855f
-
-# odm/etc/p25aae_eea_build.prop
-odm/etc/p25aae_eea_build.prop|5d127094f25ab5ca89dbd37c91205fcfff22d3b5
-
-# odm/etc/p25aae_global_build.prop
-odm/etc/p25aae_global_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
-
-# odm/etc/p25aae_global_dc_build.prop
-odm/etc/p25aae_global_dc_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
-
-# odm/etc/p25aae_lm_cr_build.prop
-odm/etc/p25aae_lm_cr_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
-
-# odm/etc/p25aae_mx_telcel_build.prop
-odm/etc/p25aae_mx_telcel_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
-
-# odm/etc/p25aae_ss_eea_build.prop
-odm/etc/p25aae_ss_eea_build.prop|5d127094f25ab5ca89dbd37c91205fcfff22d3b5
-
-# odm/etc/p25aae_ss_global_build.prop
-odm/etc/p25aae_ss_global_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
-
-# odm/etc/p25aae_ss_global_dc_build.prop
-odm/etc/p25aae_ss_global_dc_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
-
-# odm/etc/p25aae_ss_lm_cr_build.prop
-odm/etc/p25aae_ss_lm_cr_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
-
-# odm/etc/p25aae_ss_mx_telcel_build.prop
-odm/etc/p25aae_ss_mx_telcel_build.prop|c4f63b0946f8cf206e897f57d416632a174802e7
-
-# odm/etc/p25aae_ss_tr_build.prop
-odm/etc/p25aae_ss_tr_build.prop|9b9cc340dd392e91527ae165ab27b08111dfa3a3
-
-# odm/etc/p25aae_tr_build.prop
-odm/etc/p25aae_tr_build.prop|9b9cc340dd392e91527ae165ab27b08111dfa3a3
-
-# odm/etc/p25aaep_eea_build.prop
-odm/etc/p25aaep_eea_build.prop|59b1764dbaef4d1fec4e4494a73c47abe7b6c98d
-
-# odm/etc/p25aaep_global_build.prop
-odm/etc/p25aaep_global_build.prop|4a96f7b93ed85979f4d99d08cbfc0e8c8fcf64bc
-
-# odm/etc/p25aaep_ss_eea_build.prop
-odm/etc/p25aaep_ss_eea_build.prop|59b1764dbaef4d1fec4e4494a73c47abe7b6c98d
-
-# odm/etc/p25aaep_ss_global_build.prop
-odm/etc/p25aaep_ss_global_build.prop|4a96f7b93ed85979f4d99d08cbfc0e8c8fcf64bc
-
-# odm/etc/p25agl_global_build.prop
-odm/etc/p25agl_global_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
-
-# odm/etc/p25agl_global_dc_build.prop
-odm/etc/p25agl_global_dc_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
-
-# odm/etc/p25agl_global_watu_build.prop
-odm/etc/p25agl_global_watu_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
-
-# odm/etc/p25agl_id_build.prop
-odm/etc/p25agl_id_build.prop|6ba1e7027db6f1c644a7c3c061864383d88cb509
-
-# odm/etc/p25agl_ru_build.prop
-odm/etc/p25agl_ru_build.prop|672084296d8166a17b673eb68b1167ff244b4a7e
-
-# odm/etc/p25agl_ss_global_build.prop
-odm/etc/p25agl_ss_global_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
-
-# odm/etc/p25agl_ss_global_dc_build.prop
-odm/etc/p25agl_ss_global_dc_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
-
-# odm/etc/p25agl_ss_global_watu_build.prop
-odm/etc/p25agl_ss_global_watu_build.prop|e2ea6f3b3dd485bb99bcec482384c570ec097d5f
-
-# odm/etc/p25agl_ss_id_build.prop
-odm/etc/p25agl_ss_id_build.prop|6ba1e7027db6f1c644a7c3c061864383d88cb509
-
-# odm/etc/p25agl_ss_ru_build.prop
-odm/etc/p25agl_ss_ru_build.prop|672084296d8166a17b673eb68b1167ff244b4a7e
-
-# odm/etc/p25aglp_eea_build.prop
-odm/etc/p25aglp_eea_build.prop|2ab72b6cc0f5fc470e44f2d65452b59cedd9dd6d
-
-# odm/etc/p25aglp_global_build.prop
-odm/etc/p25aglp_global_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
-
-# odm/etc/p25aglp_global_dc_build.prop
-odm/etc/p25aglp_global_dc_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
-
-# odm/etc/p25aglp_global_watu_build.prop
-odm/etc/p25aglp_global_watu_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
-
-# odm/etc/p25aglp_id_build.prop
-odm/etc/p25aglp_id_build.prop|44388238bd8a46863d4f6131a0b4b6bc33d17cb8
-
-# odm/etc/p25aglp_ru_build.prop
-odm/etc/p25aglp_ru_build.prop|4b9bc3c56d135b2327f62c879aa6d441bfcd41b1
-
-# odm/etc/p25aglp_ss_eea_build.prop
-odm/etc/p25aglp_ss_eea_build.prop|2ab72b6cc0f5fc470e44f2d65452b59cedd9dd6d
-
-# odm/etc/p25aglp_ss_global_build.prop
-odm/etc/p25aglp_ss_global_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
-
-# odm/etc/p25aglp_ss_global_dc_build.prop
-odm/etc/p25aglp_ss_global_dc_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
-
-# odm/etc/p25aglp_ss_global_watu_build.prop
-odm/etc/p25aglp_ss_global_watu_build.prop|04afbd0c59ba154171cc9790c2114c3ff3a6588f
-
-# odm/etc/p25aglp_ss_id_build.prop
-odm/etc/p25aglp_ss_id_build.prop|44388238bd8a46863d4f6131a0b4b6bc33d17cb8
-
-# odm/etc/p25aglp_ss_ru_build.prop
-odm/etc/p25aglp_ss_ru_build.prop|4b9bc3c56d135b2327f62c879aa6d441bfcd41b1
-
-# odm/etc/p25aglp_ss_tr_build.prop
-odm/etc/p25aglp_ss_tr_build.prop|5595fc951f8a6e5a11566b310d03384909508876
-
-# odm/etc/p25aglp_tr_build.prop
-odm/etc/p25aglp_tr_build.prop|5595fc951f8a6e5a11566b310d03384909508876
-
-# odm/etc/p25ain_in_build.prop
-odm/etc/p25ain_in_build.prop|c4e2c67d17a35ace1301b37a82e14d882d67db7f
-
-# odm/etc/p25ain_ss_in_build.prop
-odm/etc/p25ain_ss_in_build.prop|c4e2c67d17a35ace1301b37a82e14d882d67db7f
-
-# odm/etc/p25ainp_in_build.prop
-odm/etc/p25ainp_in_build.prop|f330f053fe93e4c36fad87d6c8fb4721d903c2ef
-
-# odm/etc/p25ainp_ss_in_build.prop
-odm/etc/p25ainp_ss_in_build.prop|f330f053fe93e4c36fad87d6c8fb4721d903c2ef
-
-# odm/etc/p25ala_global_build.prop
-odm/etc/p25ala_global_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
-
-# odm/etc/p25ala_global_dc_build.prop
-odm/etc/p25ala_global_dc_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
-
-# odm/etc/p25ala_lm_cr_build.prop
-odm/etc/p25ala_lm_cr_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
-
-# odm/etc/p25ala_mx_telcel_build.prop
-odm/etc/p25ala_mx_telcel_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
-
-# odm/etc/p25ala_ss_global_build.prop
-odm/etc/p25ala_ss_global_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
-
-# odm/etc/p25ala_ss_global_dc_build.prop
-odm/etc/p25ala_ss_global_dc_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
-
-# odm/etc/p25ala_ss_lm_cr_build.prop
-odm/etc/p25ala_ss_lm_cr_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
-
-# odm/etc/p25ala_ss_mx_telcel_build.prop
-odm/etc/p25ala_ss_mx_telcel_build.prop|dc307e385f8a3cfa5fb8ff0b675ec432d02992f4
-
-# odm/etc/p25alap_global_build.prop
-odm/etc/p25alap_global_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
-
-# odm/etc/p25alap_global_dc_build.prop
-odm/etc/p25alap_global_dc_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
-
-# odm/etc/p25alap_lm_cr_build.prop
-odm/etc/p25alap_lm_cr_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
-
-# odm/etc/p25alap_mx_telcel_build.prop
-odm/etc/p25alap_mx_telcel_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
-
-# odm/etc/p25alap_ss_global_build.prop
-odm/etc/p25alap_ss_global_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
-
-# odm/etc/p25alap_ss_global_dc_build.prop
-odm/etc/p25alap_ss_global_dc_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
-
-# odm/etc/p25alap_ss_lm_cr_build.prop
-odm/etc/p25alap_ss_lm_cr_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
-
-# odm/etc/p25alap_ss_mx_telcel_build.prop
-odm/etc/p25alap_ss_mx_telcel_build.prop|75f3995da3f752ce3968fc3d683ffd42de144488
 
 # odm/etc/permissions
 odm/etc/permissions/android.hardware.camera.flash-autofocus.xml|83b9b06c1ec388e72a5aaa7fea0e38b4bc2e28bc
@@ -614,673 +510,203 @@ odm/etc/permissions/vendor.sprd.hardware.ifaa.xml|d5c865dd8f9b3d12318a30bc986abf
 odm/etc/permissions/vendor.sprd.hardware.soter.xml|0af141871b736d769fc9642d5c3bbeb5a43de732
 odm/etc/permissions/vendor.sprd.hardware.tui.xml|a27e87b7599eb13cdba7e6438a5ada492470ec9f
 
-# odm/etc/scene_temp.xml
-odm/etc/scene_temp.xml|bd60171af3d96ff9095fa5fce425b57a54eba144
-
-# odm/etc/sensor_config.xml
-odm/etc/sensor_config.xml|e6ce1202b63c09a1f8b1f5488eea1476522dd78d
-
-# odm/etc/setting.xml
-odm/etc/setting.xml|c8c937aa940c1ebef8014f00c925116c4c7da269
-
-# odm/etc/sprd_audio_policy_engine_criteria.xml
-odm/etc/sprd_audio_policy_engine_criteria.xml|89c8b05c3848cfc3da273e2556d862a6eaf3aff5
-
-# odm/etc/sprd_audio_policy_engine_criteria_mi.xml
-odm/etc/sprd_audio_policy_engine_criteria_mi.xml|89c8b05c3848cfc3da273e2556d862a6eaf3aff5
-
 # odm/etc/sysconfig
 odm/etc/sysconfig/sku_wifionly/wifionly-component-overrides.xml|1278d1602928cc5a117e686443733559da3c300f
 
-# odm/etc/thermal-camera.conf
-odm/etc/thermal-camera.conf|986090ea6d6797347877c98996d24ed1eb3ac927
-
-# odm/etc/thermal-cclassvideo.conf
-odm/etc/thermal-cclassvideo.conf|b89e7f3b50ceb24956daafd3716302956bf5027c
-
-# odm/etc/thermal-cgame.conf
-odm/etc/thermal-cgame.conf|6f39ce05efe9b901c3633322f042adac5de3078a
-
-# odm/etc/thermal-chg-only.conf
-odm/etc/thermal-chg-only.conf|2bcf54c587067d119c4b65d02833d6fc33417678
-
-# odm/etc/thermal-class0.conf
-odm/etc/thermal-class0.conf|ac58b70c8e7ec5013135450131af5d401bed4f11
-
-# odm/etc/thermal-demo.conf
-odm/etc/thermal-demo.conf|c5f0d2264cd9bf0fb282222ee7331d1456811453
-
-# odm/etc/thermal-hp-mgame.conf
-odm/etc/thermal-hp-mgame.conf|e0d8efdcdee576495c26bcdcdf56a30b38f2e225
-
-# odm/etc/thermal-hp-normal.conf
-odm/etc/thermal-hp-normal.conf|c5637b9febfdced1aa82120ab181b88787a08e3e
-
-# odm/etc/thermal-huanji.conf
-odm/etc/thermal-huanji.conf|8728d102ea2dbd8dd18eccc547c28ad4b0fb0b86
-
-# odm/etc/thermal-in-camera.conf
-odm/etc/thermal-in-camera.conf|f797c83d95b8983ada90a2f46ce8420cdb1b669d
-
-# odm/etc/thermal-in-cclassvideo.conf
-odm/etc/thermal-in-cclassvideo.conf|5e8b091d18e189f36a7290128c6df7150bab8742
-
-# odm/etc/thermal-in-cgame.conf
-odm/etc/thermal-in-cgame.conf|59333ae79ad7c9b45a7ee924d37634baa8b9ca0d
-
-# odm/etc/thermal-in-chg-only.conf
-odm/etc/thermal-in-chg-only.conf|8b8b2e5088637181c6e5b52e0860f86af611d1d9
-
-# odm/etc/thermal-in-class0.conf
-odm/etc/thermal-in-class0.conf|7e757ba2a9da01ab88e6973feb2224f9fd518172
-
-# odm/etc/thermal-in-demo-camera.conf
-odm/etc/thermal-in-demo-camera.conf|7d5f8d848bff3e10735ac65ab2f2eaa8c5c6baf4
-
-# odm/etc/thermal-in-demo-cclassvideo.conf
-odm/etc/thermal-in-demo-cclassvideo.conf|3b8bf170875f2903802729895522a07983a708ba
-
-# odm/etc/thermal-in-demo-cgame.conf
-odm/etc/thermal-in-demo-cgame.conf|100b5b29135fc4afe9bb08d8b8ccd3e99c788429
-
-# odm/etc/thermal-in-demo-chg-only.conf
-odm/etc/thermal-in-demo-chg-only.conf|8b8b2e5088637181c6e5b52e0860f86af611d1d9
-
-# odm/etc/thermal-in-demo-class0.conf
-odm/etc/thermal-in-demo-class0.conf|9024c2b7bc76d72a0b88aad7acc32055941d7688
-
-# odm/etc/thermal-in-demo-demo.conf
-odm/etc/thermal-in-demo-demo.conf|1a3b1d4bcccc1ed33c1f369953fd48da6709c898
-
-# odm/etc/thermal-in-demo-hp-mgame.conf
-odm/etc/thermal-in-demo-hp-mgame.conf|71e6abf77b115b1b087b935329131542f1101461
-
-# odm/etc/thermal-in-demo-hp-normal.conf
-odm/etc/thermal-in-demo-hp-normal.conf|e777c54b7b4123d44fb98a0f5369d1c75792fa6e
-
-# odm/etc/thermal-in-demo-huanji.conf
-odm/etc/thermal-in-demo-huanji.conf|4fd77fc1ca6a3ca2cb1061d20dc173e692929d6f
-
-# odm/etc/thermal-in-demo-mgame.conf
-odm/etc/thermal-in-demo-mgame.conf|40d7d29f1f97675c52c186595f63af1bbc566eb6
-
-# odm/etc/thermal-in-demo-navigation.conf
-odm/etc/thermal-in-demo-navigation.conf|36a24be1672fe558f683d37f4d2530b11b5580b0
-
-# odm/etc/thermal-in-demo-nolimits.conf
-odm/etc/thermal-in-demo-nolimits.conf|32caa9d2863a4c364ad649c2543a8885c7b69749
-
-# odm/etc/thermal-in-demo-normal.conf
-odm/etc/thermal-in-demo-normal.conf|76638832eda4ff8e915b851b30a8ba71c87af51c
-
-# odm/etc/thermal-in-demo-phone.conf
-odm/etc/thermal-in-demo-phone.conf|e18918f70674d4913357eaa1ab3a9ac371fbd166
-
-# odm/etc/thermal-in-demo-tgame.conf
-odm/etc/thermal-in-demo-tgame.conf|5fb708f507bc5c7556746582e946a6ef7ca16a28
-
-# odm/etc/thermal-in-demo-videochat.conf
-odm/etc/thermal-in-demo-videochat.conf|04b3e6b91a21333d5b5eee82535eac03f3d39f7d
-
-# odm/etc/thermal-in-hp-mgame.conf
-odm/etc/thermal-in-hp-mgame.conf|121ddfbc2b96b0a00efe650571f131efa717308b
-
-# odm/etc/thermal-in-hp-normal.conf
-odm/etc/thermal-in-hp-normal.conf|5d7e20ea81e8749e6c7d3f3b499794fd8591a04a
-
-# odm/etc/thermal-in-huanji.conf
-odm/etc/thermal-in-huanji.conf|0a19ae24a8155f84447a97e1a23cc370df4f7f40
-
-# odm/etc/thermal-in-mgame.conf
-odm/etc/thermal-in-mgame.conf|0562d8e84ecedf5a76b85d1e7f13bcf09a10badd
-
-# odm/etc/thermal-in-navigation.conf
-odm/etc/thermal-in-navigation.conf|a3ee64a5febd91112ebdc97e28f1f3130deeff36
-
-# odm/etc/thermal-in-nolimits.conf
-odm/etc/thermal-in-nolimits.conf|138ed894bdb34906f767dd9f20c8a56d9d57bbdb
-
-# odm/etc/thermal-in-normal.conf
-odm/etc/thermal-in-normal.conf|b949aef28dc6d987f2bcc68eeb5874a1e0486f8f
-
-# odm/etc/thermal-in-phone.conf
-odm/etc/thermal-in-phone.conf|83d8cf6a2ab57f2f5797f9aed124c10c9d2b4020
-
-# odm/etc/thermal-in-tgame.conf
-odm/etc/thermal-in-tgame.conf|29095b1b7f6eab5750ae0d35ab5289b726c3bd3c
-
-# odm/etc/thermal-in-video.conf
-odm/etc/thermal-in-video.conf|bac589cd0f38ae70ffc9b191be18f72477bdb8a1
-
-# odm/etc/thermal-livestream.conf
-odm/etc/thermal-livestream.conf|985c9b6d11b1f0f5573ad5aa503a905cc603b656
-
-# odm/etc/thermal-mgame.conf
-odm/etc/thermal-mgame.conf|828b39ff2ee0c72b73ed43847aa456a9d29f2935
-
-# odm/etc/thermal-navigation.conf
-odm/etc/thermal-navigation.conf|9b78f817d4aeafdd4afe0ab13ad700d4cff582a5
-
-# odm/etc/thermal-nolimits.conf
-odm/etc/thermal-nolimits.conf|364456ad0916cecafb879a2a286b3911719d4cdd
-
-# odm/etc/thermal-normal.conf
-odm/etc/thermal-normal.conf|53b06ce1c6461586bc6f77f0093d3a97d982d4db
-
-# odm/etc/thermal-phone.conf
-odm/etc/thermal-phone.conf|39ac0ad1f50e42081a0d934e49790f1d55f401b2
-
-# odm/etc/thermal-tgame.conf
-odm/etc/thermal-tgame.conf|365a33c2e1d84971a773f05b3d6a7034c39920d6
-
-# odm/etc/thermal-video.conf
-odm/etc/thermal-video.conf|734901f46dc7749366adfcbc42ede340de7d5ea3
-
-# odm/etc/thermal-videochat.conf
-odm/etc/thermal-videochat.conf|8d8b5f15a1dcc66e658e3b5e80628dbcfc0bc485
-
-# odm/etc/ueventd.rc
-odm/etc/ueventd.rc|da39a3ee5e6b4b0d3255bfef95601890afd80709
-
 # odm/etc/vintf
-odm/etc/vintf/manifest.xml;EXTRACT_ONLY|08c0f06cdd4b3cc22c30efb388e37a5f5f6ef861
-odm/etc/vintf/manifest/android.hardware.weaver.xml;EXTRACT_ONLY|8059257e1ad54a079f3eef87447fd5ec66a7ab85
-odm/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml;EXTRACT_ONLY|b33073514226901092ebf9a56964708c70a5a688
-odm/etc/vintf/manifest/mrm.xml;EXTRACT_ONLY|8d10d6522e16bb8a5b35a81ab98d1dfbb7f6b086
-odm/etc/vintf/manifest/vendor.xiaomi.sensor.citsensorservice.aidl.xml;EXTRACT_ONLY|2062a2d571436ae7e4b42d2d39c47acfdb3cd83d
-odm/etc/vintf/manifest_p25aae.xml;EXTRACT_ONLY|feffa5fc2f6496fd2c098868fd8362b9d9c10a9f
-odm/etc/vintf/manifest_p25aae_ss.xml;EXTRACT_ONLY|122330c70ba6ee0f82826beae08068fb019f0bab
-odm/etc/vintf/manifest_p25aaep.xml;EXTRACT_ONLY|a5a61860bad51bc33e920f4099f6fe8b83210069
-odm/etc/vintf/manifest_p25aaep_ss.xml;EXTRACT_ONLY|99c208f72d2be3522974a8e631b8a713ede4fad9
-odm/etc/vintf/manifest_p25agl.xml;EXTRACT_ONLY|77d1140dc9b66f66f0a7cc37c1147ef84ceb813d
-odm/etc/vintf/manifest_p25agl_ss.xml;EXTRACT_ONLY|617d7912cce7f3ff5810391cb517502216f77311
-odm/etc/vintf/manifest_p25aglp.xml;EXTRACT_ONLY|823c493167d54f9f90ec6cd6061181f50e6fa1bb
-odm/etc/vintf/manifest_p25aglp_ss.xml;EXTRACT_ONLY|5c42104f19218eac4ee773691592e5ca99bcce79
-odm/etc/vintf/manifest_p25ain.xml;EXTRACT_ONLY|6014740b054ef9579974114807e0766a8394ad57
-odm/etc/vintf/manifest_p25ain_ss.xml;EXTRACT_ONLY|d5a913f10acf7b7ac39d2872f5af0f20565813b4
-odm/etc/vintf/manifest_p25ainp.xml;EXTRACT_ONLY|f89a541959e14dc8eed7edcabfd7c4bf1a23343d
-odm/etc/vintf/manifest_p25ainp_ss.xml;EXTRACT_ONLY|c5892b7fd645b56d3af137fe5000b9d3ef91c405
-odm/etc/vintf/manifest_p25ala.xml;EXTRACT_ONLY|8d8b6155d9c4cc4a52fc432caaeeb8884646c17c
-odm/etc/vintf/manifest_p25ala_ss.xml;EXTRACT_ONLY|435523d5399cf5385bbe581c8e9c1d8e7acf003d
-odm/etc/vintf/manifest_p25alap.xml;EXTRACT_ONLY|3aba5977052498cc4a745173a5333445ccfe79d5
-odm/etc/vintf/manifest_p25alap_ss.xml;EXTRACT_ONLY|fdcccd1f846fa31af89532071e08969c901f8129
-odm/etc/vintf/manifest_wifionly.xml;EXTRACT_ONLY|9e8013d116b9082dc29edc27203641bcdaaf769e
+odm/etc/vintf/manifest.xml|08c0f06cdd4b3cc22c30efb388e37a5f5f6ef861
+odm/etc/vintf/manifest/android.hardware.weaver.xml|8059257e1ad54a079f3eef87447fd5ec66a7ab85
+odm/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml|b33073514226901092ebf9a56964708c70a5a688
+odm/etc/vintf/manifest/mrm.xml|8d10d6522e16bb8a5b35a81ab98d1dfbb7f6b086
+odm/etc/vintf/manifest/vendor.xiaomi.sensor.citsensorservice.aidl.xml|2062a2d571436ae7e4b42d2d39c47acfdb3cd83d
+odm/etc/vintf/manifest_p25aae.xml|feffa5fc2f6496fd2c098868fd8362b9d9c10a9f
+odm/etc/vintf/manifest_p25aae_ss.xml|122330c70ba6ee0f82826beae08068fb019f0bab
+odm/etc/vintf/manifest_p25aaep.xml|a5a61860bad51bc33e920f4099f6fe8b83210069
+odm/etc/vintf/manifest_p25aaep_ss.xml|99c208f72d2be3522974a8e631b8a713ede4fad9
+odm/etc/vintf/manifest_p25agl.xml|77d1140dc9b66f66f0a7cc37c1147ef84ceb813d
+odm/etc/vintf/manifest_p25agl_ss.xml|617d7912cce7f3ff5810391cb517502216f77311
+odm/etc/vintf/manifest_p25aglp.xml|823c493167d54f9f90ec6cd6061181f50e6fa1bb
+odm/etc/vintf/manifest_p25aglp_ss.xml|5c42104f19218eac4ee773691592e5ca99bcce79
+odm/etc/vintf/manifest_p25ain.xml|6014740b054ef9579974114807e0766a8394ad57
+odm/etc/vintf/manifest_p25ain_ss.xml|d5a913f10acf7b7ac39d2872f5af0f20565813b4
+odm/etc/vintf/manifest_p25ainp.xml|f89a541959e14dc8eed7edcabfd7c4bf1a23343d
+odm/etc/vintf/manifest_p25ainp_ss.xml|c5892b7fd645b56d3af137fe5000b9d3ef91c405
+odm/etc/vintf/manifest_p25ala.xml|8d8b6155d9c4cc4a52fc432caaeeb8884646c17c
+odm/etc/vintf/manifest_p25ala_ss.xml|435523d5399cf5385bbe581c8e9c1d8e7acf003d
+odm/etc/vintf/manifest_p25alap.xml|3aba5977052498cc4a745173a5333445ccfe79d5
+odm/etc/vintf/manifest_p25alap_ss.xml|fdcccd1f846fa31af89532071e08969c901f8129
+odm/etc/vintf/manifest_wifionly.xml|9e8013d116b9082dc29edc27203641bcdaaf769e
 
-# odm/etc/zoom_config.json
-odm/etc/zoom_config.json|5639a557c43351aeac9e8bdeb70873bc58024241
-
-# odm/firmware/123af5d1-d6f5-cc54-f78f-a19030b2e76a.elf
+# odm/firmware
 odm/firmware/123af5d1-d6f5-cc54-f78f-a19030b2e76a.elf|b9af183376da7128562e71e5442158e14c7fef1d
-
-# odm/firmware/86f623f6-a299-4dfd-b560-ffd3e5a62c29.elf
 odm/firmware/86f623f6-a299-4dfd-b560-ffd3e5a62c29.elf|9604d72552806f9eaebc33d6aa0c86f74dac69be
-
-# odm/firmware/88ce8e6b-8646-4092-bb78-faf5b55ff4df.elf
 odm/firmware/88ce8e6b-8646-4092-bb78-faf5b55ff4df.elf|185e126046f66a5290601ad4e611a39ae88bf440
-
-# odm/firmware/8aaaf201-2460-0000-7143-fe4f7c823c80.elf
 odm/firmware/8aaaf201-2460-0000-7143-fe4f7c823c80.elf|de45348bb8f729cc240e3a1c5891ec2937ffe97b
-
-# odm/firmware/8aaaf201-2460-0010-aabb-ccdd00000006.elf
 odm/firmware/8aaaf201-2460-0010-aabb-ccdd00000006.elf|492d5f14f6914408b13159d56ee289e84978ebea
-
-# odm/firmware/bt_configure_pskey.ini
 odm/firmware/bt_configure_pskey.ini|eeb06bc0518e86f5ab6ed40b46c40db68fa34f1b
-
-# odm/firmware/bt_configure_rf.ini
 odm/firmware/bt_configure_rf.ini|73a8fd2e6ce5f0977816fbf0be87a28c67b5d795
-
-# odm/firmware/chipone_firmware.bin
 odm/firmware/chipone_firmware.bin|8306faf79c12dde8e33f943532956941385e02c1
+odm/firmware/fm_board_config.ini|8553f8ad54568e358d33da96fa601bb047115adf
+odm/firmware/gatekeeper.elf|29bc30de4e281917dca08b7403d7d58ee47a13be
+odm/firmware/gnssmodem.bin|ae2de203cb49024222ed6756d6039a6e0e6129ad
+odm/firmware/novatek_ts_hx_fw.bin|627939bcfa89252f0690b44931c3fe76cff81584
+odm/firmware/novatek_ts_hx_mp.bin|f1d2a2f0d64e0f28cf40afe1dc1cbb3ca87fbbd9
+odm/firmware/novatek_ts_tianm_fw.bin|0693c550c46fa4f899d1f1bb6865973045de30e6
+odm/firmware/novatek_ts_tianm_mp.bin|471a95a566066196fa39d928fa4949c3952280ce
+odm/firmware/omnivision_ts_truly_fw.img|1562f728e4e21ae280201cdb7197b3d3cb3c01a2
+odm/firmware/regulatory.db|8d9b52a4284e14ce834e93d774864d434683df0c
+odm/firmware/regulatory.db.p7s|02573e779e3f50e18793e014bd0c1b07a5f05253
+odm/firmware/wcn_wifi_driver.conf|649423c822af505585078b9b3793f19becd42764
+odm/firmware/wcnmodem.bin|5dfb36c7abe4d92eb54b07a307539c3e54c3b073
+odm/firmware/widevine.elf|dcce5ad397f4cf3a34eaa8b7acbc8528a4aa8365
+odm/firmware/wifi_board_config.ini|e618251ce46540e15d1b2cd4aa5fe20fea922895
+odm/firmware/xinli_firmware_selftest.img|28a63c16c524527f6641df023e1141ae03556131
 
 # odm/firmware/fingerprint
 odm/firmware/fingerprint/fpctzapp.elf|0a2bcd4f6bcd1b350fcb75775e1f1b2b26444caf
 odm/firmware/fingerprint/goodixfp.elf|ebed9e1f013fa2d3311c30f943cc965c2aea642d
 odm/firmware/fingerprint/silead.elf|cd138ebb351fb8e3aaa69f92d135d2799323bc9b
 
-# odm/firmware/fm_board_config.ini
-odm/firmware/fm_board_config.ini|8553f8ad54568e358d33da96fa601bb047115adf
-
-# odm/firmware/gatekeeper.elf
-odm/firmware/gatekeeper.elf|29bc30de4e281917dca08b7403d7d58ee47a13be
-
-# odm/firmware/gnssmodem.bin
-odm/firmware/gnssmodem.bin|ae2de203cb49024222ed6756d6039a6e0e6129ad
-
-# odm/firmware/novatek_ts_hx_fw.bin
-odm/firmware/novatek_ts_hx_fw.bin|627939bcfa89252f0690b44931c3fe76cff81584
-
-# odm/firmware/novatek_ts_hx_mp.bin
-odm/firmware/novatek_ts_hx_mp.bin|f1d2a2f0d64e0f28cf40afe1dc1cbb3ca87fbbd9
-
-# odm/firmware/novatek_ts_tianm_fw.bin
-odm/firmware/novatek_ts_tianm_fw.bin|0693c550c46fa4f899d1f1bb6865973045de30e6
-
-# odm/firmware/novatek_ts_tianm_mp.bin
-odm/firmware/novatek_ts_tianm_mp.bin|471a95a566066196fa39d928fa4949c3952280ce
-
-# odm/firmware/omnivision_ts_truly_fw.img
-odm/firmware/omnivision_ts_truly_fw.img|1562f728e4e21ae280201cdb7197b3d3cb3c01a2
-
-# odm/firmware/regulatory.db
-odm/firmware/regulatory.db|8d9b52a4284e14ce834e93d774864d434683df0c
-
-# odm/firmware/regulatory.db.p7s
-odm/firmware/regulatory.db.p7s|02573e779e3f50e18793e014bd0c1b07a5f05253
-
-# odm/firmware/wcn_wifi_driver.conf
-odm/firmware/wcn_wifi_driver.conf|649423c822af505585078b9b3793f19becd42764
-
-# odm/firmware/wcnmodem.bin
-odm/firmware/wcnmodem.bin|5dfb36c7abe4d92eb54b07a307539c3e54c3b073
-
-# odm/firmware/widevine.elf
-odm/firmware/widevine.elf|dcce5ad397f4cf3a34eaa8b7acbc8528a4aa8365
-
-# odm/firmware/wifi_board_config.ini
-odm/firmware/wifi_board_config.ini|e618251ce46540e15d1b2cd4aa5fe20fea922895
-
-# odm/firmware/xinli_firmware_selftest.img
-odm/firmware/xinli_firmware_selftest.img|28a63c16c524527f6641df023e1141ae03556131
+# odm/lib
+odm/lib/libMiPhotoFilter.so;DISABLE_CHECKELF|caa240d51b12119e5f1739ddf2712283719678b6
+odm/lib/libSprduniscedec.so|b62b250e25f05b7e80917a991e827c520de52825
+odm/lib/libanc_night.so|884cd9ca545a706c40cf9d66e05b0afb1ef05574
+odm/lib/libanc_single_bokeh.so|0755376714c4b168aea2e1070908cdede664e7e2
+odm/lib/libanc_single_rt_bokeh.so|380dba202ddc8b2b49ace3c7af44d003ec513e02
+odm/lib/libarcsoft_beautyshot.so|6e904a9d771e15e263354de30c6deaf9d7c201a6
+odm/lib/libbt-vendor.so|92305b01ea373d492cfae0467f7601ad8a038abd
+odm/lib/libc++_shared.so|80788710d55e7bbf4018c423370b406b714ae853
+odm/lib/libcam_otp_parser.so|757852e1d44b5b4b6dad6946f28eb788654cac0f
+odm/lib/libcampss_ext.so|685505a8535721f09aa68c59bbd4b4985b561d9a
+odm/lib/libcamsensor.so|79016729bed59e7513df1ddada287a90c23de793
+odm/lib/libcodec2_unisoc_avcdec_secure.so;DISABLE_CHECKELF|b66ce8199999d56dee31b7488a8e18827f6da1ca
+odm/lib/libcodec2_unisoc_avcenc_secure.so;DISABLE_CHECKELF|fe83a02754eadaf9d8f74314cf7f19027a5f974c
+odm/lib/libcodec2_unisoc_hevcdec_secure.so;DISABLE_CHECKELF|23a9745656badc3d65cadefb3251cad4267f0b8b
+odm/lib/libcodec2_unisoc_vp9dec_secure.so;DISABLE_CHECKELF|1db401c36bc2bc1ffa0122201e0e733842d64163
+odm/lib/liblwp3rdnodes.so|72218eff9311f537a30b9ff36f9ddf75d0bb8b6d
+odm/lib/libmialgo_sd.so|291ce3d51517d2ae798af0ecd51db5bd4f57665a
+odm/lib/libmlipay_trusty.so;DISABLE_CHECKELF|c67cbbd69fbe76d3eea595cc115373ef4cd99bfd
+odm/lib/libmorpho_HDSR.so|4b689ee60a99215f98d837292e7c68b61d4ca534
+odm/lib/libmorpho_HdrChecker.so|03b73dfcab782711abe08aeb04dfc721d9e22818
+odm/lib/libmorpho_ImageRefiner.so;DISABLE_CHECKELF|064ee664564aca8e5403edf2b66e31e327b6390f
+odm/lib/libmpbase.so|89cbecf5df0fe3db34da6df64c74fe0bde33e4b3
+odm/lib/liboemcrypto.so;DISABLE_CHECKELF|bc0fcd5eaec4558d582b443c28236f771ea14557
+odm/lib/libomx_avcdec_hw_sprd_secure.so|66c7c6059e32ef3315193fa8981864a7f82f2d0a
+odm/lib/libomx_avcenc_hw_sprd_secure.so|724267207e9006ecd0e633bec0a8cce075869bb3
+odm/lib/libomx_hevcdec_hw_sprd_secure.so|8cb71946be687affb279be665f6fc88914032034
+odm/lib/libomx_vp9dec_hw_sprd_secure.so|1f3167895e1e78a6b40565d9eae69fd997194809
+odm/lib/libotp_gc5035_common.so|15c3e41dfda7f14338b60112658ed473188853bf
+odm/lib/libotp_general.so|ea88bec047fca03dffad083783715d099625305f
+odm/lib/libotp_general_xml.so|6995919e5d99bd4fa19ff2c39a8806605b39a053
+odm/lib/libotp_ov13855.so|48eb598d0c65357b85aa78519718047cf806bb82
+odm/lib/libotp_s5k3l6_common.so|16166f2c54f2c63d29efc20010aeea971729952d
+odm/lib/libotp_s5k4h7_tsp.so|fd1b5cebacf1a0eefb3d0a1397230b739a3d0147
+odm/lib/libotp_s5k5e8yx_jd.so|81a9d4958c728825db212f744e7049d7e9057b83
+odm/lib/libotp_s5kjn1.so|297f856e277a086ef482c860d8890d813c7bfea1
+odm/lib/libsample.so;DISABLE_CHECKELF|314e8badfa18ef6e3e4acf15f58a5f59156f4368
+odm/lib/libsensor_p25a_cxt_gc08a8_f_ii.so|677a8dd3c7f6c3f437e2405f5ea12afdd4c5ed96
+odm/lib/libsensor_p25a_jk_mt815_f_iii.so|d5abcbee4e35b481ba35a828b1b85749f749ad94
+odm/lib/libsensor_p25a_of_gc13a0_m_ii.so|c5e18de32be25738c3bbe4cd61b1147bcaeb00d6
+odm/lib/libsensor_p25a_st_ov13b10_m_iii.so|72a533d753e465fc7a2ac0514400c26274c39904
+odm/lib/libsensor_p25a_tr_sc1320cs_m_i.so|2a8185c51b16f2a9580c948817a57861e4bfd9d3
+odm/lib/libsensor_p25a_tr_sc820cs_f_i.so|bd656b90e3164316e62a49389703554dd79086f9
+odm/lib/libsensor_virtual_sensor.so|c253d4767368adac9eb1afa10a70d62a72b69915
+odm/lib/libsensorlistcfg.so|cf337f311d436abacf6a0910153eae6b0777ea28
+odm/lib/libtuneconnector.so|7b396c057054fbca3cffaf5c05fb2b34c7e0968f
+odm/lib/libvcm_ak7316.so|a3ca5b6cae0743c4f7495e4696c269b960bd2f47
+odm/lib/libvcm_cn398a.so|aedee2d312edcaa40847d225f88d62b678bdd4ee
+odm/lib/libvcm_dw9714.so|44526ebc9defbac663f3c69eb44798f8c61df44a
+odm/lib/libvcm_dw9714p.so|a8e77219f444731aa43bc74d840df5087c47c901
+odm/lib/libvcm_dw9714v.so|d236e978d1ff15ae074b1660cbb1c4244409c51c
+odm/lib/libvcm_dw9718s.so|53c5ac150a445de958a51f14e284e76e45592f67
+odm/lib/libvcm_dw9768v.so|6c8b4e83c306b3c3e27cd73a197b991d222f6f80
+odm/lib/libvcm_dw9781b.so|1444d28b8163ff2ec468695a6f447940e010c899
+odm/lib/libvcm_dw9800.so|13db9d9e21ac1fd098ab01678d7945c3c1d5902f
+odm/lib/libvcm_dw9825a.so|38e81fea3a9e6fa8a74c43b695b348f8d6d995da
+odm/lib/libvcm_dw9827c.so|6dced52d3d5bdaab1e7135495d780bc3d87db80d
+odm/lib/libvcm_fp5510ee4.so|02e0630a932b4f5b7aa96c7c4e59f56f46f02992
+odm/lib/libvcm_gt9764.so|a5414bbe1299d4bcbb6dcdff031329eac8b936ce
+odm/lib/libvcm_gt9772.so|e2256770a8cd2f89a693afa07dd57fcdddcdc11f
+odm/lib/libvcm_lc898213.so|cee8d00096fd9715c0d7be1ac30410bce3e17806
+odm/lib/libvcm_lc898219.so|de9695c2abbcb083721a73891f1c3fb9babd4b50
+odm/lib/libvcm_lc898229.so|81c2c33c70b6327e1a71385a4c1b8b4a74f81bac
+odm/lib/libvcm_p25a_of_gc13a0_m_ii_gt9779.so|9bd598818afa3dfa8a79d842d91bfbdb26c20591
+odm/lib/libvcm_p25a_st_ov13b10_m_iii_gt9779.so|6c4ee08193e3d4d39041181b85dd8612a64db227
+odm/lib/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so|54dbeb7e0011cee383814080670c66cb7adf2392
+odm/lib/libvcm_zc524.so|40be41421be90e5e4721f14384bf876fb5b879c7
 
 # odm/lib/hw
-odm/lib/hw/sensors.unisoc.so;MODULE_SUFFIX=_arctic_odm|9abf7bc4a99328b4b460caf6796d9c23f912d7f1
-
-# odm/lib/libMiPhotoFilter.so
-odm/lib/libMiPhotoFilter.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|caa240d51b12119e5f1739ddf2712283719678b6
-
-# odm/lib/libSprduniscedec.so
-odm/lib/libSprduniscedec.so;MODULE_SUFFIX=_arctic_odm|b62b250e25f05b7e80917a991e827c520de52825
-
-# odm/lib/libanc_night.so
-odm/lib/libanc_night.so;MODULE_SUFFIX=_arctic_odm|884cd9ca545a706c40cf9d66e05b0afb1ef05574
-
-# odm/lib/libanc_single_bokeh.so
-odm/lib/libanc_single_bokeh.so;MODULE_SUFFIX=_arctic_odm|0755376714c4b168aea2e1070908cdede664e7e2
-
-# odm/lib/libanc_single_rt_bokeh.so
-odm/lib/libanc_single_rt_bokeh.so;MODULE_SUFFIX=_arctic_odm|380dba202ddc8b2b49ace3c7af44d003ec513e02
-
-# odm/lib/libarcsoft_beautyshot.so
-odm/lib/libarcsoft_beautyshot.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|6e904a9d771e15e263354de30c6deaf9d7c201a6
-
-# odm/lib/libbt-vendor.so
-odm/lib/libbt-vendor.so;MODULE_SUFFIX=_arctic_odm|92305b01ea373d492cfae0467f7601ad8a038abd
-
-# odm/lib/libc++_shared.so
-odm/lib/libc++_shared.so;MODULE_SUFFIX=_arctic_odm|80788710d55e7bbf4018c423370b406b714ae853
-
-# odm/lib/libcam_otp_parser.so
-odm/lib/libcam_otp_parser.so;MODULE_SUFFIX=_arctic_odm|757852e1d44b5b4b6dad6946f28eb788654cac0f
-
-# odm/lib/libcampss_ext.so
-odm/lib/libcampss_ext.so;MODULE_SUFFIX=_arctic_odm|685505a8535721f09aa68c59bbd4b4985b561d9a
-
-# odm/lib/libcamsensor.so
-odm/lib/libcamsensor.so;MODULE_SUFFIX=_arctic_odm|79016729bed59e7513df1ddada287a90c23de793
-
-# odm/lib/libcodec2_unisoc_avcdec_secure.so
-odm/lib/libcodec2_unisoc_avcdec_secure.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|b66ce8199999d56dee31b7488a8e18827f6da1ca
-
-# odm/lib/libcodec2_unisoc_avcenc_secure.so
-odm/lib/libcodec2_unisoc_avcenc_secure.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|fe83a02754eadaf9d8f74314cf7f19027a5f974c
-
-# odm/lib/libcodec2_unisoc_hevcdec_secure.so
-odm/lib/libcodec2_unisoc_hevcdec_secure.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|23a9745656badc3d65cadefb3251cad4267f0b8b
-
-# odm/lib/libcodec2_unisoc_vp9dec_secure.so
-odm/lib/libcodec2_unisoc_vp9dec_secure.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|1db401c36bc2bc1ffa0122201e0e733842d64163
-
-# odm/lib/liblwp3rdnodes.so
-odm/lib/liblwp3rdnodes.so;MODULE_SUFFIX=_arctic_odm|72218eff9311f537a30b9ff36f9ddf75d0bb8b6d
-
-# odm/lib/libmialgo_sd.so
-odm/lib/libmialgo_sd.so;MODULE_SUFFIX=_arctic_odm|291ce3d51517d2ae798af0ecd51db5bd4f57665a
-
-# odm/lib/libmlipay_trusty.so
-odm/lib/libmlipay_trusty.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|c67cbbd69fbe76d3eea595cc115373ef4cd99bfd
-
-# odm/lib/libmorpho_HDSR.so
-odm/lib/libmorpho_HDSR.so;MODULE_SUFFIX=_arctic_odm|4b689ee60a99215f98d837292e7c68b61d4ca534
-
-# odm/lib/libmorpho_HdrChecker.so
-odm/lib/libmorpho_HdrChecker.so;MODULE_SUFFIX=_arctic_odm|03b73dfcab782711abe08aeb04dfc721d9e22818
-
-# odm/lib/libmorpho_ImageRefiner.so
-odm/lib/libmorpho_ImageRefiner.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|064ee664564aca8e5403edf2b66e31e327b6390f
-
-# odm/lib/libmpbase.so
-odm/lib/libmpbase.so;MODULE_SUFFIX=_arctic_odm|89cbecf5df0fe3db34da6df64c74fe0bde33e4b3
-
-# odm/lib/liboemcrypto.so
-odm/lib/liboemcrypto.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|bc0fcd5eaec4558d582b443c28236f771ea14557
-
-# odm/lib/libomx_avcdec_hw_sprd_secure.so
-odm/lib/libomx_avcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|66c7c6059e32ef3315193fa8981864a7f82f2d0a
-
-# odm/lib/libomx_avcenc_hw_sprd_secure.so
-odm/lib/libomx_avcenc_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|724267207e9006ecd0e633bec0a8cce075869bb3
-
-# odm/lib/libomx_hevcdec_hw_sprd_secure.so
-odm/lib/libomx_hevcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|8cb71946be687affb279be665f6fc88914032034
-
-# odm/lib/libomx_vp9dec_hw_sprd_secure.so
-odm/lib/libomx_vp9dec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|1f3167895e1e78a6b40565d9eae69fd997194809
-
-# odm/lib/libotp_gc5035_common.so
-odm/lib/libotp_gc5035_common.so;MODULE_SUFFIX=_arctic_odm|15c3e41dfda7f14338b60112658ed473188853bf
-
-# odm/lib/libotp_general.so
-odm/lib/libotp_general.so;MODULE_SUFFIX=_arctic_odm|ea88bec047fca03dffad083783715d099625305f
-
-# odm/lib/libotp_general_xml.so
-odm/lib/libotp_general_xml.so;MODULE_SUFFIX=_arctic_odm|6995919e5d99bd4fa19ff2c39a8806605b39a053
-
-# odm/lib/libotp_ov13855.so
-odm/lib/libotp_ov13855.so;MODULE_SUFFIX=_arctic_odm|48eb598d0c65357b85aa78519718047cf806bb82
-
-# odm/lib/libotp_s5k3l6_common.so
-odm/lib/libotp_s5k3l6_common.so;MODULE_SUFFIX=_arctic_odm|16166f2c54f2c63d29efc20010aeea971729952d
-
-# odm/lib/libotp_s5k4h7_tsp.so
-odm/lib/libotp_s5k4h7_tsp.so;MODULE_SUFFIX=_arctic_odm|fd1b5cebacf1a0eefb3d0a1397230b739a3d0147
-
-# odm/lib/libotp_s5k5e8yx_jd.so
-odm/lib/libotp_s5k5e8yx_jd.so;MODULE_SUFFIX=_arctic_odm|81a9d4958c728825db212f744e7049d7e9057b83
-
-# odm/lib/libotp_s5kjn1.so
-odm/lib/libotp_s5kjn1.so;MODULE_SUFFIX=_arctic_odm|297f856e277a086ef482c860d8890d813c7bfea1
-
-# odm/lib/libsample.so
-odm/lib/libsample.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|314e8badfa18ef6e3e4acf15f58a5f59156f4368
-
-# odm/lib/libsensor_p25a_cxt_gc08a8_f_ii.so
-odm/lib/libsensor_p25a_cxt_gc08a8_f_ii.so;MODULE_SUFFIX=_arctic_odm|677a8dd3c7f6c3f437e2405f5ea12afdd4c5ed96
-
-# odm/lib/libsensor_p25a_jk_mt815_f_iii.so
-odm/lib/libsensor_p25a_jk_mt815_f_iii.so;MODULE_SUFFIX=_arctic_odm|d5abcbee4e35b481ba35a828b1b85749f749ad94
-
-# odm/lib/libsensor_p25a_of_gc13a0_m_ii.so
-odm/lib/libsensor_p25a_of_gc13a0_m_ii.so;MODULE_SUFFIX=_arctic_odm|c5e18de32be25738c3bbe4cd61b1147bcaeb00d6
-
-# odm/lib/libsensor_p25a_st_ov13b10_m_iii.so
-odm/lib/libsensor_p25a_st_ov13b10_m_iii.so;MODULE_SUFFIX=_arctic_odm|72a533d753e465fc7a2ac0514400c26274c39904
-
-# odm/lib/libsensor_p25a_tr_sc1320cs_m_i.so
-odm/lib/libsensor_p25a_tr_sc1320cs_m_i.so;MODULE_SUFFIX=_arctic_odm|2a8185c51b16f2a9580c948817a57861e4bfd9d3
-
-# odm/lib/libsensor_p25a_tr_sc820cs_f_i.so
-odm/lib/libsensor_p25a_tr_sc820cs_f_i.so;MODULE_SUFFIX=_arctic_odm|bd656b90e3164316e62a49389703554dd79086f9
-
-# odm/lib/libsensor_virtual_sensor.so
-odm/lib/libsensor_virtual_sensor.so;MODULE_SUFFIX=_arctic_odm|c253d4767368adac9eb1afa10a70d62a72b69915
-
-# odm/lib/libsensorlistcfg.so
-odm/lib/libsensorlistcfg.so;MODULE_SUFFIX=_arctic_odm|cf337f311d436abacf6a0910153eae6b0777ea28
-
-# odm/lib/libtuneconnector.so
-odm/lib/libtuneconnector.so;MODULE_SUFFIX=_arctic_odm|7b396c057054fbca3cffaf5c05fb2b34c7e0968f
-
-# odm/lib/libvcm_ak7316.so
-odm/lib/libvcm_ak7316.so;MODULE_SUFFIX=_arctic_odm|a3ca5b6cae0743c4f7495e4696c269b960bd2f47
-
-# odm/lib/libvcm_cn398a.so
-odm/lib/libvcm_cn398a.so;MODULE_SUFFIX=_arctic_odm|aedee2d312edcaa40847d225f88d62b678bdd4ee
-
-# odm/lib/libvcm_dw9714.so
-odm/lib/libvcm_dw9714.so;MODULE_SUFFIX=_arctic_odm|44526ebc9defbac663f3c69eb44798f8c61df44a
-
-# odm/lib/libvcm_dw9714p.so
-odm/lib/libvcm_dw9714p.so;MODULE_SUFFIX=_arctic_odm|a8e77219f444731aa43bc74d840df5087c47c901
-
-# odm/lib/libvcm_dw9714v.so
-odm/lib/libvcm_dw9714v.so;MODULE_SUFFIX=_arctic_odm|d236e978d1ff15ae074b1660cbb1c4244409c51c
-
-# odm/lib/libvcm_dw9718s.so
-odm/lib/libvcm_dw9718s.so;MODULE_SUFFIX=_arctic_odm|53c5ac150a445de958a51f14e284e76e45592f67
-
-# odm/lib/libvcm_dw9768v.so
-odm/lib/libvcm_dw9768v.so;MODULE_SUFFIX=_arctic_odm|6c8b4e83c306b3c3e27cd73a197b991d222f6f80
-
-# odm/lib/libvcm_dw9781b.so
-odm/lib/libvcm_dw9781b.so;MODULE_SUFFIX=_arctic_odm|1444d28b8163ff2ec468695a6f447940e010c899
-
-# odm/lib/libvcm_dw9800.so
-odm/lib/libvcm_dw9800.so;MODULE_SUFFIX=_arctic_odm|13db9d9e21ac1fd098ab01678d7945c3c1d5902f
-
-# odm/lib/libvcm_dw9825a.so
-odm/lib/libvcm_dw9825a.so;MODULE_SUFFIX=_arctic_odm|38e81fea3a9e6fa8a74c43b695b348f8d6d995da
-
-# odm/lib/libvcm_dw9827c.so
-odm/lib/libvcm_dw9827c.so;MODULE_SUFFIX=_arctic_odm|6dced52d3d5bdaab1e7135495d780bc3d87db80d
-
-# odm/lib/libvcm_fp5510ee4.so
-odm/lib/libvcm_fp5510ee4.so;MODULE_SUFFIX=_arctic_odm|02e0630a932b4f5b7aa96c7c4e59f56f46f02992
-
-# odm/lib/libvcm_gt9764.so
-odm/lib/libvcm_gt9764.so;MODULE_SUFFIX=_arctic_odm|a5414bbe1299d4bcbb6dcdff031329eac8b936ce
-
-# odm/lib/libvcm_gt9772.so
-odm/lib/libvcm_gt9772.so;MODULE_SUFFIX=_arctic_odm|e2256770a8cd2f89a693afa07dd57fcdddcdc11f
-
-# odm/lib/libvcm_lc898213.so
-odm/lib/libvcm_lc898213.so;MODULE_SUFFIX=_arctic_odm|cee8d00096fd9715c0d7be1ac30410bce3e17806
-
-# odm/lib/libvcm_lc898219.so
-odm/lib/libvcm_lc898219.so;MODULE_SUFFIX=_arctic_odm|de9695c2abbcb083721a73891f1c3fb9babd4b50
-
-# odm/lib/libvcm_lc898229.so
-odm/lib/libvcm_lc898229.so;MODULE_SUFFIX=_arctic_odm|81c2c33c70b6327e1a71385a4c1b8b4a74f81bac
-
-# odm/lib/libvcm_p25a_of_gc13a0_m_ii_gt9779.so
-odm/lib/libvcm_p25a_of_gc13a0_m_ii_gt9779.so;MODULE_SUFFIX=_arctic_odm|9bd598818afa3dfa8a79d842d91bfbdb26c20591
-
-# odm/lib/libvcm_p25a_st_ov13b10_m_iii_gt9779.so
-odm/lib/libvcm_p25a_st_ov13b10_m_iii_gt9779.so;MODULE_SUFFIX=_arctic_odm|6c4ee08193e3d4d39041181b85dd8612a64db227
-
-# odm/lib/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so
-odm/lib/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so;MODULE_SUFFIX=_arctic_odm|54dbeb7e0011cee383814080670c66cb7adf2392
-
-# odm/lib/libvcm_zc524.so
-odm/lib/libvcm_zc524.so;MODULE_SUFFIX=_arctic_odm|40be41421be90e5e4721f14384bf876fb5b879c7
+odm/lib/hw/sensors.unisoc.so|9abf7bc4a99328b4b460caf6796d9c23f912d7f1
+
+# odm/lib64
+odm/lib64/libMiPhotoFilter.so;DISABLE_CHECKELF|fd3ed2483e03e480f14e01d2d1be434441453f89
+odm/lib64/libSprduniscedec.so|2c056162fcce9667152b1bb8b6381726fef8ba78
+odm/lib64/libanc_night.so|7d31095346bb5e61cdab3a6eaf5b6dad173f5370
+odm/lib64/libanc_single_bokeh.so|d7b3f36960aa8d955d96c96cfeb9f2972b36f42d
+odm/lib64/libanc_single_rt_bokeh.so|e41e8bb8eb3c704e97c4325b9fc70d63b354bac9
+odm/lib64/libarcsoft_beautyshot.so;DISABLE_CHECKELF|6c111e0623f418a018c11c6b841986676966914d
+odm/lib64/libbt-vendor.so|7f4cb57b4925fe675b0750fd8e1ce0b7e1f4597b
+odm/lib64/libc++_shared.so|af38d090b336426959b89d11fe1a17e6a6512856
+odm/lib64/libcam_otp_parser.so|a2a36137d6006b17af696cebbb7a1f3413235efd
+odm/lib64/libcampss_ext.so|7eedc5f9d37b94ca1fd4a2d52f9a486ff988a0b5
+odm/lib64/libcamsensor.so|4d98f4acf3655eef51c7308575a82ca1c73f727c
+odm/lib64/liblwp3rdnodes.so|83bfdebaaf9a1153c5ceb06c788034cf9deef819
+odm/lib64/libmialgo_sd.so|cdf525b97dea187ef285aceb9c7c353de704ef34
+odm/lib64/libmiriskmanager_trusty.so;DISABLE_CHECKELF|bfd68018d2ff74991ff3921a76b70190e58a5db6
+odm/lib64/libmlipay_trusty.so;DISABLE_CHECKELF|b4d2c68a3e39c212af954cc2914facec4d052b5c
+odm/lib64/libmorpho_HDSR.so|9209cae6274d547bf4d0eda4d4f2a533788fbec5
+odm/lib64/libmorpho_HdrChecker.so|3f26a016345c6060df4ed57f26edcff6c992b824
+odm/lib64/libmorpho_ImageRefiner.so;DISABLE_CHECKELF|99dac7020a57fe5dbec92b4070b94fbe4df70bd5
+odm/lib64/libmpbase.so|04999d59d63c2757779c7ef9a7163b3cdd76ac85
+odm/lib64/liboemcrypto.so;DISABLE_CHECKELF|31733019ee72efe3f30f79c7906bc5f897ed7ea8
+odm/lib64/libomx_avcdec_hw_sprd_secure.so|85007d8bc25933607bb9add0fae53e47741140e1
+odm/lib64/libomx_avcenc_hw_sprd_secure.so|eceeb795210be3427a907c51a7640597b16e6e17
+odm/lib64/libomx_hevcdec_hw_sprd_secure.so|7ebea197ac0c0503418bc73d69b6d81b18d6672e
+odm/lib64/libomx_vp9dec_hw_sprd_secure.so|390ca4848b3635ff0ee93bb84eb165c0f016369a
+odm/lib64/libotp_gc5035_common.so|091a64cf18ce11bc272f0dde9ff88a268395a725
+odm/lib64/libotp_general.so|03541cb387e74513401be8a3d0126ab3a54454a7
+odm/lib64/libotp_general_xml.so|6a479e1a34128fd67443ba843f25b8f09320c62b
+odm/lib64/libotp_ov13855.so|d920909ae94c2e53aeaf8789963c8ce35e3f3c3c
+odm/lib64/libotp_s5k3l6_common.so|d8580c39657130a818aedb9808a1dd0f5cff9dea
+odm/lib64/libotp_s5k4h7_tsp.so|df54c2709ef7b1da147b74d2b3d37e81bf2e2d1a
+odm/lib64/libotp_s5k5e8yx_jd.so|9e365b4a63e5c6f29d9bc6e0a8ffde1f404a32d9
+odm/lib64/libotp_s5kjn1.so|7bc54973f0f33b0a9286839696b75210c9f48e30
+odm/lib64/libsample.so;DISABLE_CHECKELF|7e0a17c60bac4baadad11f233ca7b4d782345601
+odm/lib64/libsensor_p25a_cxt_gc08a8_f_ii.so|8fe7f0f0ac84ff69a80d7346d5214be7b9b43889
+odm/lib64/libsensor_p25a_jk_mt815_f_iii.so|511c2b9afe37ccb941bb761f54ba8e8ddf35e66d
+odm/lib64/libsensor_p25a_of_gc13a0_m_ii.so|74fa15e287d578b7feb3c74637819e06bb2d8600
+odm/lib64/libsensor_p25a_st_ov13b10_m_iii.so|aff3853834a1b206edb6eb4af60d15d7eff144bd
+odm/lib64/libsensor_p25a_tr_sc1320cs_m_i.so|0da6cfb404e4313c4b70777614143947eabc81b8
+odm/lib64/libsensor_p25a_tr_sc820cs_f_i.so|b6cf2d4208e18137942579ec32b9cd40d3c4844e
+odm/lib64/libsensor_virtual_sensor.so|b042ad7e2fa47962a4c38eca8a6bc57f89706ee6
+odm/lib64/libsensorlistcfg.so|7c6a2822b0cd1ddbb1df58d82808cec2eef1abcd
+odm/lib64/libtuneconnector.so|82538c6fb14e3969206eafb59ee20d886d5e6d6d
+odm/lib64/libvcm_ak7316.so|0db9e57a8ab284cf6a4b28b86716f18f45316f7b
+odm/lib64/libvcm_cn398a.so|c61e780b03164f7d0d09f45b1c475e115d7648e0
+odm/lib64/libvcm_dw9714.so|bf26d618066f71e17df23894eb514ce772a9f8b4
+odm/lib64/libvcm_dw9714p.so|dce8c9f3a67344ed355d6a393e6032eb764f1bdc
+odm/lib64/libvcm_dw9714v.so|4433e47d924a2a9c238861947f86004ac88ef635
+odm/lib64/libvcm_dw9718s.so|d5c1a4eddf619379f5b78e208554969233291139
+odm/lib64/libvcm_dw9768v.so|8ffe705f968d4cc822f4d8dcc9ea4b48d82bc81b
+odm/lib64/libvcm_dw9781b.so|5143b717d677ac427ac9948934c72477a28864eb
+odm/lib64/libvcm_dw9800.so|ccad9466b4294b6fc36a54713952434da329ca98
+odm/lib64/libvcm_dw9825a.so|f241fc74e2497574979a74621b006ea09b213966
+odm/lib64/libvcm_dw9827c.so|92db9ca1a8430219ca3f179db8e4fdf534669290
+odm/lib64/libvcm_fp5510ee4.so|36fbed2b15feca6cda529a19677d53814f810485
+odm/lib64/libvcm_gt9764.so|641dbcc9bf4db55bc64898d103d46bdb654c13bd
+odm/lib64/libvcm_gt9772.so|ce0766884ecf55d3c0c4f4933f4f74e5c3a2f8c9
+odm/lib64/libvcm_lc898213.so|573e42e117173689f0446ed7bb8f1592502cc9cd
+odm/lib64/libvcm_lc898219.so|39c91788ce05442538f61330ff439382792c736c
+odm/lib64/libvcm_lc898229.so|14fc63bf6f83084c8a81d40d70d77fb18620b89d
+odm/lib64/libvcm_p25a_of_gc13a0_m_ii_gt9779.so|520b28959dab2107995f6a79ff66153f0de447c3
+odm/lib64/libvcm_p25a_st_ov13b10_m_iii_gt9779.so|5c454034b80c766a30aa4c73187e24318c7a2679
+odm/lib64/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so|ddb77735c08a4698223882a40800a41ea7ce9b06
+odm/lib64/libvcm_zc524.so|2636abf767a5252e18ac7dbc45804594b7dd2ec6
+odm/lib64/vendor.xiaomi.hardware.misauth-V1-ndk.so|ece8cbc240a42a3aaee49e1836ad06884f8e5145
+odm/lib64/vendor.xiaomi.hardware.mrm-V1-ndk.so|73a302d90b58243c29e6a54664c1f9ac1c3543a9
 
 # odm/lib64/hw
-odm/lib64/hw/sensors.unisoc.so;MODULE_SUFFIX=_arctic_odm|665148b6ec321d1c68163dcf5d3d6cb77ee567d7
-
-# odm/lib64/libMiPhotoFilter.so
-odm/lib64/libMiPhotoFilter.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|fd3ed2483e03e480f14e01d2d1be434441453f89
-
-# odm/lib64/libSprduniscedec.so
-odm/lib64/libSprduniscedec.so;MODULE_SUFFIX=_arctic_odm|2c056162fcce9667152b1bb8b6381726fef8ba78
-
-# odm/lib64/libanc_night.so
-odm/lib64/libanc_night.so;MODULE_SUFFIX=_arctic_odm|7d31095346bb5e61cdab3a6eaf5b6dad173f5370
-
-# odm/lib64/libanc_single_bokeh.so
-odm/lib64/libanc_single_bokeh.so;MODULE_SUFFIX=_arctic_odm|d7b3f36960aa8d955d96c96cfeb9f2972b36f42d
-
-# odm/lib64/libanc_single_rt_bokeh.so
-odm/lib64/libanc_single_rt_bokeh.so;MODULE_SUFFIX=_arctic_odm|e41e8bb8eb3c704e97c4325b9fc70d63b354bac9
-
-# odm/lib64/libarcsoft_beautyshot.so
-odm/lib64/libarcsoft_beautyshot.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|6c111e0623f418a018c11c6b841986676966914d
-
-# odm/lib64/libbt-vendor.so
-odm/lib64/libbt-vendor.so;MODULE_SUFFIX=_arctic_odm|7f4cb57b4925fe675b0750fd8e1ce0b7e1f4597b
-
-# odm/lib64/libc++_shared.so
-odm/lib64/libc++_shared.so;MODULE_SUFFIX=_arctic_odm|af38d090b336426959b89d11fe1a17e6a6512856
-
-# odm/lib64/libcam_otp_parser.so
-odm/lib64/libcam_otp_parser.so;MODULE_SUFFIX=_arctic_odm|a2a36137d6006b17af696cebbb7a1f3413235efd
-
-# odm/lib64/libcampss_ext.so
-odm/lib64/libcampss_ext.so;MODULE_SUFFIX=_arctic_odm|7eedc5f9d37b94ca1fd4a2d52f9a486ff988a0b5
-
-# odm/lib64/libcamsensor.so
-odm/lib64/libcamsensor.so;MODULE_SUFFIX=_arctic_odm|4d98f4acf3655eef51c7308575a82ca1c73f727c
-
-# odm/lib64/liblwp3rdnodes.so
-odm/lib64/liblwp3rdnodes.so;MODULE_SUFFIX=_arctic_odm|83bfdebaaf9a1153c5ceb06c788034cf9deef819
-
-# odm/lib64/libmialgo_sd.so
-odm/lib64/libmialgo_sd.so;MODULE_SUFFIX=_arctic_odm|cdf525b97dea187ef285aceb9c7c353de704ef34
-
-# odm/lib64/libmiriskmanager_trusty.so
-odm/lib64/libmiriskmanager_trusty.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|bfd68018d2ff74991ff3921a76b70190e58a5db6
-
-# odm/lib64/libmlipay_trusty.so
-odm/lib64/libmlipay_trusty.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|b4d2c68a3e39c212af954cc2914facec4d052b5c
-
-# odm/lib64/libmorpho_HDSR.so
-odm/lib64/libmorpho_HDSR.so;MODULE_SUFFIX=_arctic_odm|9209cae6274d547bf4d0eda4d4f2a533788fbec5
-
-# odm/lib64/libmorpho_HdrChecker.so
-odm/lib64/libmorpho_HdrChecker.so;MODULE_SUFFIX=_arctic_odm|3f26a016345c6060df4ed57f26edcff6c992b824
-
-# odm/lib64/libmorpho_ImageRefiner.so
-odm/lib64/libmorpho_ImageRefiner.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|99dac7020a57fe5dbec92b4070b94fbe4df70bd5
-
-# odm/lib64/libmpbase.so
-odm/lib64/libmpbase.so;MODULE_SUFFIX=_arctic_odm|04999d59d63c2757779c7ef9a7163b3cdd76ac85
-
-# odm/lib64/liboemcrypto.so
-odm/lib64/liboemcrypto.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|31733019ee72efe3f30f79c7906bc5f897ed7ea8
-
-# odm/lib64/libomx_avcdec_hw_sprd_secure.so
-odm/lib64/libomx_avcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|85007d8bc25933607bb9add0fae53e47741140e1
-
-# odm/lib64/libomx_avcenc_hw_sprd_secure.so
-odm/lib64/libomx_avcenc_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|eceeb795210be3427a907c51a7640597b16e6e17
-
-# odm/lib64/libomx_hevcdec_hw_sprd_secure.so
-odm/lib64/libomx_hevcdec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|7ebea197ac0c0503418bc73d69b6d81b18d6672e
-
-# odm/lib64/libomx_vp9dec_hw_sprd_secure.so
-odm/lib64/libomx_vp9dec_hw_sprd_secure.so;MODULE_SUFFIX=_arctic_odm|390ca4848b3635ff0ee93bb84eb165c0f016369a
-
-# odm/lib64/libotp_gc5035_common.so
-odm/lib64/libotp_gc5035_common.so;MODULE_SUFFIX=_arctic_odm|091a64cf18ce11bc272f0dde9ff88a268395a725
-
-# odm/lib64/libotp_general.so
-odm/lib64/libotp_general.so;MODULE_SUFFIX=_arctic_odm|03541cb387e74513401be8a3d0126ab3a54454a7
-
-# odm/lib64/libotp_general_xml.so
-odm/lib64/libotp_general_xml.so;MODULE_SUFFIX=_arctic_odm|6a479e1a34128fd67443ba843f25b8f09320c62b
-
-# odm/lib64/libotp_ov13855.so
-odm/lib64/libotp_ov13855.so;MODULE_SUFFIX=_arctic_odm|d920909ae94c2e53aeaf8789963c8ce35e3f3c3c
-
-# odm/lib64/libotp_s5k3l6_common.so
-odm/lib64/libotp_s5k3l6_common.so;MODULE_SUFFIX=_arctic_odm|d8580c39657130a818aedb9808a1dd0f5cff9dea
-
-# odm/lib64/libotp_s5k4h7_tsp.so
-odm/lib64/libotp_s5k4h7_tsp.so;MODULE_SUFFIX=_arctic_odm|df54c2709ef7b1da147b74d2b3d37e81bf2e2d1a
-
-# odm/lib64/libotp_s5k5e8yx_jd.so
-odm/lib64/libotp_s5k5e8yx_jd.so;MODULE_SUFFIX=_arctic_odm|9e365b4a63e5c6f29d9bc6e0a8ffde1f404a32d9
-
-# odm/lib64/libotp_s5kjn1.so
-odm/lib64/libotp_s5kjn1.so;MODULE_SUFFIX=_arctic_odm|7bc54973f0f33b0a9286839696b75210c9f48e30
-
-# odm/lib64/libsample.so
-odm/lib64/libsample.so;MODULE_SUFFIX=_arctic_odm;DISABLE_CHECKELF|7e0a17c60bac4baadad11f233ca7b4d782345601
-
-# odm/lib64/libsensor_p25a_cxt_gc08a8_f_ii.so
-odm/lib64/libsensor_p25a_cxt_gc08a8_f_ii.so;MODULE_SUFFIX=_arctic_odm|8fe7f0f0ac84ff69a80d7346d5214be7b9b43889
-
-# odm/lib64/libsensor_p25a_jk_mt815_f_iii.so
-odm/lib64/libsensor_p25a_jk_mt815_f_iii.so;MODULE_SUFFIX=_arctic_odm|511c2b9afe37ccb941bb761f54ba8e8ddf35e66d
-
-# odm/lib64/libsensor_p25a_of_gc13a0_m_ii.so
-odm/lib64/libsensor_p25a_of_gc13a0_m_ii.so;MODULE_SUFFIX=_arctic_odm|74fa15e287d578b7feb3c74637819e06bb2d8600
-
-# odm/lib64/libsensor_p25a_st_ov13b10_m_iii.so
-odm/lib64/libsensor_p25a_st_ov13b10_m_iii.so;MODULE_SUFFIX=_arctic_odm|aff3853834a1b206edb6eb4af60d15d7eff144bd
-
-# odm/lib64/libsensor_p25a_tr_sc1320cs_m_i.so
-odm/lib64/libsensor_p25a_tr_sc1320cs_m_i.so;MODULE_SUFFIX=_arctic_odm|0da6cfb404e4313c4b70777614143947eabc81b8
-
-# odm/lib64/libsensor_p25a_tr_sc820cs_f_i.so
-odm/lib64/libsensor_p25a_tr_sc820cs_f_i.so;MODULE_SUFFIX=_arctic_odm|b6cf2d4208e18137942579ec32b9cd40d3c4844e
-
-# odm/lib64/libsensor_virtual_sensor.so
-odm/lib64/libsensor_virtual_sensor.so;MODULE_SUFFIX=_arctic_odm|b042ad7e2fa47962a4c38eca8a6bc57f89706ee6
-
-# odm/lib64/libsensorlistcfg.so
-odm/lib64/libsensorlistcfg.so;MODULE_SUFFIX=_arctic_odm|7c6a2822b0cd1ddbb1df58d82808cec2eef1abcd
-
-# odm/lib64/libtuneconnector.so
-odm/lib64/libtuneconnector.so;MODULE_SUFFIX=_arctic_odm|82538c6fb14e3969206eafb59ee20d886d5e6d6d
-
-# odm/lib64/libvcm_ak7316.so
-odm/lib64/libvcm_ak7316.so;MODULE_SUFFIX=_arctic_odm|0db9e57a8ab284cf6a4b28b86716f18f45316f7b
-
-# odm/lib64/libvcm_cn398a.so
-odm/lib64/libvcm_cn398a.so;MODULE_SUFFIX=_arctic_odm|c61e780b03164f7d0d09f45b1c475e115d7648e0
-
-# odm/lib64/libvcm_dw9714.so
-odm/lib64/libvcm_dw9714.so;MODULE_SUFFIX=_arctic_odm|bf26d618066f71e17df23894eb514ce772a9f8b4
-
-# odm/lib64/libvcm_dw9714p.so
-odm/lib64/libvcm_dw9714p.so;MODULE_SUFFIX=_arctic_odm|dce8c9f3a67344ed355d6a393e6032eb764f1bdc
-
-# odm/lib64/libvcm_dw9714v.so
-odm/lib64/libvcm_dw9714v.so;MODULE_SUFFIX=_arctic_odm|4433e47d924a2a9c238861947f86004ac88ef635
-
-# odm/lib64/libvcm_dw9718s.so
-odm/lib64/libvcm_dw9718s.so;MODULE_SUFFIX=_arctic_odm|d5c1a4eddf619379f5b78e208554969233291139
-
-# odm/lib64/libvcm_dw9768v.so
-odm/lib64/libvcm_dw9768v.so;MODULE_SUFFIX=_arctic_odm|8ffe705f968d4cc822f4d8dcc9ea4b48d82bc81b
-
-# odm/lib64/libvcm_dw9781b.so
-odm/lib64/libvcm_dw9781b.so;MODULE_SUFFIX=_arctic_odm|5143b717d677ac427ac9948934c72477a28864eb
-
-# odm/lib64/libvcm_dw9800.so
-odm/lib64/libvcm_dw9800.so;MODULE_SUFFIX=_arctic_odm|ccad9466b4294b6fc36a54713952434da329ca98
-
-# odm/lib64/libvcm_dw9825a.so
-odm/lib64/libvcm_dw9825a.so;MODULE_SUFFIX=_arctic_odm|f241fc74e2497574979a74621b006ea09b213966
-
-# odm/lib64/libvcm_dw9827c.so
-odm/lib64/libvcm_dw9827c.so;MODULE_SUFFIX=_arctic_odm|92db9ca1a8430219ca3f179db8e4fdf534669290
-
-# odm/lib64/libvcm_fp5510ee4.so
-odm/lib64/libvcm_fp5510ee4.so;MODULE_SUFFIX=_arctic_odm|36fbed2b15feca6cda529a19677d53814f810485
-
-# odm/lib64/libvcm_gt9764.so
-odm/lib64/libvcm_gt9764.so;MODULE_SUFFIX=_arctic_odm|641dbcc9bf4db55bc64898d103d46bdb654c13bd
-
-# odm/lib64/libvcm_gt9772.so
-odm/lib64/libvcm_gt9772.so;MODULE_SUFFIX=_arctic_odm|ce0766884ecf55d3c0c4f4933f4f74e5c3a2f8c9
-
-# odm/lib64/libvcm_lc898213.so
-odm/lib64/libvcm_lc898213.so;MODULE_SUFFIX=_arctic_odm|573e42e117173689f0446ed7bb8f1592502cc9cd
-
-# odm/lib64/libvcm_lc898219.so
-odm/lib64/libvcm_lc898219.so;MODULE_SUFFIX=_arctic_odm|39c91788ce05442538f61330ff439382792c736c
-
-# odm/lib64/libvcm_lc898229.so
-odm/lib64/libvcm_lc898229.so;MODULE_SUFFIX=_arctic_odm|14fc63bf6f83084c8a81d40d70d77fb18620b89d
-
-# odm/lib64/libvcm_p25a_of_gc13a0_m_ii_gt9779.so
-odm/lib64/libvcm_p25a_of_gc13a0_m_ii_gt9779.so;MODULE_SUFFIX=_arctic_odm|520b28959dab2107995f6a79ff66153f0de447c3
-
-# odm/lib64/libvcm_p25a_st_ov13b10_m_iii_gt9779.so
-odm/lib64/libvcm_p25a_st_ov13b10_m_iii_gt9779.so;MODULE_SUFFIX=_arctic_odm|5c454034b80c766a30aa4c73187e24318c7a2679
-
-# odm/lib64/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so
-odm/lib64/libvcm_p25a_tr_sc1320cs_m_i_pd9101.so;MODULE_SUFFIX=_arctic_odm|ddb77735c08a4698223882a40800a41ea7ce9b06
-
-# odm/lib64/libvcm_zc524.so
-odm/lib64/libvcm_zc524.so;MODULE_SUFFIX=_arctic_odm|2636abf767a5252e18ac7dbc45804594b7dd2ec6
-
-# odm/lib64/vendor.xiaomi.hardware.misauth-V1-ndk.so
-odm/lib64/vendor.xiaomi.hardware.misauth-V1-ndk.so;MODULE_SUFFIX=_arctic_odm|ece8cbc240a42a3aaee49e1836ad06884f8e5145
-
-# odm/lib64/vendor.xiaomi.hardware.mrm-V1-ndk.so
-odm/lib64/vendor.xiaomi.hardware.mrm-V1-ndk.so;MODULE_SUFFIX=_arctic_odm|73a302d90b58243c29e6a54664c1f9ac1c3543a9
+odm/lib64/hw/sensors.unisoc.so|665148b6ec321d1c68163dcf5d3d6cb77ee567d7
 
 # odm/logo/logowatermark
 odm/logo/logowatermark/logo_1500x300.rgba|1e0a8644f9c393c7354880f2c9436a4ef7288395
@@ -1315,14 +741,8 @@ odm/logo/timewatermark/time_vert_152x76_bth.rgba|b8d75acc9eafcee2edc791cdbd8842b
 odm/logo/timewatermark/time_vert_152x76_cth.rgba|e18cb114df912aee08321edc6e0b88fafe58dd97
 odm/logo/timewatermark/time_vert_152x76_dth.rgba|b4c82b712006b30a3b442b92425955b7fc15c3fd
 
-# odm/overlay/DualSimOverlay.apk
+# odm/overlay
 odm/overlay/DualSimOverlay.apk;EXTRACT_ONLY|0c5d1c9f17337f2bfd9a94e87b31964d71ccdf2f
-
-# odm/overlay/WifiOnlyOverlay.apk
 odm/overlay/WifiOnlyOverlay.apk;EXTRACT_ONLY|41170cbabee143e0cda3444353f28e3128627505
-
-# odm/overlay/WifiOnlySettingsOverlay.apk
 odm/overlay/WifiOnlySettingsOverlay.apk;EXTRACT_ONLY|1632ff08eeffeb7019e6fae774991d7f10694d2e
-
-# odm/overlay/unisoc_overlay_core_max_cached_processed_28.apk
 odm/overlay/unisoc_overlay_core_max_cached_processed_28.apk;EXTRACT_ONLY|88b80cb91fc7d31627e69a2a9644fc336bbacfdb

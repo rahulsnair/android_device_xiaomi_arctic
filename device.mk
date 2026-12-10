@@ -163,38 +163,184 @@ $(call inherit-product, vendor/xiaomi/arctic/arctic-vendor.mk)
 # Android.bp). No VNDK APEX: the stock blobs load the A16 vendor variants of the
 # former VNDK libs from /vendor/lib*, which the blob modules pull in as shared_libs.
 PRODUCT_PACKAGES += \
-    arctic_vendor_base_overrides
+    arctic_vendor_base_overrides \
+    arctic_vendor_firmware_tsx_data
 
-# /vendor/etc/mkshrc of the stock /vendor/bin/sh (identical to AOSP's; shell_and_utilities_vendor,
-# which would bring it, is overridden in Android.bp)
+# AOSP builds of HALs the stock vendor shipped as A13 copies: HIDL audio 7.1 (+ r_submix, usb),
+# composer 2.4 passthrough (stock hwcomposer module), OMX (stock codecs), sensors multihal (stock
+# sub-HALs from hals.conf)
 PRODUCT_PACKAGES += \
-    mkshrc_vendor
+    android.hardware.audio.service \
+    android.hardware.audio@7.1-impl \
+    android.hardware.audio.effect@7.0-impl \
+    audio.r_submix.default \
+    audio.usb.default \
+    android.hardware.graphics.composer@2.4-service \
+    android.hardware.media.omx@1.0-service \
+    android.hardware.sensors-service.multihal
+
+# Stock copies of AOSP libs kept as <name>-v33.so (no ABI promise from A13 to A16): their stock
+# users load them by that name (extract-files.py)
+PRODUCT_PACKAGES += \
+    android.hardware.audio.common-util-v33 \
+    android.hardware.audio.common@7.0-util-v33 \
+    android.hardware.audio@7.0-util-v33 \
+    android.hardware.sensors@2.0-ScopedWakelock-v33 \
+    audioclient-types-aidl-cpp-v33 \
+    av-types-aidl-cpp-v33 \
+    camera.device@3.2-impl-v33 \
+    camera.device@3.3-impl-v33 \
+    camera.device@3.4-impl-v33 \
+    camera.device@3.5-impl-v33 \
+    framework-permission-aidl-cpp-v33 \
+    lib_android_keymaster_keymint_utils-v33 \
+    libalsautils-v33 \
+    libaudioclient_aidl_conversion-v33 \
+    libaudiofoundation-v33 \
+    libavservices_minijail-v33 \
+    libbluetooth_audio_session_aidl-v33 \
+    libcodec2_hidl@1.0-v33 \
+    libcodec2_hidl@1.1-v33 \
+    libcodec2_hidl_plugin-v33 \
+    libcodec2_vndk-v33 \
+    libcppbor_external-v33 \
+    libcppcose_rkp-v33 \
+    libdrm-v33 \
+    libkeymaster_messages-v33 \
+    libkeymaster_portable-v33 \
+    libkeymint-v33 \
+    libkeystore-engine-wifi-hidl-v33 \
+    libkeystore-wifi-hidl-v33 \
+    libmemunreachable-v33 \
+    libpuresoftkeymasterdevice-v33 \
+    libsfplugin_ccodec_utils-v33 \
+    libshmemcompat-v33 \
+    libshmemutil-v33 \
+    libsoft_attestation_cert-v33 \
+    libstagefright_bufferpool@2.0.1-v33 \
+    libtensorflowlite_c-v33 \
+    libtextclassifier_hash-v33 \
+    libtinyalsa-v33 \
+    libvpx-v33 \
+    nfc_nci_nxp_snxxx-v33 \
+    shared-file-region-aidl-cpp-v33
+
+# A16 vendor variants of the AOSP libs the stock vendor carried A13 copies of (frozen HIDL/AIDL
+# interfaces, stable C ABIs, effect plugins), at the stock bitness; nothing depends on them by soong deps
+PRODUCT_PACKAGES += \
+    android.frameworks.cameraservice.common@2.0.vendor \
+    android.frameworks.cameraservice.device@2.0.vendor \
+    android.frameworks.cameraservice.device@2.1.vendor \
+    android.frameworks.cameraservice.service@2.0.vendor \
+    android.frameworks.cameraservice.service@2.1.vendor \
+    android.frameworks.cameraservice.service@2.2.vendor \
+    android.frameworks.sensorservice@1.0.vendor \
+    android.hardware.audio.common@5.0.vendor \
+    android.hardware.audio.common@7.0-enums.vendor \
+    android.hardware.audio.common@7.0.vendor \
+    android.hardware.audio.common@7.1-enums.vendor \
+    android.hardware.audio.effect@7.0.vendor \
+    android.hardware.audio@7.0.vendor \
+    android.hardware.audio@7.1.vendor \
+    android.hardware.biometrics.common-V2-ndk.vendor:64 \
+    android.hardware.biometrics.fingerprint-V2-ndk.vendor:64 \
+    android.hardware.bluetooth.audio@2.0.vendor \
+    android.hardware.bluetooth.audio@2.1.vendor \
+    android.hardware.bluetooth@1.0.vendor:64 \
+    android.hardware.bluetooth@1.1.vendor:64 \
+    android.hardware.boot@1.0.vendor \
+    android.hardware.boot@1.1.vendor \
+    android.hardware.boot@1.2.vendor \
+    android.hardware.broadcastradio@1.0.vendor \
+    android.hardware.broadcastradio@2.0.vendor:64 \
+    android.hardware.camera.common@1.0.vendor \
+    android.hardware.camera.device@1.0.vendor \
+    android.hardware.camera.device@3.2.vendor \
+    android.hardware.camera.device@3.3.vendor \
+    android.hardware.camera.device@3.4.vendor \
+    android.hardware.camera.device@3.5.vendor \
+    android.hardware.camera.device@3.6.vendor \
+    android.hardware.camera.device@3.7.vendor:64 \
+    android.hardware.camera.metadata@3.2.vendor:64 \
+    android.hardware.camera.metadata@3.3.vendor:64 \
+    android.hardware.camera.metadata@3.4.vendor:64 \
+    android.hardware.camera.metadata@3.5.vendor:64 \
+    android.hardware.camera.metadata@3.6.vendor:64 \
+    android.hardware.camera.provider@2.4.vendor \
+    android.hardware.camera.provider@2.5.vendor:64 \
+    android.hardware.camera.provider@2.6.vendor:64 \
+    android.hardware.camera.provider@2.7.vendor:64 \
+    android.hardware.cas.native@1.0.vendor \
+    android.hardware.cas@1.0.vendor \
+    android.hardware.cas@1.1.vendor:32 \
+    android.hardware.gatekeeper@1.0.vendor:64 \
+    android.hardware.graphics.allocator-V1-ndk.vendor \
+    android.hardware.graphics.common-V3-ndk.vendor \
+    android.hardware.graphics.composer@2.1.vendor:64 \
+    android.hardware.graphics.composer@2.2.vendor:64 \
+    android.hardware.graphics.composer@2.3.vendor:64 \
+    android.hardware.graphics.composer@2.4.vendor:64 \
+    android.hardware.keymaster@3.0.vendor:64 \
+    android.hardware.keymaster@4.0.vendor:64 \
+    android.hardware.media.c2@1.0.vendor:32 \
+    android.hardware.media.c2@1.1.vendor:32 \
+    android.hardware.neuralnetworks-V4-ndk.vendor:64 \
+    android.hardware.neuralnetworks@1.0.vendor:64 \
+    android.hardware.neuralnetworks@1.1.vendor:64 \
+    android.hardware.neuralnetworks@1.2.vendor:64 \
+    android.hardware.neuralnetworks@1.3.vendor:64 \
+    android.hardware.nfc@1.0.vendor \
+    android.hardware.nfc@1.1.vendor \
+    android.hardware.radio.deprecated@1.0.vendor \
+    android.hardware.radio@1.0.vendor \
+    android.hardware.radio@1.1.vendor \
+    android.hardware.radio@1.2.vendor \
+    android.hardware.secure_element@1.0.vendor \
+    android.hardware.security.keymint-V1-ndk.vendor:64 \
+    android.hardware.sensors@1.0.vendor \
+    android.hardware.sensors@2.0.vendor \
+    android.hardware.sensors@2.1.vendor \
+    android.hardware.thermal@1.0.vendor \
+    android.hardware.thermal@2.0.vendor \
+    android.hardware.weaver-V2-ndk.vendor:64 \
+    android.hardware.wifi@1.0.vendor:64 \
+    android.hardware.wifi@1.1.vendor:64 \
+    android.hardware.wifi@1.2.vendor:64 \
+    android.hardware.wifi@1.3.vendor:64 \
+    android.hardware.wifi@1.4.vendor:64 \
+    android.hardware.wifi@1.5.vendor:64 \
+    android.hardware.wifi@1.6.vendor:64 \
+    android.hidl.allocator@1.0.vendor \
+    android.hidl.memory.block@1.0.vendor \
+    android.media.audio.common.types-V1-cpp.vendor \
+    android.system.keystore2-V1-ndk.vendor:64 \
+    android.system.wifi.keystore@1.0.vendor:64 \
+    libhidltransport.vendor \
+    libhwbinder.vendor \
+    libprotobuf-cpp-full-3.9.1-vendorcompat \
+    libprotobuf-cpp-lite-3.9.1-vendorcompat \
+    libtrusty.vendor \
+    vendor.nxp.nxpese@1.0.vendor:64 \
+    vendor.nxp.nxpnfc_aidl-V1-ndk.vendor:64
 
 # Former VNDK libs needed only by stock blobs without soong deps (-v33 stock libs and blobs
 # replacing an AOSP module): DT_NEEDED entries no module provides
 PRODUCT_PACKAGES += \
     android.hardware.graphics.bufferqueue@1.0.vendor \
     android.hardware.graphics.bufferqueue@2.0.vendor \
-    android.hardware.keymaster-V3-ndk.vendor \
     android.hardware.media.bufferpool@2.0.vendor \
     android.hardware.media.omx@1.0.vendor \
     android.hardware.media@1.0.vendor \
     android.hardware.nfc-V1-ndk.vendor \
-    android.hardware.renderscript@1.0.vendor \
     android.hardware.security.rkp-V2-ndk.vendor \
-    android.hardware.sensors-V1-ndk.vendor \
     android.hardware.wifi.supplicant-V1-ndk.vendor \
-    android.hidl.safe_union@1.0.vendor \
     libminijail.vendor \
-    libradio_metadata.vendor \
     libstagefright_bufferqueue_helper-v33 \
     libcrypto-v33 \
     libssl-v33 \
     libtinyxml2-v33 \
     libui-v33 \
-    libstagefright_foundation-v33.vendor \
-    libstagefright_omx.vendor \
-    libstagefright_xmlparser.vendor
+    libstagefright_foundation-v33.vendor
 
 # AOSP adds vndservice only for shipping level <= 29; the stock vendor had it
 PRODUCT_PACKAGES += \

@@ -342,9 +342,11 @@ PRODUCT_PACKAGES += \
     libui-v33 \
     libstagefright_foundation-v33.vendor
 
-# AOSP adds vndservice only for shipping level <= 29; the stock vendor had it
+# AOSP adds vndservice and vndservicemanager only for shipping level <= 29; the stock vendor
+# has both (vendor binder services)
 PRODUCT_PACKAGES += \
-    vndservice
+    vndservice \
+    vndservicemanager
 
 # Display: stock product brightness map + high-brightness mode (product wins over vendor)
 PRODUCT_COPY_FILES += \

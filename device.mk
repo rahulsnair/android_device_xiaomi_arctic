@@ -159,9 +159,9 @@ $(call inherit-product, hardware/lineage/compat/frameworks/compat.mk)
 # vendor + odm from the stock files (vendor/xiaomi/arctic, extract-files.py)
 $(call inherit-product, vendor/xiaomi/arctic/arctic-vendor.mk)
 
-# Keep the AOSP/Lineage default vendor HALs/rild out of /vendor, next to the stock ones (see
-# Android.bp). No VNDK APEX: the stock blobs load the A16 vendor variants of the
-# former VNDK libs from /vendor/lib*, which the blob modules pull in as shared_libs.
+# Keep the AOSP rild stack out (stock urild, see Android.bp). No VNDK APEX: the stock blobs load
+# the A16 vendor variants of the former VNDK libs from /vendor/lib*, which the blob modules pull
+# in as shared_libs.
 PRODUCT_PACKAGES += \
     arctic_vendor_base_overrides \
     arctic_vendor_firmware_tsx_data

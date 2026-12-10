@@ -23,6 +23,8 @@ allow create_spl_link vendor_toolbox_exec:file execute_no_trans;
 allow create_spl_link sysfs_devices_block:dir r_dir_perms;
 allow create_spl_link sysfs_devices_block:file getattr;
 allow create_spl_link { sysfs_memory sysfs_dpu sysfs_block }:file getattr;
-# The PMIC LED dirs are sysfs_leds (genfs_contexts); the find walk lists them.
+# The PMIC LED and extcon dirs are sysfs_leds / sysfs_extcon (genfs_contexts); the find walk lists them.
 allow create_spl_link sysfs_leds:dir r_dir_perms;
 allow create_spl_link sysfs_leds:file getattr;
+allow create_spl_link sysfs_extcon:dir r_dir_perms;
+allow create_spl_link sysfs_extcon:file getattr;

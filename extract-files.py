@@ -710,7 +710,25 @@ blob_fixups: blob_fixups_user_type = {
     .regex_replace(r'(?m)^(    write /sys/devices/system/cpu/cpufreq/policy\d/scaling_governor) uscfreq$', r'\1 schedutil')
     .regex_replace(r'(?m)^    write /sys/devices/system/cpu/cpufreq/policy\d/uscfreq/[^\n]*\n', '')
     # AOSP task_profiles.json defines no vip-sched cgroup; avoid Invalid argument on boot
-    .regex_replace(r'(?m)^    write /proc/sys/unisched/group_ctl/vip-sched/[^\n]*\n', ''),
+    .regex_replace(r'(?m)^    write /proc/sys/unisched/group_ctl/vip-sched/[^\n]*\n', '')
+    # UFS reports 512 KB io_opt, causing Linux to default sda/sdb/sdc to 1024 KB readahead;
+    # lower raw UFS LUNs to 128 KB during on init (dm-* devices are tuned in swappiness.sh)
+    .regex_replace(
+        r'(?m)^(\twrite /sys/block/sda/queue/iosched/prio_aging_expire 100000)\n\n',
+        r'\1\n\twrite /sys/block/sda/queue/read_ahead_kb 128\n'
+        r'\twrite /sys/block/sdb/queue/read_ahead_kb 128\n'
+        r'\twrite /sys/block/sdc/queue/read_ahead_kb 128\n\n',
+    ),
+    # Lower 1024 KB UFS-inherited readahead on dm-* partitions (userdata/system/vendor/etc.) to 128 KB
+    'vendor/bin/swappiness.sh': blob_fixup().regex_replace(
+        r'(?m)^(# SPDX-License-Identifier: LicenseRef-Unisoc-General-1\.0\n)\n(init_value=)',
+        r'\1\nfor ra in /sys/block/dm-*/queue/read_ahead_kb; do\n'
+        r'        [ -w "$ra" ] || continue\n'
+        r'        if [ "$(cat "$ra")" = "1024" ]; then\n'
+        r'                echo 128 > "$ra"\n'
+        r'        fi\n'
+        r'done\n\n\2',
+    ),
     # ZRAM: avoid 8-page swap-in readahead (match init.ram.native.rc) and increase ZRAM size
     # from 62% (~2.26 GiB) to 75% (~2.73 GiB) on 4 GiB RAM
     'vendor/etc/init/hw/init.ram.gms.rc': blob_fixup()

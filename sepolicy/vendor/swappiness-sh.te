@@ -1,0 +1,10 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# swappiness.sh lowers oversized 1024 KB UFS-inherited readahead on /sys/block/dm-*.
+allow swappiness-sh sysfs:dir r_dir_perms;
+allow swappiness-sh sysfs:lnk_file read;
+allow swappiness-sh sysfs_dm:dir r_dir_perms;
+allow swappiness-sh sysfs_dm:file rw_file_perms;

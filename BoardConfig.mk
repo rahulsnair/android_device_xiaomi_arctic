@@ -418,7 +418,6 @@ VENDOR_SECURITY_PATCH := 2026-03-05
 BOOT_SECURITY_PATCH := 2026-03-05
 
 # SELinux: Unisoc platform policy (vendor + system_ext), then the arctic (Xiaomi/Longcheer) part
-# (sepolicy/README.md).
 include device/unisoc/sepolicy_vndr/SEPolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 BOARD_ODM_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/odm

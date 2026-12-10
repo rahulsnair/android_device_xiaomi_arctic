@@ -147,8 +147,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib/sensors.camera.light.so',
     ): blob_fixup().replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v33.so'),
     # libui: A16's GraphicBuffer is ~0xd30 bytes (v33 ~0x100) and the stock blobs construct it
-    # themselves -> heap overrun (camera provider crash). v33 libui also has the symbols
-    # the libui_shim compat lib provided.
+    # themselves -> heap overrun (camera provider crash). v33 libui also keeps the symbols
+    # these blobs import that A16 libui dropped.
     (
         'odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl',
         'odm/bin/mrmd_trusty',

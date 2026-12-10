@@ -131,13 +131,6 @@
         </interface>
     </hal>
     <hal format="aidl">
-        <name>vendor.sprd.hardware.boot</name>
-        <interface>
-            <name>IUniBootControl</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="aidl">
         <name>vendor.sprd.hardware.connmgr</name>
         <interface>
             <name>IConnmgr</name>
@@ -313,14 +306,6 @@
         <version>1.0</version>
         <interface>
             <name>IConnmgr</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl">
-        <name>vendor.sprd.hardware.boot</name>
-        <version>1.2</version>
-        <interface>
-            <name>IBootControl</name>
             <instance>default</instance>
         </interface>
     </hal>

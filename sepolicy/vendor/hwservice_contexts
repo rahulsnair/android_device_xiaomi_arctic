@@ -1,5 +1,4 @@
 vendor.goodix.hardware.biometrics.fingerprint::IGoodixFingerprintDaemon u:object_r:android_fp_hwservice:s0
 vendor.goodix.hardware.biometrics.fingerprint::IGoodixFingerprintDaemonExt u:object_r:android_fp_hwservice:s0
-vendor.xiaomi.hardware.cld::ICld u:object_r:hal_health_storage_hwservice:s0
 vendor.xiaomi.hardware.fx.tunnel::IMiFxTunnel u:object_r:android_fp_hwservice:s0
 vendor.xiaomi.hardware.micharge::IMiCharge u:object_r:hal_micharge_hwservice:s0

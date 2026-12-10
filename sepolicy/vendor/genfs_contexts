@@ -12,3 +12,6 @@ genfscon sysfs /sys/devices/virtual/touch/touch_dev/palm_sensor u:object_r:sysfs
 genfscon sysfs /devices/virtual/power_supply/batt_verify/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/soc:ap-apb/20110000.i2c/i2c-4/4-001a/power_supply/sgm41513_charger/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/charger-manager/power_supply/bms/wakeup u:object_r:sysfs_wakeup:s0
+
+# Board GPIO extcon (system_server's extcon observer reads cable.N/name).
+genfscon sysfs /devices/platform/extcon-gpio/extcon u:object_r:sysfs_extcon:s0

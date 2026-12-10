@@ -23,3 +23,6 @@ allow create_spl_link vendor_toolbox_exec:file execute_no_trans;
 allow create_spl_link sysfs_devices_block:dir r_dir_perms;
 allow create_spl_link sysfs_devices_block:file getattr;
 allow create_spl_link { sysfs_memory sysfs_dpu sysfs_block }:file getattr;
+# The PMIC LED dirs are sysfs_leds since A5 (genfs_contexts); the find walk lists them.
+allow create_spl_link sysfs_leds:dir r_dir_perms;
+allow create_spl_link sysfs_leds:file getattr;

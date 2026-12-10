@@ -2,10 +2,15 @@
 
 | Dir | Partition | What |
 |---|---|---|
-| `unisoc/vendor/` | vendor | Unisoc SoC part (ums9230 / T7250 platform: modem, WCN, GNSS, camera, codec2, Trusty, UFS labels, ...). Must not name a type or attribute declared in `vendor/`, so it can become a shared Unisoc repo later (like `device/mediatek/sepolicy_vndr`). |
+| `unisoc/vendor/` | vendor | Unisoc SoC part (ums9230 / T7250 platform: modem, WCN, GNSS, camera, codec2, Trusty, UFS labels, ...). |
+| `unisoc/system_ext/` | system_ext | Unisoc system_ext public types the Unisoc vendor policy uses (+ frozen API-33 copy and compat maps), Unisoc IMS. |
 | `vendor/` | vendor | arctic part: Xiaomi / Longcheer daemons and HALs (mi*, displayfeature, citsensorservice, face unlock, fingerprint chips, thermal, touch), the Xiaomi partitions, and arctic additions to Unisoc or platform domains. |
 | `odm/` | odm | Stock odm policy (fingerprint HALs). |
-| `system_ext/` | system_ext | Unisoc/Xiaomi public types the stock vendor expects, IMS, stock property labels. |
+| `system_ext/` | system_ext | Stock (HyperOS) system-side property labels the stock vendor reads. |
+
+Everything under `unisoc/` must not name a type or attribute declared outside it, so it can become a
+shared Unisoc repo later (like `device/mediatek/sepolicy_vndr`) by moving the directory
+(Workdir `tools/sepolicy-harness.py` checks this).
 
 ## Conventions
 - One `<domain>.te` per source domain. Types that belong to a domain (`X`, `X_exec`, `X_tmpfs`) are

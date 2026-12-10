@@ -424,15 +424,15 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/vendor $(DEVICE_PAT
 BOARD_ODM_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/odm
 
 # SELinux system_ext policy.
-# Unisoc/Xiaomi system_ext public types the stock vendor policy expects (generated, see
-# sepolicy/system_ext/public/unisoc_types.te) + their frozen API-33 copy for the mapping.
-SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/public
-SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/private
-# Unisoc IMS (ims_bridged, IMS binder services), hand-written; private/ is generated.
-SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/ims
-# Stock system-side property labels the stock vendor reads (else default_prop denials).
+# Unisoc system_ext public types the Unisoc vendor policy uses (stock system_ext public policy,
+# sepolicy/unisoc/system_ext/public/unisoc_types.te) + their frozen API-33 copy for the mapping.
+SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/system_ext/public
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/system_ext/private
+# Unisoc IMS (ims_bridged, IMS binder services).
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/system_ext/ims
+BOARD_SYSTEM_EXT_SEPOLICY_PREBUILT_DIRS += $(DEVICE_PATH)/sepolicy/unisoc/system_ext
+# Stock (HyperOS) system-side property labels the stock vendor reads (else default_prop denials).
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/stock-props
-BOARD_SYSTEM_EXT_SEPOLICY_PREBUILT_DIRS += $(DEVICE_PATH)/sepolicy/system_ext
 
 # VINTF: stock vendor manifest (minus its <sepolicy> 33.0: assemble_vintf adds ours; minus
 # camera.provider@2.4, vendor.sprd.hardware.enhance/network, which stock fragments also declare:

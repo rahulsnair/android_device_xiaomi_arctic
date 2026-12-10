@@ -5,7 +5,6 @@ android.hardware.neuralnetworks.IDevice/xtensa-xtensa u:object_r:hal_neuralnetwo
 android.hardware.security.keymint.IKeyMintDevice/strongbox u:object_r:hal_keymint_service:s0
 android.hardware.security.keymint.IRemotelyProvisionedComponent/strongbox u:object_r:hal_keymint_service:s0
 android.hardware.security.sharedsecret.ISharedSecret/strongbox u:object_r:hal_sharedsecret_service:s0
-mi_nfc u:object_r:nfc_service:s0
 vendor.nxp.nxpnfc_aidl.INxpNfc/default u:object_r:vendor_hal_nxpnfc_service:s0
 vendor.sprd.hardware.cplog_svc.ILogTransportInductor/default u:object_r:hal_cplog_svcaidl_service:s0
 vendor.sprd.hardware.cplog_svc.ISysLogControl/default u:object_r:hal_cplog_svcaidl_service:s0

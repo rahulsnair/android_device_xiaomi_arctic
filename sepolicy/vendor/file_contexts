@@ -7,6 +7,8 @@
 /(vendor|system/vendor)/bin/displayfeature u:object_r:vendor_displayfeature_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint-service u:object_r:hal_fingerprint_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.example u:object_r:hal_fingerprint_default_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.dumpstate-service.xiaomi u:object_r:hal_dumpstate_impl_exec:s0
+/(vendor|system/vendor)/bin/hw/vendor.xiaomi.hardware.cld@1.0-service u:object_r:hal_health_storage_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor.xiaomi.hardware.micharge@1.0-service u:object_r:hal_micharge_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.silead\.hardware\.fingerprintext-service u:object_r:hal_fingerprint_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.silead\.hardware\.fingerprintext@1\.0-service u:object_r:hal_fingerprint_default_exec:s0

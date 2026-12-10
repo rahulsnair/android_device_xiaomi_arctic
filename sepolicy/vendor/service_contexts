@@ -1,6 +1,7 @@
 android.hardware.biometrics.fingerprint.IFingerprint/default u:object_r:hal_fingerprint_service:s0
 com.fingerprints.fpc.extension.IFpcExtension/default u:object_r:hal_fingerprint_service:s0
 com.goodix.FingerprintService u:object_r:hal_fingerprint_service:s0
+mi_nfc u:object_r:nfc_service:s0
 vendor.silead.hardware.fingerprintext.ISileadFingerprint/default u:object_r:silead_fp_service:s0
 vendor.xiaomi.hardware.display.mihwcextension.IMiHwcExtension/default u:object_r:vendor_hal_hwcextension_xiaomi_service:s0
 vendor.xiaomi.hardware.displayfeature_aidl.IDisplayFeature/default u:object_r:vendor_hal_displayfeature_xiaomi_service:s0

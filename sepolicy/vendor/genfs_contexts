@@ -16,3 +16,7 @@ genfscon sysfs /devices/platform/charger-manager/power_supply/bms/wakeup u:objec
 # Board GPIO extcon (system_server's extcon observer reads cable.N/name).
 genfscon sysfs /devices/platform/extcon-gpio/extcon u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/soc/soc:ap-apb/20150000.spi/spi_master/spi3/spi3.0/ts_suspend u:object_r:sysfs_touchpanel:s0
+
+# Xiaomi memory info driver (DDR vendor, UFS)
+genfscon sysfs /devices/virtual/mi_memory/mi_memory_device/ddr/ddr_vendor u:object_r:sysfs_memory:s0
+genfscon sysfs /devices/virtual/mi_memory/mi_memory_device/ufshcd0 u:object_r:sysfs_memory:s0

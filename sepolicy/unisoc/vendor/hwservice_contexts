@@ -23,4 +23,3 @@ vendor.sprd.hardware.trusty::ITrustyClientProvider u:object_r:hal_trustyclient_h
 vendor.sprd.hardware.tui::ITui u:object_r:hal_tui_hwservice:s0
 vendor.sprd.hardware.wifi.hostapd::IHostapd u:object_r:hal_hostapd_hwservice:s0
 vendor.tms.tmsnfc::ITmsNfc u:object_r:tmsnfc_hwservice:s0
-vendor.xiaomi.hardware.cld::ICld u:object_r:hal_health_storage_hwservice:s0

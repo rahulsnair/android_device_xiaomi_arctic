@@ -58,7 +58,7 @@ vendor/bin/hw/android.hardware.gatekeeper@1.0-service.trusty|57ddd1b0014ebe0f35a
 vendor/bin/hw/android.hardware.graphics.allocator@4.0-service|e53c6ea74e92da7dbe8fcf54a39b16546f7ba123
 vendor/bin/hw/android.hardware.media.c2@1.1-unisoc-service|35cde6d55d588d2118c1cec982eff9ab44b207f2
 vendor/bin/hw/android.hardware.neuralnetworks@aidl-service-armnn-gpu;DISABLE_CHECKELF|7859ff799da429038c93f338416ddda03259b6d1
-vendor/bin/hw/android.hardware.nfc-service.nxp;DISABLE_DEPS;MODULE=android.hardware.nfc-service.nxp|b488e5d0d8080771ba50c1fbacd6e276b787cabf
+vendor/bin/hw/android.hardware.nfc-service.nxp;MODULE=android.hardware.nfc-service.nxp;DISABLE_CHECKELF|b488e5d0d8080771ba50c1fbacd6e276b787cabf
 vendor/bin/hw/android.hardware.security.keymint@2.0-unisoc.service.trusty|04631464b2feb18beb04ff491e97446a26623329
 vendor/bin/hw/android.hardware.wifi@1.0-service|34ba1e8c1ba7f13dfec943afffd2af850ddab283
 vendor/bin/hw/hostapd|653a6da8813a7bfad24f14ae19695fa7da7cf338
@@ -6123,7 +6123,7 @@ vendor/lib/arm.graphics-V5-ndk.so|8c881643c92ad27941a4a28448dc065753d925e0
 vendor/lib/audioclient-types-aidl-cpp.so:vendor/lib/audioclient-types-aidl-cpp-v33.so;FIX_SONAME;DISABLE_CHECKELF|8ba4717fe700ceb3bafe744a7e4a03b4cbb15eac
 vendor/lib/av-types-aidl-cpp.so:vendor/lib/av-types-aidl-cpp-v33.so;FIX_SONAME|f3d19c0badece5514e31887d903ce1fdd8858c62
 vendor/lib/btaudio_offload_if.so|7e61e0c37f4e1df6754e9d9de6cc812ae871a2eb
-vendor/lib/camera.device@1.0-impl.so;DISABLE_DEPS;MODULE=camera.device@1.0-impl|ceb992782bff41a34f5c987ddf87e37bdfe8bcd0
+vendor/lib/camera.device@1.0-impl.so;MODULE=camera.device@1.0-impl|ceb992782bff41a34f5c987ddf87e37bdfe8bcd0
 vendor/lib/camera.device@3.2-impl-sprd.so|59953af322736eeb4c24921cb4d0484126c8a87d
 vendor/lib/camera.device@3.3-impl-sprd.so|4687761b5a0c4de0110d35e809888c99dcd97d1e
 vendor/lib/camera.device@3.4-external-impl-sprd.so|e4d52e7929278934176546a98111a021aa82e113
@@ -6196,7 +6196,7 @@ vendor/lib/libcambr_isp2.7.so|21e10cfc343e74c4ac6b418de1d740e97b377332
 vendor/lib/libcamcalitestcore.so|24179002acd89111acb8697fbe620f1828b6bef6
 vendor/lib/libcamcommon.so|26a60294a1beafa4058b1dce293f2e03988dc206
 vendor/lib/libcamdfa.so|f84dbacd96f4deff8e953a8302db02fb6b3fdafa
-vendor/lib/libcamera2ndk_vendor.so;DISABLE_DEPS;MODULE=libcamera2ndk_vendor|823cc56c0f8eb2a5153161cc109fa73098a6d55e
+vendor/lib/libcamera2ndk_vendor.so;MODULE=libcamera2ndk_vendor|823cc56c0f8eb2a5153161cc109fa73098a6d55e
 vendor/lib/libcamevent.so|efa7ff8caed0cef69f477601c9c1f52a7dc727fb
 vendor/lib/libcamfacebeauty.so|f0c860307559978859d2961b301a0ca47ea1b300
 vendor/lib/libcamfaceskinseg.so|706e68cce292965562cb4d843c06471107c45106
@@ -6332,7 +6332,7 @@ vendor/lib/librpmbclient.so|8a163c02d2d4abc2464b43ecb2963170f1317488
 vendor/lib/libsecrpmbdata.so|e0e59f163b3227afcfce662d7df9721d99269936
 vendor/lib/libsecrpmbdata_platform.so|ba3f23a78a34182b0d6323d40b1df062055a7e44
 vendor/lib/libsecure_backup_ca.so|dcd856c7ac1933481231ad8e50026cfc1853ab99
-vendor/lib/libsensorndkbridge.so;DISABLE_DEPS;MODULE=libsensorndkbridge|4e5c374efc30dbf3c291ba2e4785060fdde1f3b6
+vendor/lib/libsensorndkbridge.so;MODULE=libsensorndkbridge|4e5c374efc30dbf3c291ba2e4785060fdde1f3b6
 vendor/lib/libsfplugin_ccodec_utils.so:vendor/lib/libsfplugin_ccodec_utils-v33.so;FIX_SONAME|ed1788571c3c88a617782956eede763a7e2eba28
 vendor/lib/libshmemcompat.so:vendor/lib/libshmemcompat-v33.so;FIX_SONAME|8511a52df0efec37182b39e784e0c4a93ee753a7
 vendor/lib/libshmemutil.so:vendor/lib/libshmemutil-v33.so;FIX_SONAME|829c2eb18547ce205af0a047cb8e1003d5057277
@@ -6411,7 +6411,7 @@ vendor/lib/libteecPlatform.so|f99dbde8e847a0d1e3eadbb4da4ca19bc9afb103
 vendor/lib/libteeproduction.so|4fcbf5c2b36b89d87573278a042a7d6230628e57
 vendor/lib/libtensorflowlite_c.so:vendor/lib/libtensorflowlite_c-v33.so;FIX_SONAME|ace26eb6b5de5644c0bf72d1061b58dfaac2f003
 vendor/lib/libtinyalsa.so:vendor/lib/libtinyalsa-v33.so;FIX_SONAME|f2300e87337ef926f3bbb90b9269d4dd3e45ed96
-vendor/lib/libtinycompress.so;DISABLE_DEPS;MODULE=libtinycompress|86b2b3bf6a1300bad716bfb5aec0c0153d75273d
+vendor/lib/libtinycompress.so;MODULE=libtinycompress|86b2b3bf6a1300bad716bfb5aec0c0153d75273d
 vendor/lib/libtinycompress_unisoc.so|0a1acbd108230b8d95f8f6fc2d9c067e8a9637da
 vendor/lib/libtrustyHalHelper.so|6f86142e0bfaa3cc5473048d08d3713e06d4a9c8
 vendor/lib/libumnn.so|e73248849da7c042e195cd581f64e9c99b8f4bb6
@@ -6529,7 +6529,7 @@ vendor/lib64/arm.graphics-V5-ndk.so|a99bf0312e9a047cd371cd0151b5abb92932fc21
 vendor/lib64/audioclient-types-aidl-cpp.so:vendor/lib64/audioclient-types-aidl-cpp-v33.so;FIX_SONAME;DISABLE_CHECKELF|2601ef1f42a99ca2edd383f23b51e6765c9ce4b0
 vendor/lib64/av-types-aidl-cpp.so:vendor/lib64/av-types-aidl-cpp-v33.so;FIX_SONAME|1936b38171ef3ad074c2090c9ea7d7450c40bb60
 vendor/lib64/btaudio_offload_if.so|093eddd26503b67bbd837eb5d50344a4c82f0314
-vendor/lib64/camera.device@1.0-impl.so;DISABLE_DEPS;MODULE=camera.device@1.0-impl|01686a18508e3037cc430f89d1ccb686586e1857
+vendor/lib64/camera.device@1.0-impl.so;MODULE=camera.device@1.0-impl|01686a18508e3037cc430f89d1ccb686586e1857
 vendor/lib64/camera.device@3.2-impl-sprd.so|8c16f0a6c79f914592f32746371fcb90f627e7ea
 vendor/lib64/camera.device@3.2-impl.so:vendor/lib64/camera.device@3.2-impl-v33.so;FIX_SONAME|0149be137fce846c5ea09ac93ef54f153ffca221
 vendor/lib64/camera.device@3.3-impl-sprd.so|269ecd537703d4da5f127be50cc0db5bd7a71121
@@ -6609,7 +6609,7 @@ vendor/lib64/libcambr_isp2.7.so|0b80ba9a1b5c1c9c129384c171cbea2d2c7e596c
 vendor/lib64/libcamcalitestcore.so|32236827f0714a6cdad14bcc319fe2a75b754426
 vendor/lib64/libcamcommon.so|a6966277a832f38c7d830ebb4bce0e514649545b
 vendor/lib64/libcamdfa.so|dfa87b23b7119ab7ee9d47cd31d6d964de7b15f2
-vendor/lib64/libcamera2ndk_vendor.so;DISABLE_DEPS;MODULE=libcamera2ndk_vendor|574130febc48cb51ebcc5e8641d764161464338f
+vendor/lib64/libcamera2ndk_vendor.so;MODULE=libcamera2ndk_vendor|574130febc48cb51ebcc5e8641d764161464338f
 vendor/lib64/libcamevent.so|33189329c6dcbefea0d501481686ed51fa3145b7
 vendor/lib64/libcamfacebeauty.so|80721169516680ace2cc48f608837ff30b3b241c
 vendor/lib64/libcamfaceskinseg.so|e0029bbb39413f3c8186c64aa3f353999cd34793
@@ -6741,7 +6741,7 @@ vendor/lib64/librpmbclient.so|e83318d5289663d8dc9e63125e186163f9428be0
 vendor/lib64/libsecrpmbdata.so|ae9ce46068cea78d0fe5ec747e58374956bef30f
 vendor/lib64/libsecrpmbdata_platform.so|a4d3fedd58effaf95ac5bd877a03672755c09428
 vendor/lib64/libsecure_backup_ca.so|67afe62ca3173825c32852e08df48192f3ccacd8
-vendor/lib64/libsensorndkbridge.so;DISABLE_DEPS;MODULE=libsensorndkbridge|850979012af3ab3984fa7e026ba078ef19f87db3
+vendor/lib64/libsensorndkbridge.so;MODULE=libsensorndkbridge|850979012af3ab3984fa7e026ba078ef19f87db3
 vendor/lib64/libsfplugin_ccodec_utils.so:vendor/lib64/libsfplugin_ccodec_utils-v33.so;FIX_SONAME|2822eb8455c5f399004e1f5ddd747120561e219c
 vendor/lib64/libshmemcompat.so:vendor/lib64/libshmemcompat-v33.so;FIX_SONAME|1945a0ab64fc4e9f1a1d284f853e25afca29d69c
 vendor/lib64/libshmemutil.so:vendor/lib64/libshmemutil-v33.so;FIX_SONAME|58dcbb8dfd55d754b3480677e8efbe92fa9f0410
@@ -6824,7 +6824,7 @@ vendor/lib64/libtensorflowlite_aiengine.so|6cf86d97bc57e927b24d82271bf2e3cd21ad4
 vendor/lib64/libtensorflowlite_c.so:vendor/lib64/libtensorflowlite_c-v33.so;FIX_SONAME|38e8a44cf379f33dcaf2f031fe51b6e36abf8513
 vendor/lib64/libtextclassifier_hash.so:vendor/lib64/libtextclassifier_hash-v33.so;FIX_SONAME|f33587066510a0291fcc8a0af6e6472904c8ab9a
 vendor/lib64/libtinyalsa.so:vendor/lib64/libtinyalsa-v33.so;FIX_SONAME|ad7735e9ef386ee056f05be6f2a994268c6bc5da
-vendor/lib64/libtinycompress.so;DISABLE_DEPS;MODULE=libtinycompress|d96a3c0e91e270d3196d7582a31ed2d1df4c2bd4
+vendor/lib64/libtinycompress.so;MODULE=libtinycompress|d96a3c0e91e270d3196d7582a31ed2d1df4c2bd4
 vendor/lib64/libtinycompress_unisoc.so|4e3f53ceef955eec69782c6ea156740f75d4085a
 vendor/lib64/libtrustyHalHelper.so|6782078f9e1a28a88e9c017a579da6b57f127466
 vendor/lib64/libumnn.so|baa254b197837073ed25d68c7b19e1f4b8a586d9
@@ -6837,7 +6837,7 @@ vendor/lib64/libvideo_share_memory.so|cccbc307d9e9d24f10478f2be6dc3a6d2ec62447
 vendor/lib64/libvideonr.so|ea275222c310421c76280545420fb828bcdb7f59
 vendor/lib64/libvsp_ca.so|1016a0d3c022cb8191910a836ecb2779e4d475a2
 vendor/lib64/libwcn-vendor.so|341069537f1e6b83752059ba86fff53e83ab7127
-vendor/lib64/libwifi-hal.so;DISABLE_DEPS;MODULE=libwifi-hal|dff8f40dd2a37fd065572df27f8c3964a25bbbc9
+vendor/lib64/libwifi-hal.so;MODULE=libwifi-hal|dff8f40dd2a37fd065572df27f8c3964a25bbbc9
 vendor/lib64/libxml2bin.so|12e01cfd3aca6b15154f7841ee608e51e95313e3
 vendor/lib64/libxtm1.5.so|283b6f2eb9d78fa4e3ef39e9b11abde52ba61906
 vendor/lib64/libxtm2.5.so|d164a35a975becec06d50dc23a609bb1464dfe77

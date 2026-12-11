@@ -323,18 +323,10 @@ PRODUCT_PACKAGES += \
     vendor.nxp.nxpese@1.0.vendor:64 \
     vendor.nxp.nxpnfc_aidl-V1-ndk.vendor:64
 
-# Former VNDK libs needed only by stock blobs without soong deps (-v33 stock libs and blobs
-# replacing an AOSP module): DT_NEEDED entries no module provides
+# Former VNDK / AIDL libs needed by DISABLE_DEPS overrides, lib_fixup_remove blobs, or dlopen
 PRODUCT_PACKAGES += \
-    android.hardware.graphics.bufferqueue@1.0.vendor \
-    android.hardware.graphics.bufferqueue@2.0.vendor \
-    android.hardware.media.bufferpool@2.0.vendor \
-    android.hardware.media.omx@1.0.vendor \
-    android.hardware.media@1.0.vendor \
-    android.hardware.nfc-V1-ndk.vendor \
     android.hardware.security.rkp-V2-ndk.vendor \
     android.hardware.wifi.supplicant-V1-ndk.vendor \
-    libminijail.vendor \
     libcrypto-v33 \
     libssl-v33 \
     libtinyxml2-v33 \

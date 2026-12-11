@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Android fstab file for charge-mode
 # <src>                    <mnt_point>  <type>  <mnt_flags and options>            			 <fs_mgr_flags>
 /dev/block/by-name/cache /cache f2fs noatime,nosuid,nodev,discard wait,check,formattable

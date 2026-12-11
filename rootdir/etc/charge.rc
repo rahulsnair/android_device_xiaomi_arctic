@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
+# SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0
+#
+
 on charger-fs
     mkdir /mnt/vendor 0775 system system
     mount ext4 /dev/block/by-name/prodnv /mnt/vendor

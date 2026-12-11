@@ -21,7 +21,6 @@ on post-fs
 
 on post-fs-data
     setprop vold.post_fs_data_done 1
-    setprop debug.sf.latch_unsignaled 1
     restorecon_recursive /mnt/rescue
     #Thermal
     mkdir /data/vendor/thermal 0771 root system

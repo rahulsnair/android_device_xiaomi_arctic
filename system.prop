@@ -14,3 +14,6 @@ persist.device_config.mglru_native.lru_gen_config=core_and_mm_walk
 dalvik.vm.usap_pool_enabled=true
 dalvik.vm.usap_pool_size_max=2
 dalvik.vm.usap_pool_size_min=1
+
+# Rendering: enable HWUI ADPF hint sessions for UIThread + RenderThread
+debug.hwui.use_hint_manager=true

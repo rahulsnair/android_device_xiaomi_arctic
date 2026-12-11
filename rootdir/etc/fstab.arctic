@@ -5,8 +5,8 @@
 # Stock fstab.arctic without the mi_ext mount, the Xiaomi overlays onto /system /product
 # /system_ext (mi_ext/pangu) and the formattable /cache (stock maps it to "rescue").
 # rescue is latemount: vold unmounts /mnt/* at start (VolumeManager::unmountAll) and races the --early mount.
-system /system erofs ro wait,logical,first_stage_mount,slotselect
 system /system ext4 ro,barrier=1 wait,logical,first_stage_mount,slotselect
+system /system erofs ro wait,logical,first_stage_mount,slotselect
 /dev/block/by-name/prodnv /mnt/vendor ext4 noatime,nosuid,nodev,nomblk_io_submit,noauto_da_alloc wait,first_stage_mount,check
 system_ext /system_ext ext4 ro,barrier=1 wait,logical,first_stage_mount,slotselect
 system_ext /system_ext erofs ro wait,logical,first_stage_mount,slotselect
@@ -16,6 +16,8 @@ product /product ext4 ro,barrier=1 wait,logical,first_stage_mount,slotselect
 product /product erofs ro wait,logical,first_stage_mount,slotselect
 vendor_dlkm /vendor_dlkm erofs ro wait,avb=vbmeta_system_ext,logical,first_stage_mount,slotselect
 system_dlkm /system_dlkm erofs ro wait,avb=vbmeta_system_ext,logical,first_stage_mount,slotselect
+/dev/block/by-name/vbmeta_system /vbmeta_system emmc defaults wait,first_stage_mount,slotselect,avb=vbmeta_system
+/dev/block/by-name/vbmeta_product /vbmeta_product emmc defaults wait,first_stage_mount,slotselect,avb=vbmeta_product
 /dev/block/by-name/metadata /metadata f2fs nodev,noatime,nosuid wait,formattable,first_stage_mount,check
 /dev/block/by-name/metadata /metadata ext4 nodev,noatime,nosuid,errors=panic wait,formattable,first_stage_mount,check
 /dev/block/by-name/userdata /data f2fs noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,inline_xattr,inline_data,inlinecrypt,fsync_mode=nobarrier,atgc latemount,wait,quota,check,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized,keydirectory=/metadata/vold/metadata_encryption,reservedsize=128M,checkpoint=fs,formattable

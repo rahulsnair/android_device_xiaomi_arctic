@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: The LineageOS Project
+# Copyright (C) 2026 The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 
 # Audio: volume steps = the stock engine's indexMax (odm/etc/audio_policy_engine_stream_volumes_mi.xml)

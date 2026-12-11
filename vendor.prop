@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: The LineageOS Project
+# Copyright (C) 2026 The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
 # Stock vendor properties (OS3.0.5.0.WBVINXM) that something on the device reads and the build

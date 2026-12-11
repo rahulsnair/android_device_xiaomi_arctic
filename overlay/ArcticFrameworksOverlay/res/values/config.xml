@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    SPDX-FileCopyrightText: The LineageOS Project
+    Copyright (C) 2026 The LineageOS Project
     SPDX-License-Identifier: Apache-2.0
     Device configuration for arctic (720x1600, 320 dpi). Values from the stock HyperOS
     OS3.0.5.0.WBVINXM product overlays: DevicesAndroidOverlay (cutout, corners, status bar)

@@ -894,9 +894,9 @@ on property:ro.vendor.ioscheduler.config=bfq && property:vold.sdcard0.state=moun
 	#
 	write /sys/block/mmcblk1/queue/scheduler bfq
 
-# Set sched_util_clamp_min_rt_default 0 after boot_completed
+# Give RT threads (SurfaceFlinger, HWC, audio) a 25% uclamp floor on schedutil
 on property:sys.boot_completed=1
-	write /proc/sys/kernel/sched_util_clamp_min_rt_default 0
+	write /proc/sys/kernel/sched_util_clamp_min_rt_default 256
 # device/sprd/vnd_mpool/module/vendor/performance/main.rc
 # SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
 # SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0
@@ -963,6 +963,16 @@ on init
 
 on late-init
 
+on early-boot
+    write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/top-app/cpu.uclamp.min 10
+    write /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/foreground/cpu.uclamp.min 5
+    write /dev/cpuctl/rt/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/rt/cpu.uclamp.min 20
+    write /dev/cpuctl/background/cpu.uclamp.max 50
+    write /dev/cpuctl/system-background/cpu.uclamp.max 50
+
 on property:sys.boot_completed=1
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor schedutil
     write /sys/devices/system/cpu/cpufreq/policy6/scaling_governor schedutil
@@ -972,6 +982,15 @@ on property:sys.boot_completed=1
     write /dev/cpuset/foreground/cpus 0-7
     write /dev/cpuset/background/cpus 0-3
     write /dev/cpuset/system-background/cpus 0-5
+    # uclamp baseline for upstream schedutil
+    write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/top-app/cpu.uclamp.min 10
+    write /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/foreground/cpu.uclamp.min 5
+    write /dev/cpuctl/rt/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/rt/cpu.uclamp.min 20
+    write /dev/cpuctl/background/cpu.uclamp.max 50
+    write /dev/cpuctl/system-background/cpu.uclamp.max 50
 # device/sprd/vnd_mpool/module/vendor/app/settings/main.rc
 # SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
 # SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0

@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Unisoc IMS stack (VoLTE / VoWiFi), from stock OS3.0.5.0.WBVINXM.
 # The vendor side (IMS radio AIDL HAL, vowifi, overlays) comes with the vendor blobs.
 # Extract with: ./extract-files.py <dir holding system/ system_ext/ product/ trees>

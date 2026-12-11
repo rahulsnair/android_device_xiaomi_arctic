@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 genfscon proc /tp_earphone u:object_r:proc_touchpad:s0
 genfscon proc /tp_gesture u:object_r:proc_touchpad:s0
 genfscon proc /tp_grip_area u:object_r:proc_touchpad:s0

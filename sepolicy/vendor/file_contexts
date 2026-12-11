@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 /(odm|vendor/odm|system/vendor)/bin/mrmd_trusty u:object_r:hal_mrm_default_exec:s0
 /(odm|vendor/odm|vendor|system/vendor)/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl u:object_r:vendor_hal_citsensorservice_xiaomi_default_exec:s0
 /(odm|vendor|system/vendor)/bin/hw/android\.hardware\.weaver u:object_r:hal_miweaver_default_exec:s0

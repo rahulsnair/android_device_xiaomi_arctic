@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 persist.vendor.sys.fp.info u:object_r:vendor_fp_prop:s0
 persist.vendor.sys.fp.module u:object_r:vendor_fp_prop:s0
 persist.vendor.sys.fp.uid u:object_r:vendor_fp_prop:s0

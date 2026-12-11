@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 android.hardware.biometrics.fingerprint.IFingerprint/default u:object_r:hal_fingerprint_service:s0
 com.fingerprints.fpc.extension.IFpcExtension/default u:object_r:hal_fingerprint_service:s0
 com.goodix.FingerprintService u:object_r:hal_fingerprint_service:s0

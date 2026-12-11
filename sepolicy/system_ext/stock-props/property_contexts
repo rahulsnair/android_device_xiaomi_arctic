@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Stock (HyperOS) system-side property labels for names the stock vendor sets or reads; Lineage
 # would label them default_prop, which vendor domains can't access. Readers: rild (ro.mi.os.,
 # ro.product.*, ro.build.software.version), micharge/region_monitor/wifiSarTool/camera (ro.miui.),

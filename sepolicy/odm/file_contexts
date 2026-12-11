@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 /data/nfc(/.*)? u:object_r:nfc_data_file:s0
 /data/vendor/halo(/.*)? u:object_r:halo_save_file:s0
 /dev/goodix_fp u:object_r:uhid_device:s0

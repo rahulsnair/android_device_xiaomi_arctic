@@ -749,32 +749,6 @@ on post-fs-data
     mkdir /data/vendor/wifi/hostapd 0770 wifi wifi
     mkdir /data/vendor/wifi/hostapd/sockets 0770 wifi wifi
 
-## For BBAT Test, autotestwifi will be loaded by engpc, ctl.start/ctl.stop vendor.wpa_supplicant
-## Now only vendor.wpa_supplicant work
-service p2p_supplicant /vendor/bin/hw/wpa_supplicant \
-    -iwlan0 -Dnl80211 -c/data/vendor/wifi/wpa/wpa_supplicant.conf \
-    -m/data/vendor/wifi/wpa/p2p_supplicant.conf \
-    -puse_p2p_group_interface=1p2p_device=1 \
-    -e/data/vendor/wifi/wpa/entropy.bin -g@android:wpa_wlan0 -dd
-    user root
-    #   we will start as root and wpa_supplicant will switch to user wifi
-    #   after setting up the capabilities required for WEXT
-    #   user wifi
-    #   group wifi inet keystore
-    class main
-    socket wpa_wlan0 dgram 660 wifi wifi
-    disabled
-    oneshot
-
-service vendor.wpa_supplicant /vendor/bin/hw/wpa_supplicant \
-    -Dnl80211 -iwlan0 -c/data/vendor/wifi/wpa/wpa_supplicant.conf \
-    -e/data/vendor/wifi/entropy.bin -g@android:wpa_wlan0 -dd
-    user root
-    group system wifi inet keystore
-    socket wpa_wlan0 dgram 660 wifi wifi
-    disabled
-    oneshot
-
 # Add wifi sar tool for wlan start
 service wifisartool0 /vendor/bin/wifiSarTool 0
     user root
@@ -1052,25 +1026,6 @@ on boot
     chown system /sys/class/modem/serdes0/freq
     chown system /sys/class/modem/serdes1/freq
 
-service bugreport /system/bin/dumpstate -d -p -z -B \
-        -o /data/data/com.android.shell/files/bugreports/bugreport
-    user root
-    class late_start
-    disabled
-    oneshot
-
-#for logcat2kmsg
-service logcat2kmsg /system/bin/logwrapper -k logcat
-    user root
-    group log
-    seclabel u:r:dumpstate:s0
-    disabled
-
-on property:persist.vendor.logcat2kmsg=true
-    start logcat2kmsg
-
-on property:persist.vendor.logcat2kmsg=false
-    stop logcat2kmsg
 # device/sprd/vnd_mpool/module/vendor/engpc/main.rc
 # SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
 # SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0
@@ -1079,12 +1034,6 @@ on post-fs-data
 #modify permission for voicetrigger dev
     chown system  audio /dev/rt5512
     chmod 660     /dev/rt5512
-#modify for tof calibration
-    chmod 666 /mnt/vendor/vl53l0_offset_calibration.file
-    chmod 666 /mnt/vendor/vl53l0_xtak_calibration.file
-#modify for ams calibration
-    chmod 666 /mnt/vendor/productinfo/tcs3430_calibration.txt
-    mkdir /data/vendor/local/englog 0777
 
 # device/sprd/vnd_mpool/module/vendor/partition/main.rc
 # SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd

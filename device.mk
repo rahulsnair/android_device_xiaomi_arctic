@@ -360,6 +360,10 @@ PRODUCT_PACKAGES += \
     vndservice \
     vndservicemanager
 
+# FM radio (sprd_fm /dev/fm ioctls match AOSP FMRadio libfmjni; audio via FM Tuner AudioPatch)
+PRODUCT_PACKAGES += \
+    FMRadio
+
 # Display: stock product brightness map + high-brightness mode (product wins over vendor)
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/displayconfig/display_id_4619827259835644672.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/displayconfig/display_id_4619827259835644672.xml

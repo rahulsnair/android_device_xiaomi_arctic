@@ -8,3 +8,6 @@ get_prop(surfaceflinger, vendor_displayfeature_prop)
 allow surfaceflinger vendor_displayfeature_device:chr_file { ioctl open read write };
 allow surfaceflinger vendor_sysfs_displayfeature:dir r_dir_perms;
 allow surfaceflinger vendor_sysfs_displayfeature:file rw_file_perms;
+
+# RenderEngine / libEGL queries dmabuf statfs on each buffer import
+dontaudit surfaceflinger unlabeled:filesystem getattr;

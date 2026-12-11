@@ -25,27 +25,11 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="hidl">
-        <name>vendor.xiaomi.hardware.fingerprintextension</name>
-        <version>1.0</version>
-        <interface>
-            <name>IXiaomiFingerprint</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
     <hal format="aidl">
         <name>vendor.xiaomi.hardware.fingerprintextension</name>
         <version>1</version>
         <interface>
             <name>IXiaomiFingerprint</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl">
-        <name>vendor.xiaomi.hardware.fx.tunnel</name>
-        <version>1.0</version>
-        <interface>
-            <name>IMiFxTunnel</name>
             <instance>default</instance>
         </interface>
     </hal>
@@ -60,14 +44,6 @@
     <hal format="hidl">
         <name>vendor.xiaomi.hardware.micharge</name>
         <version>1.0</version>
-        <interface>
-            <name>IMiCharge</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="aidl">
-        <name>vendor.xiaomi.hardware.micharge</name>
-        <version>1-2</version>
         <interface>
             <name>IMiCharge</name>
             <instance>default</instance>
@@ -78,14 +54,6 @@
         <version>1</version>
         <interface>
             <name>IMiSharedAuth</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl">
-        <name>vendor.xiaomi.hardware.mlipay</name>
-        <version>1.0-1</version>
-        <interface>
-            <name>IMlipayService</name>
             <instance>default</instance>
         </interface>
     </hal>
@@ -113,27 +81,11 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="hidl">
-        <name>vendor.xiaomi.sensor.citsensorservice</name>
-        <version>1.1</version>
-        <version>2.0</version>
-        <interface>
-            <name>ICitSensorService</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
     <hal format="aidl">
         <name>vendor.xiaomi.sensor.citsensorservice</name>
         <version>1</version>
         <interface>
             <name>ICitSensorService</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="aidl">
-        <name>vendor.sprd.hardware.connmgr</name>
-        <interface>
-            <name>IConnmgr</name>
             <instance>default</instance>
         </interface>
     </hal>
@@ -182,13 +134,6 @@
         </interface>
     </hal>
     <hal format="aidl">
-        <name>vendor.sprd.hardware.thermal</name>
-        <interface>
-            <name>ISprdThermal</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="aidl">
         <name>vendor.sprd.hardware.trusty</name>
         <version>1</version>
         <interface>
@@ -227,7 +172,6 @@
         <version>1</version>
         <interface>
             <name>ILiteRadio</name>
-            <instance>liteservice1</instance>
             <instance>liteservice2</instance>
         </interface>
     </hal>
@@ -274,22 +218,6 @@
             <name>IExtRadioVoice</name>
             <instance>slot1</instance>
             <instance>slot2</instance>
-        </interface>
-    </hal>
-    <hal format="hidl">
-        <name>vendor.sprd.hardware.hdcp</name>
-        <version>1.0</version>
-        <interface>
-            <name>IHDCP</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl">
-        <name>vendor.sprd.hardware.network</name>
-        <version>1.0</version>
-        <interface>
-            <name>INetworkControl</name>
-            <instance>default</instance>
         </interface>
     </hal>
     <hal format="hidl">

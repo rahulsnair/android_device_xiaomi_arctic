@@ -258,7 +258,6 @@ vendor.sensors.virtual_light=0
 # Wi-Fi / WCN
 persist.vendor.sp_rst_wcn_status=none
 persist.vendor.sys.wcnreset=1
-ro.boot.wificountrycode=CN
 ro.vendor.wcn.hardware.etcpath=/odm/firmware
 vendor.wifi.fullpower=0
 vendor.wifi.softap.acs_scan_retry_interval=200000

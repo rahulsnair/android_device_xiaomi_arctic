@@ -100,11 +100,13 @@
         <attr name="comp_func"    value="common_comp_ascend_order" />
         <attr name="set_func"     value="common_set" />
         <attr name="clear_func"   value="common_clear" />
+        <attr name="def_value"    value="384000000" />
     </file>
     <file path="/sys/class/devfreq/23100000.gpu/" file="max_freq" name="gpu_max_freq" >
         <attr name="comp_func"    value="common_comp_ascend_order" />
         <attr name="set_func"     value="common_set" />
         <attr name="clear_func"   value="common_clear" />
+        <attr name="def_value"    value="850000000" />
     </file>
     <subsys name="uclamp" >
         <inode path="/proc/sys/unisched/group_ctl/root" file="boost" name="root_boost" />
@@ -145,10 +147,14 @@
             <set path="/proc/sys/unisched/group_ctl/top-app" file="boost" value="10"/>
             <set path="/dev/cpuctl/top-app" file="cpu.uclamp.latency_sensitive" value="1"/>
             <set path="/dev/cpuctl/top-app" file="cpu.uclamp.min" value="10"/>
+            <set path="/dev/cpuctl/top-app" file="cpu.uclamp.max" value="max"/>
             <set path="/dev/cpuctl/top-app" file="cpu.shares" value="1024"/>
             <set path="/dev/cpuctl/foreground" file="cpu.uclamp.latency_sensitive" value="1"/>
             <set path="/dev/cpuctl/foreground" file="cpu.uclamp.min" value="5"/>
+            <set path="/dev/cpuctl/foreground" file="cpu.uclamp.max" value="max"/>
             <set path="/dev/cpuctl/foreground" file="cpu.shares" value="1024"/>
+            <set path="/dev/cpuctl/background" file="cpu.uclamp.min" value="0"/>
+            <set path="/dev/cpuctl/background" file="cpu.uclamp.max" value="50"/>
             <set path="/dev/cpuctl/background" file="cpu.shares" value="1024"/>
             <set path="/dev/cpuctl/camera-daemon" file="cpu.shares" value="1024"/>
         </conf>

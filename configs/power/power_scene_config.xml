@@ -23,6 +23,8 @@
             <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
         </scene>
         <scene name="interaction_other">
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="1228800" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="1228800" />
             <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="512000000" />
             <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
             <set path="subsys" file="uclamp" value="conf_5" />
@@ -42,6 +44,9 @@
         <scene name="interaction_fling">
             <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="1404000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="512000000" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
             <set path="subsys" file="uclamp" value="conf_5" />
         </scene>
         <scene name="interaction_wakeup">
@@ -115,8 +120,8 @@
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
             <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
-            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="650000000" />
-            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="650000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="614400000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
             <set path="subsys" file="uclamp" value="conf_6" />
         </scene>
 	<scene name="camera_lowpower" >

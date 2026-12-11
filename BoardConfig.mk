@@ -443,6 +443,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/frame
 # Graphics (stock ro.hwui.use_vulkan=true)
 TARGET_USES_VULKAN := true
 
+# OTA assert (Redmi A7 Pro / POCO C81 / POCO C81 Pro unified codename)
+TARGET_OTA_ASSERT_DEVICE := arctic
+
 # Properties. vendor.prop / odm.prop: the stock vendor/odm properties something on the device reads
 # (vendor.prop keeps the stock ro.board.api_level=33 over the build's optional value).
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop

@@ -1,14 +1,13 @@
-# Stock (HyperOS) system-side property labels for names the stock vendor reads; Lineage would label
-# them default_prop, which vendor domains can't read. Readers: rild (ro.mi.os., ro.product.*,
-# ro.build.software.version), micharge/region_monitor/wifiSarTool/camera (ro.miui.),
-# wpa_supplicant (ro.product.mod_device), init.socmodel.rc (ro.unicpu.model).
+# Stock (HyperOS) system-side property labels for names the stock vendor sets or reads; Lineage
+# would label them default_prop, which vendor domains can't access. Readers: rild (ro.mi.os.,
+# ro.product.*, ro.build.software.version), micharge/region_monitor/wifiSarTool/camera (ro.miui.),
+# wpa_supplicant (ro.product.mod_device).
 ro.miui.                                           u:object_r:exported_system_prop:s0
 ro.mi.os.                                          u:object_r:exported_system_prop:s0
 ro.product.marketname                              u:object_r:build_prop:s0 exact string
 ro.product.mod_device                              u:object_r:exported_default_prop:s0 exact string
 ro.product.model.display                           u:object_r:build_prop:s0 exact string
 ro.build.software.version                          u:object_r:build_prop:s0 exact string
-# odm SKU build.prop names (imported by odm.prop); ro.unicpu.model is unlabelled on stock.
+# odm SKU build.prop names (imported by odm.prop).
 ro.product.odm.cert                                u:object_r:build_odm_prop:s0 exact string
 ro.product.odm.marketname                          u:object_r:build_odm_prop:s0 exact string
-ro.unicpu.model                                    u:object_r:exported_default_prop:s0 exact string

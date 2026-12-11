@@ -3,8 +3,114 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
+// Fstabs
 prebuilt_etc {
     name: "fstab.arctic",
     src: "etc/fstab.arctic",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "fstab.cali",
+    src: "etc/fstab.cali",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "fstab.charge_mode",
+    src: "etc/fstab.charge_mode",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "fstab.enableswap",
+    src: "etc/fstab.enableswap",
+    vendor: true,
+}
+
+// Ueventd
+prebuilt_etc {
+    name: "ueventd.arctic.rc",
+    src: "etc/ueventd.rc",
+    filename: "ueventd.rc",
+    vendor: true,
+}
+
+// Init scripts (/vendor/etc/init/hw)
+prebuilt_etc {
+    name: "init.arctic.rc",
+    src: "etc/init.arctic.rc",
+    relative_install_path: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.arctic.usb.rc",
+    src: "etc/init.arctic.usb.rc",
+    relative_install_path: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.cali.rc",
+    src: "etc/init.cali.rc",
+    relative_install_path: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.ram.rc",
+    src: "etc/init.ram.rc",
+    relative_install_path: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.ram.gms.rc",
+    src: "etc/init.ram.gms.rc",
+    relative_install_path: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.socmodel.rc",
+    src: "etc/init.socmodel.rc",
+    relative_install_path: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.storage.rc",
+    src: "etc/init.storage.rc",
+    relative_install_path: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.zramwb.rc",
+    src: "etc/init.zramwb.rc",
+    relative_install_path: "init/hw",
+    vendor: true,
+}
+
+// Init scripts (/vendor/etc/init)
+prebuilt_etc {
+    name: "charge.rc",
+    src: "etc/charge.rc",
+    relative_install_path: "init",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.unisoc.rc",
+    src: "etc/init.unisoc.rc",
+    relative_install_path: "init",
+    vendor: true,
+}
+
+// Shell scripts
+sh_binary {
+    name: "swappiness.sh",
+    src: "bin/swappiness.sh",
     vendor: true,
 }

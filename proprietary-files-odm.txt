@@ -569,7 +569,6 @@ odm/overlay/unisoc_overlay_core_max_cached_processed_28.apk;EXTRACT_ONLY
 # Core / System / Misc
 odm/etc/NOTICE_GPL.html.gz
 odm/etc/device_info_qr_config.yml
-odm/etc/init/init.md.rc
 odm/etc/p25aae_eea_build.prop
 odm/etc/p25aae_global_build.prop
 odm/etc/p25aae_global_dc_build.prop

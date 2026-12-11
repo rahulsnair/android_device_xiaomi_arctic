@@ -6349,8 +6349,6 @@ vendor/bin/hw/vendor.xiaomi.hardware.micharge@1.0-service
 vendor/bin/mi_thermald|e1779f75013fc3f8742cbf42e06fd8e4662717f5|e1d3ed2e15f989faa1f95239e15498677291dfcd
 vendor/bin/speedrestrictor.sh
 vendor/etc/battery_info.xml
-vendor/etc/fstab.charge_mode
-vendor/etc/init/charge.rc|1101cb13dbfd4da2e274b52dc2bbe47b1417a3d8|c4670175e1458991597434c2b96d2f33ac7999ae
 vendor/etc/init/charged.rc
 vendor/etc/init/init.mi_thermald.rc
 vendor/etc/init/lights.rc
@@ -6543,7 +6541,6 @@ vendor/bin/init.insmod.sh
 vendor/bin/pnscr|96451d45d683ee9a959cf66b2c1d8e3b67bb9bba|5e7311498b22219cf7366c4333f915bb73f4f747
 vendor/bin/region_monitor.sh
 vendor/bin/srtd
-vendor/bin/swappiness.sh|8d11f76b9dd28e5a9db8e6ca920caf9167abf7fd|e13e568c2dd5b33d8aab168bc1f02033e79b1f6e
 vendor/bin/systemDebuggerd|fc23b30329aa4897b4e272195972a55959ad3e5e|c158bc96e135bf72e5fc27d1a48db2d81474a95f
 vendor/bin/uet
 vendor/bin/ufs_ffu
@@ -6559,8 +6556,6 @@ vendor/etc/config.xml
 vendor/etc/cp_dump_info.xml
 vendor/etc/deviceidle.xml
 vendor/etc/dynamic_debug_config.xml
-vendor/etc/fstab.cali
-vendor/etc/fstab.enableswap|3c2c2241aba7a1a8b22ec28c2db2f6833ca1a97a|c3c2ab45b60a5fbcb15308b258ab13870665ec69
 vendor/etc/icap/control/IcapSwitchs.xml
 vendor/etc/icap/control/scenes/Type_DFX.xml
 vendor/etc/icap/control/scenes/Type_FD.xml
@@ -6572,18 +6567,6 @@ vendor/etc/init/citin.rc
 vendor/etc/init/ddr_training.rc
 vendor/etc/init/dumpstate-xiaomi.rc
 vendor/etc/init/ffu.rc
-vendor/etc/init/hw/init.arctic.rc|9933cf238de4efc6abc0d52c7aa960e286d23132|135cce520b95fea68b0cec899d2452f3d22e334d
-vendor/etc/init/hw/init.arctic.usb.rc
-vendor/etc/init/hw/init.cali.rc
-vendor/etc/init/hw/init.ram.gms.rc|dc92906e39c31485b73e2fab78858384234aa312|240ac71a04725946fda8688e8c95d24915161cfe
-vendor/etc/init/hw/init.ram.native.rc
-vendor/etc/init/hw/init.ram.rc
-vendor/etc/init/hw/init.socmodel.rc
-vendor/etc/init/hw/init.storage.rc
-vendor/etc/init/hw/init.zramwb.rc
-vendor/etc/init/init.grf.rc
-vendor/etc/init/init.md.rc|7803680a0e9b531cb296946d84e1f7583f64e488|098ed560ce9b04c3e2f1e138d66f1e67b769553d
-vendor/etc/init/init.vendor.ins.rc
 vendor/etc/init/mi_ic.rc
 vendor/etc/init/mi_ric.rc
 vendor/etc/init/srtd.rc
@@ -6637,7 +6620,6 @@ vendor/etc/screen_light.xml
 vendor/etc/supl.xml
 vendor/etc/suplrootca.pem
 vendor/etc/task_profiles.json
-vendor/etc/ueventd.rc
 vendor/etc/vintf/manifest/dumpstate-xiaomi.xml
 vendor/etc/vintf/manifest/fp-aidl.xml
 vendor/firmware/MonoDepthC30.mnn

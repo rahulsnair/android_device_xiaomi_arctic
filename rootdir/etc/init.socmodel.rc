@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
+# SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0
+
+on early-init && property:ro.boot.auto.efuse=UMS9230T
+	setprop ro.soc.model UMS9230T
+
+on early-init && property:ro.boot.auto.efuse=UMS9230
+	setprop ro.soc.model UMS9230
+
+on early-init && property:ro.boot.auto.efuse=UMS9230H
+	setprop ro.soc.model UMS9230H
+
+on early-init && property:ro.boot.auto.efuse=UMS9230S
+	setprop ro.soc.model UMS9230S
+
+on early-init && property:ro.boot.auto.efuse=UMS9230E
+	setprop ro.soc.model UMS9230E
+
+on early-init && property:ro.boot.auto.efuse=UMS9230M
+	setprop ro.soc.model UMS9230M
+
+on early-init && property:ro.boot.auto.efuse=UMS9230W
+	setprop ro.soc.model UMS9230
+
+on early-init && property:ro.boot.auto.efuse=-1
+	setprop ro.soc.model UMS9230T

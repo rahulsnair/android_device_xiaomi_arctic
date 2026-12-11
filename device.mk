@@ -141,9 +141,24 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
 
-# fstab (stock vendor fstab, cleaned: rootdir/etc/fstab.arctic)
+# Rootdir (fstab, ueventd, board init scripts)
 PRODUCT_PACKAGES += \
-    fstab.arctic
+    charge.rc \
+    fstab.arctic \
+    fstab.cali \
+    fstab.charge_mode \
+    fstab.enableswap \
+    init.arctic.rc \
+    init.arctic.usb.rc \
+    init.cali.rc \
+    init.ram.gms.rc \
+    init.ram.rc \
+    init.socmodel.rc \
+    init.storage.rc \
+    init.unisoc.rc \
+    init.zramwb.rc \
+    swappiness.sh \
+    ueventd.arctic.rc
 
 # Characteristics (stock ro.build.characteristics)
 PRODUCT_CHARACTERISTICS := nosdcard

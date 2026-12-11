@@ -9,3 +9,8 @@ ro.config.vc_call_vol_steps=11
 
 # Memory: enable Multi-Gen LRU (CONFIG_LRU_GEN=y in GKI; init.rc applies on boot)
 persist.device_config.mglru_native.lru_gen_config=core_and_mm_walk
+
+# App launch: enable USAP pool (bounded to 1..2 pre-forked processes for 4 GB RAM)
+dalvik.vm.usap_pool_enabled=true
+dalvik.vm.usap_pool_size_max=2
+dalvik.vm.usap_pool_size_min=1

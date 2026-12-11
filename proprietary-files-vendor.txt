@@ -6356,11 +6356,8 @@ vendor/etc/init/unionpnp_service-default.rc
 vendor/etc/init/vendor-power-default.rc
 vendor/etc/init/vendor.sprd.hardware.thermal@2.0-service.rc
 vendor/etc/init/vendor.xiaomi.hardware.micharge@1.0-service.rc
-vendor/etc/power_adpf_config.xml
 vendor/etc/power_info.db
-vendor/etc/power_resource_file_info.xml
 vendor/etc/power_resource_id_define.txt
-vendor/etc/power_scene_config.xml
 vendor/etc/power_scene_id_define.txt
 vendor/etc/thermal-map-india.conf
 vendor/etc/thermal-map.conf

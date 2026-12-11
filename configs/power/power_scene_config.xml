@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+ * Copyright (C) 2012 The Androscene Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+ -->
+
+<power>
+    <mode name="normal">
+        <scene name="fixed_performance">
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="interaction_other">
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="512000000" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+            <set path="subsys" file="uclamp" value="conf_5" />
+        </scene>
+        <scene name="expensive_rendering">
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="interaction_launch">
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+            <set path="subsys" file="uclamp" value="conf_5" />
+        </scene>
+        <scene name="interaction_fling">
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="subsys" file="uclamp" value="conf_5" />
+        </scene>
+        <scene name="interaction_wakeup">
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+        </scene>
+        <scene name="benchmark">
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="backdoor" value="1" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/proc/sys/unisched" file="sched_walt_io_is_busy" value="1" />
+            <set path="/proc/sys/unisched" file="sched_uclamp_threshold" value="0" />
+            <set path="subsys" file="uclamp" value="conf_2" />
+        </scene>
+        <scene name="ddr">
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="launch" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+            <set path="subsys" file="uclamp" value="conf_5" />
+        </scene>
+        <scene name="screen_rotation" >
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="performance" >
+
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="performance_gts" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="performance_cts" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="camera_heavyload_perf" >
+            <set path="subsys" file="uclamp" value="conf_6" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+        </scene>
+        <scene name="camera_high_perf" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/proc/sys/vm" file="watermark_scale_factor" value="10" />
+        </scene>
+        <scene name="camera_perf" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/proc/sys/vm" file="watermark_scale_factor" value="10" />
+        </scene>
+        <scene name="camera_cts_perf" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="650000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="650000000" />
+            <set path="subsys" file="uclamp" value="conf_6" />
+        </scene>
+	<scene name="camera_lowpower" >
+	    <set path="subsys" file="uclamp" value="conf_3" />
+            <set path="/proc/sys/vm" file="watermark_scale_factor" value="10" />
+        </scene>
+        <scene name="camera_lowpower_1" >
+            <set path="subsys" file="uclamp" value="conf_3" />
+        </scene>
+        <scene name="video_60fps" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="radio_nviot" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+        </scene>
+        <scene name="com.futuremark.pcmark.android.benchmark" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+        </scene>
+        <scene name="com.andromeda.androbench2" >
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="backdoor" value="1" />
+            <set path="/proc/sys/unisched" file="sched_walt_io_is_busy" value="1" />
+            <set path="/proc/sys/unisched" file="sched_uclamp_threshold" value="0" />
+            <set path="subsys" file="uclamp" value="conf_2" />
+        </scene>
+        <scene name="screen_off" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+        </scene>
+        <scene name="mtp_usb" >
+            <set path="/dev" file="cpu_dma_latency" value="0" />
+            <set path="/proc/sys/unisched" file="sched_walt_boost_irqload" value="1" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="media_screenreocrd" >
+            <set path="subsys" file="uclamp" value="conf_4" />
+        </scene>
+        <scene name="game_loading" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="mtp_launch" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <scene name="com.google.android.wvts" >
+             <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+             <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+             <set path="/sys/class/devfreq/scene-frequency/sprd-governor" file="scene_boost_dfs" value="max" />
+        </scene>
+        <!-- MIUI ADD: Performance_DecoupledSprd -->
+        <scene name="schedboost_type1" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="850000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
+        </scene>
+        <scene name="schedboost_type2" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="850000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
+        </scene>
+        <scene name="schedboost_type3" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="850000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
+        </scene>
+        <scene name="schedboost_type4" >
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
+            <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="850000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
+        </scene>
+        <!-- END Performance_DecoupledSprd -->
+    </mode>
+    <mode name="low_power" />
+    <mode name="power_save" />
+    <mode name="ultra_power_save" />
+    <mode name="performance" />
+</power>

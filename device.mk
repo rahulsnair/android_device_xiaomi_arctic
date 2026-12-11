@@ -86,6 +86,12 @@ ARCTIC_TOUCH_FW := \
 PRODUCT_COPY_FILES += \
     $(foreach f,$(ARCTIC_TOUCH_FW),vendor/xiaomi/arctic/proprietary/odm/firmware/$(f):$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/firmware/$(f))
 
+# PowerHAL configs (configs/power/)
+PRODUCT_PACKAGES += \
+    power_adpf_config.xml \
+    power_resource_file_info.xml \
+    power_scene_config.xml
+
 # Health (AOSP default implementation with its off-mode charger, health/)
 PRODUCT_PACKAGES += \
     android.hardware.health-service.arctic

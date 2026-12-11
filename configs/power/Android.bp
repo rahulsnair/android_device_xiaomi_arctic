@@ -1,0 +1,22 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "power_adpf_config.xml",
+    src: "power_adpf_config.xml",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "power_resource_file_info.xml",
+    src: "power_resource_file_info.xml",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "power_scene_config.xml",
+    src: "power_scene_config.xml",
+    vendor: true,
+}

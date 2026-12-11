@@ -196,7 +196,7 @@
             <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
-            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="850000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="1066000000" />
             <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
         </scene>
         <scene name="schedboost_type2" >
@@ -204,7 +204,7 @@
             <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
-            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="850000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="1066000000" />
             <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
         </scene>
         <scene name="schedboost_type3" >
@@ -212,7 +212,7 @@
             <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
-            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="850000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="1066000000" />
             <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
         </scene>
         <scene name="schedboost_type4" >
@@ -220,7 +220,7 @@
             <set path="/sys/devices/system/cpu/cpufreq/policy0" file="scaling_max_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_min_freq" value="max" />
             <set path="/sys/devices/system/cpu/cpufreq/policy6" file="scaling_max_freq" value="max" />
-            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="850000000" />
+            <set path="/sys/class/devfreq/23100000.gpu" file="max_freq" value="1066000000" />
             <set path="/sys/class/devfreq/23100000.gpu" file="min_freq" value="614400000" />
         </scene>
         <!-- END Performance_DecoupledSprd -->

@@ -106,7 +106,7 @@
         <attr name="comp_func"    value="common_comp_ascend_order" />
         <attr name="set_func"     value="common_set" />
         <attr name="clear_func"   value="common_clear" />
-        <attr name="def_value"    value="850000000" />
+        <attr name="def_value"    value="1066000000" />
     </file>
     <subsys name="uclamp" >
         <inode path="/proc/sys/unisched/group_ctl/root" file="boost" name="root_boost" />

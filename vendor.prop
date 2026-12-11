@@ -280,4 +280,4 @@ ro.soc.manufacturer=Spreadtrum
 ro.vendor.keybox.id.value=SPRD
 ro.vendor.tee.gpapi.support=true
 ro.virtual_ab.compression.threads=true
-sys.usb.controller=musb-hdrc.0.auto
+sys.usb.controller=musb-hdrc.1.auto

@@ -425,6 +425,7 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 BOARD_ODM_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/odm
 # Stock (HyperOS) system-side property labels the stock vendor reads (else default_prop denials).
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/stock-props
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/private
 
 # VINTF: stock vendor manifest (minus its <sepolicy> 33.0: assemble_vintf adds ours; minus
 # camera.provider@2.4, vendor.sprd.hardware.enhance/network, which stock fragments also declare:

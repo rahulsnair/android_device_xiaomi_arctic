@@ -1,0 +1,2 @@
+# USAP pool cleanup in FinalizerDaemon probes the inherited listening socket fd
+dontaudit appdomain zygote:unix_stream_socket getopt;

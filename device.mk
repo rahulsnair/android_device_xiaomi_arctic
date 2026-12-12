@@ -121,11 +121,11 @@ PRODUCT_PACKAGES += \
 # bootloader_control layout (magic BCAB at offset 2048) and the stock Unisoc bootctrl.default.so is
 # libboot_control too, so both sides read/write the same slot data.
 # Android uses the same AOSP HAL from com.android.hardware.boot. Health: fastbootd waits for it.
+# fastbootd itself comes from vendor/lineage/config/common.mk.
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.default_recovery \
     android.hardware.fastboot-service.example_recovery \
-    android.hardware.health-service.example_recovery \
-    fastbootd
+    android.hardware.health-service.example_recovery
 
 # Screen
 TARGET_SCREEN_HEIGHT := 1600

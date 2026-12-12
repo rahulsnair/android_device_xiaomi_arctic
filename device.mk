@@ -360,7 +360,7 @@ PRODUCT_PACKAGES += \
     vndservice \
     vndservicemanager
 
-# FM radio (sprd_fm /dev/fm ioctls match AOSP FMRadio libfmjni; audio via FM Tuner AudioPatch)
+# FM radio (sprd_fm /dev/fm ioctls via libfmjni-sprd-srcs; audio via RADIO_TUNER)
 PRODUCT_PACKAGES += \
     FMRadio
 

@@ -443,6 +443,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/frame
 # Graphics (stock ro.hwui.use_vulkan=true)
 TARGET_USES_VULKAN := true
 
+# FM Radio (sprd_fm /dev/fm adapter via device/xiaomi/arctic/fm)
+$(call soong_config_set,libfmjni,vendor,sprd)
+
 # OTA assert (Redmi A7 Pro / POCO C81 / POCO C81 Pro unified codename)
 TARGET_OTA_ASSERT_DEVICE := arctic
 

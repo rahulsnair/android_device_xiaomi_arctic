@@ -1,0 +1,18 @@
+<!--
+    Copyright (C) 2026 The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+
+    Stock odm/etc/vintf/manifest.xml (built from manifest_disable_tui.xml,
+    manifest_disable_soter.xml and manifest_disable_ifaa.xml).
+-->
+<manifest version="5.0" type="device">
+    <hal format="aidl" override="true">
+        <name>vendor.sprd.hardware.ifaa</name>
+    </hal>
+    <hal format="aidl" override="true">
+        <name>vendor.sprd.hardware.soter</name>
+    </hal>
+    <hal format="aidl" override="true">
+        <name>vendor.sprd.hardware.tui</name>
+    </hal>
+</manifest>

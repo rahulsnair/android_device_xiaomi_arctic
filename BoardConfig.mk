@@ -436,6 +436,9 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/private
 # the cross-file duplicates that A13 merged.
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintf/manifest.xml
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
+# odm manifest: the stock one, assembled by the build. As a blob its module name (manifest.xml)
+# collides with device/google/cuttlefish's in Make.
+ODM_MANIFEST_FILES := $(DEVICE_PATH)/configs/vintf/odm_manifest.xml
 # The stock vendor HALs (vendor.sprd/unisoc/xiaomi/nxp, com.fingerprints) must be named by a
 # framework matrix; stock shipped them on the system side.
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/framework_compatibility_matrix.xml
